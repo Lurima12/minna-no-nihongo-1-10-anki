@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Chip Pola tidak dobel lagi (Pelajaran 01 · Pola 1); rebuild 11/11 PASS
+last_change:    Fix keyboard AnkiDroid untuk Latihan type-in (touch handler, tanpa autofocus di sentuh, inputmode); rebuild 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -88,6 +88,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — Reply lines: `clean_example_line` + `format_dialogue_html` di `build.py`; JLPT q/full jadi `<div class="line">` + `.line.reply`; Latihan/Pola memakai pembersih yang sama; CSS `.line.id` muted, `.line.reply::before` panah; `check.py` regex line disesuaikan; 11/11 PASS.
 
 - 2026-12-26 — Tema aplikasi & HP: `.card` background `var(--canvas, var(--bg))`; FURIGANA_JS menandai `html.mn-dark` dari kelas night/data-bs-theme; CSS `.mn-dark`/`[data-bs-theme=dark]`; media query 560px/380px + `overflow-wrap:anywhere` + `.tables{overflow-x:auto}`; `node --check` semua script template 0 error; `check.py` 11/11 PASS (C7 css termasuk `.mn-dark` & `@media`).
+
+- 2026-12-26 — AnkiDroid type-in: template input diberi `inputmode=text`/`enterkeyhint=done`; JS hanya autofocus di non-touch; listener `click` + `touchend` memanggil fokus (preventDefault, blur+focus 30ms saat sudah fokus); `node --check` semua script OK; rebuild + check 11/11 PASS.
 
 ## Verification log
 

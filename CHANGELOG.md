@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Fixed — 2026-12-26 (AnkiDroid type-in keyboard)
+- Latihan type-in: di perangkat sentuh, input tidak lagi di-autofocus saat kartu dibuka (menghindari kondisi sudah-fokus tapi keyboard IME tidak muncul di AnkiDroid); ditambahkan handler `click` & `touchend` (preventDefault, fokus di dalam gesture; blur+refocus 30ms bila sudah fokus) + atribut `inputmode="text"` & `enterkeyhint="done"`. Desktop tetap autofocus.
+
 ### Fixed — 2026-12-26 (Pola label)
 - Chip kartu Grammar tidak lagi dobel: `Pelajaran 01 · Pola Pola 1` → `Pelajaran 01 · Pola 1` (template `{{Lesson}} · {{PolaNo}}`; `PolaNo` sudah berisi `Pola N`). Rebuild + checks 11/11 PASS.
 

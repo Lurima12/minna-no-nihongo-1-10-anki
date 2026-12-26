@@ -362,8 +362,23 @@ LATIHAN_JS_SETUP = """
     fb.textContent = '\\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
   };
   var input = document.getElementById('typein');
+  function openTypeKeyboard(e) {
+    if (!input) return;
+    if (e && e.type === 'touchend' && e.cancelable) e.preventDefault();
+    try {
+      if (document.activeElement === input && e && e.type === 'touchend') {
+        input.blur();
+        setTimeout(function () { try { input.focus(); } catch (err) {} }, 30);
+      } else {
+        input.focus();
+      }
+    } catch (err) {}
+  }
   if (input) {
-    input.focus();
+    var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
+    if (!isTouch) { input.focus(); }
+    input.addEventListener('click', openTypeKeyboard);
+    input.addEventListener('touchend', openTypeKeyboard, { passive: false });
     input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.__typeCheck(); } });
   }
   var btn = document.getElementById('checkBtn');
@@ -373,7 +388,7 @@ LATIHAN_JS_SETUP = """
 LATIHAN_FRONT_INNER = """<div class="chip">{{Lesson}} · {{Kind}}</div>
 <div class="prompt-block">{{Front}}</div>
 <div class="typebox">
-<input id="typein" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban…">
+<input id="typein" type="text" inputmode="text" enterkeyhint="done" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban…">
 <button type="button" id="checkBtn">Periksa</button>
 </div>
 <div id="feedback" class="feedback"></div>
