@@ -439,8 +439,66 @@ def mask_answer_text(text, acc):
     return out
 
 
+
+def _split_top(text, sep):
+    parts, cur, depth = [], "", 0
+    for ch in text:
+        if ch in "[(":
+            depth += 1
+        elif ch in "])":
+            depth = max(0, depth - 1)
+        if ch == sep and depth == 0:
+            parts.append(cur)
+            cur = ""
+        else:
+            cur += ch
+    parts.append(cur)
+    return parts
+
+
+def _fmt_pattern_segment(seg):
+    tokens, cur, depth = [], "", 0
+    for ch in seg:
+        if ch in "[(":
+            depth += 1
+        elif ch in "])":
+            depth = max(0, depth - 1)
+        if ch == " " and depth == 0:
+            if cur:
+                tokens.append(cur)
+                cur = ""
+        else:
+            cur += ch
+    if cur:
+        tokens.append(cur)
+    if not tokens:
+        return seg
+
+    def is_jp(tok):
+        outside = re.sub(r"\[[^\]]*\]", "", tok)
+        if re.search(r"[A-Za-z]", outside):
+            return False
+        if tok.startswith("("):
+            return False
+        return True
+
+    out = tokens[0]
+    for a, b in zip(tokens, tokens[1:]):
+        join = is_jp(a) and is_jp(b) and (a.endswith("]") or b.startswith("["))
+        out += (" + " if join else " ") + b
+    return out
+
+
+def plus_pattern_md(text):
+    """Add ' + ' around bracketed placeholder groups in pattern titles, e.g.
+    '[Kata Benda (waktu)] に [Kata Kerja]' -> '[Kata Benda (waktu)] + に + [Kata Kerja]'."""
+    if "[" not in text:
+        return text
+    return "／".join(_fmt_pattern_segment(part.strip()) for part in _split_top(text, "／"))
+
+
 def bracket_title(g):
-    return to_ruby_html(bracket_terms_md(g["title_md"], title=True))
+    return to_ruby_html(plus_pattern_md(bracket_terms_md(g["title_md"], title=True)))
 
 
 def main():

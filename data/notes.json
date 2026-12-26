@@ -5341,7 +5341,7 @@
   "fields": [
    "Pelajaran 01",
    "Pola 1",
-   "[Kata Benda₁] は [Kata Benda₂] です",
+   "[Kata Benda₁] + は + [Kata Benda₂] + です",
    "<p>1) Partikel は</p><p>Partikel は menunjukkan bahwa kata sebelumnya adalah topik kalimat (Lihat: Kolom 1: Topik dan Subjek). Si pembicara memakai は untuk hal yang mau dibicarakannya, kemudian selanjutnya membuat kalimat dengan menambahkan berbagai deskripsi.</p><hr class=\"rule-sep\"><p>2) です</p><p>[Kata Benda] yang diikuti oleh です menjadi Predikat. です menyatakan maksud penilaian dan kepastian, juga menunjukkan sikap sopan terhadap lawan bicara. Jika です dalam kalimat negatif atau waktu lampau, bentuknya berubah.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① わたしは マイク・ミラーです。</div><div class=\"id\">Saya Mike Miller.</div></div><div class=\"ex\"><div class=\"jp\">② わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"id\">Saya pegawai perusahaan.</div></div>",
@@ -5364,7 +5364,7 @@
   "fields": [
    "Pelajaran 01",
    "Latihan Grammar",
-   "[Kata Benda₁] は [Kata Benda₂] です",
+   "[Kata Benda₁] + は + [Kata Benda₂] + です",
    "<div class=\"line\">わたし<span class=\"blank\">［ ］</span>マイク・ミラーです。</div>",
    "<div class=\"line\">わたし<span class=\"ans\">は</span>マイク・ミラーです。</div><div class=\"line\">Saya Mike Miller.</div><div class=\"explain\">Partikel は menandai topik kalimat; dibaca わ.</div>",
    "[\"は\", \"わ\"]"
@@ -5391,7 +5391,7 @@
   "fields": [
    "Pelajaran 01",
    "Pola 2",
-   "[Kata Benda₁] は [Kata Benda₂] じゃ(では) ありません",
+   "[Kata Benda₁] + は + [Kata Benda₂] + じゃ(では) ありません",
    "<p>じゃ(では) ありません adalah bentuk negatif untuk です. Dalam percakapan sehari-hari sering digunakan じゃ ありません. Dalam pidato yang resmi atau bahasa tertulis digunakan では ありません.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">③ サントスさんは <ruby>学生<rt>がくせい</rt></ruby>じゃ(では) ありません。</div><div class=\"id\">Sdr. Santos bukan mahasiswa.</div></div>",
@@ -5414,7 +5414,7 @@
   "fields": [
    "Pelajaran 01",
    "Latihan Grammar",
-   "[Kata Benda₁] は [Kata Benda₂] じゃ(では) ありません",
+   "[Kata Benda₁] + は + [Kata Benda₂] + じゃ(では) ありません",
    "<div class=\"line\">サントスさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">サントスさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line\">Sdr. Santos bukan mahasiswa.</div><div class=\"explain\">じゃ(では) ありません adalah bentuk negatif sopan dari です (では dipakai dalam bahasa resmi/tulis).</div>",
    "[\"じゃありません\", \"ではありません\", \"でわありません\"]"
@@ -5442,7 +5442,7 @@
   "fields": [
    "Pelajaran 01",
    "Pola 3",
-   "[Kata Benda₁] は [Kata Benda₂] ですか (kalimat tanya)",
+   "[Kata Benda₁] + は + [Kata Benda₂] + ですか (kalimat tanya)",
    "<p>1) Partikel か</p><p>Partikel か menyatakan perasaan ketidakpastian atau heran si pembicara. Dengan memakai か pada akhir kalimat maka dapat membuat kalimat tanya. Kalimat tanya biasanya menyertai intonasi naik pada akhir kalimat.</p><hr class=\"rule-sep\"><p>2) Kalimat tanya untuk menanyakan \"Ya\" atau \"Tidak\" tentang isi kalimat.</p><p>Tanpa mengubah susunan kata-kata, membuat kalimat dengan membubuhi か pada akhir kalimat. Kalimat tanya ini menanyakan apakah benar atau tidak isi kalimat, dan jika benar menjawab dengan memakai はい, jika salah menjawab dengan いいえ.</p><hr class=\"rule-sep\"><p>3) Kalimat tanya dengan kata tanya</p><p>Bagian isi yang ingin ditanyakan diganti dengan kata tanya, dan dibubuhkan か pada akhir kalimat.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">④ ミラーさんは アメリカ<ruby>人<rt>じん</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller orang Amerika?</div><div class=\"id\">……はい、アメリカ<ruby>人<rt>じん</rt></ruby>です。</div><div class=\"id\">……Ya, orang Amerika.</div></div><div class=\"ex\"><div class=\"jp\">⑤ ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller guru?</div><div class=\"id\">……いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"id\">……Bukan, dia bukan guru.</div></div>",
@@ -5465,7 +5465,7 @@
   "fields": [
    "Pelajaran 01",
    "Latihan Grammar",
-   "[Kata Benda₁] は [Kata Benda₂] ですか (kalimat tanya)",
+   "[Kata Benda₁] + は + [Kata Benda₂] + ですか (kalimat tanya)",
    "<div class=\"line\">ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>です<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>です<span class=\"ans\">か</span>。</div><div class=\"line\">Apakah Sdr. Miller guru?</div><div class=\"line\">……いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"line\">……Bukan, dia bukan guru.</div><div class=\"explain\">Partikel か di akhir kalimat mengubah kalimat menjadi pertanyaan.</div>",
    "[\"か\"]"
@@ -5491,7 +5491,7 @@
   "fields": [
    "Pelajaran 01",
    "Pola 4",
-   "[Kata Benda] も",
+   "[Kata Benda] + も",
    "<p>も digunakan apabila menyatakan predikatnya dianggap sama dengan predikat sebelumnya.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑦ ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさんも <ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"id\">Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.</div></div>",
@@ -5514,7 +5514,7 @@
   "fields": [
    "Pelajaran 01",
    "Latihan Grammar",
-   "[Kata Benda] も",
+   "[Kata Benda] + も",
    "<div class=\"line\">ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさん<span class=\"blank\">［ ］</span><ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div>",
    "<div class=\"line\">ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさん<span class=\"ans\">も</span><ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"line\">Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.</div><div class=\"explain\">も dipakai bila predikatnya sama dengan predikat sebelumnya ('juga').</div>",
    "[\"も\"]"
@@ -5540,7 +5540,7 @@
   "fields": [
    "Pelajaran 01",
    "Pola 5",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<p>Jika [Kata Benda₁] di depan menerangkan [Kata Benda₂] di belakangnya, maka kedua [Kata Benda] disambung dengan の. Pada Pelajaran 1 [Kata Benda₁] menunjukkan satu kesatuan [Kata Benda₂].</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑧ ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>です。</div><div class=\"id\">Sdr. Miller pegawai perusahaan IMC.</div></div>",
@@ -5563,7 +5563,7 @@
   "fields": [
    "Pelajaran 01",
    "Latihan Grammar",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">ミラーさんは IMC<span class=\"blank\">［ ］</span><ruby>社員<rt>しゃいん</rt></ruby>です。</div>",
    "<div class=\"line\">ミラーさんは IMC<span class=\"ans\">の</span><ruby>社員<rt>しゃいん</rt></ruby>です。</div><div class=\"line\">Sdr. Miller pegawai perusahaan IMC.</div><div class=\"explain\">の menghubungkan Kata Benda₁ yang menerangkan Kata Benda₂ (di sini: afiliasi).</div>",
    "[\"の\"]"
@@ -8871,7 +8871,7 @@
   "fields": [
    "Pelajaran 02",
    "Pola 2",
-   "この [Kata Benda]／その [Kata Benda]／あの [Kata Benda]",
+   "この + [Kata Benda]／その + [Kata Benda]／あの + [Kata Benda]",
    "<p>Jika menerangkan [Kata Benda], dipakai この, その dan あの.</p><p>*(Ilustrasi tiga panel tentang jarak benda terhadap pembicara dan lawan bicara:)*</p>",
    "<table><tr><th>Panel 1</th><th>Panel 2</th><th>Panel 3</th></tr><tr><td>これ／この かばん</td><td>それ／その かばん</td><td>あれ／あの かばん</td></tr></table>",
    "<div class=\"ex\"><div class=\"jp\">③ この <ruby>本<rt>ほん</rt></ruby>は わたしのです。</div><div class=\"id\">Buku ini kepunyaan saya.</div></div><div class=\"ex\"><div class=\"jp\">④ あの <ruby>方<rt>かた</rt></ruby>は どなたですか。</div><div class=\"id\">Siapakah beliau?</div></div>",
@@ -8894,7 +8894,7 @@
   "fields": [
    "Pelajaran 02",
    "Latihan Grammar",
-   "この [Kata Benda]／その [Kata Benda]／あの [Kata Benda]",
+   "この + [Kata Benda]／その + [Kata Benda]／あの + [Kata Benda]",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>本<rt>ほん</rt></ruby>は わたしのです。</div>",
    "<div class=\"line\"><span class=\"ans\">この</span><ruby>本<rt>ほん</rt></ruby>は わたしのです。</div><div class=\"line\">Buku ini kepunyaan saya.</div><div class=\"explain\">この/その/あの dipakai di depan kata benda (この 本 = buku ini).</div>",
    "[\"この\"]"
@@ -9018,7 +9018,7 @@
   "fields": [
    "Pelajaran 02",
    "Pola 5",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<p>Pada Pelajaran 1 telah dipelajari bahwa jika [Kata Benda₁] menerangkan [Kata Benda₂], maka digunakan の di antara [Kata Benda₁] dan [Kata Benda₂]. Pada pelajaran ini belajar cara penggunaan の sebagai berikut di bawah ini:</p><p>1) [Kata Benda₁] menerangkan sesuatu dari [Kata Benda₂].</p><hr class=\"rule-sep\"><p>2) [Kata Benda₁] menyatakan pemilik [Kata Benda₂].</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑨ これは コンピューターの <ruby>本<rt>ほん</rt></ruby>です。</div><div class=\"id\">Ini buku komputer.</div></div><div class=\"ex\"><div class=\"jp\">⑩ これは わたしの <ruby>本<rt>ほん</rt></ruby>です。</div><div class=\"id\">Ini buku saya.</div></div>",
@@ -9041,7 +9041,7 @@
   "fields": [
    "Pelajaran 02",
    "Latihan Grammar",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">これは わたし<span class=\"blank\">［ ］</span><ruby>本<rt>ほん</rt></ruby>です。</div>",
    "<div class=\"line\">これは わたし<span class=\"ans\">の</span><ruby>本<rt>ほん</rt></ruby>です。</div><div class=\"line\">Ini buku saya.</div><div class=\"explain\">の menghubungkan pemilik dengan benda miliknya (わたしの 本 = buku saya).</div>",
    "[\"の\"]"
@@ -12611,7 +12611,7 @@
   "fields": [
    "Pelajaran 03",
    "Pola 2",
-   "[Kata Benda] は [tempat] です",
+   "[Kata Benda] + は + [tempat] + です",
    "<p>Dengan menggunakan pola kalimat ini, dapat menyatakan tempat di mana benda, tempat, atau orang berada.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① お<ruby>手洗<rt>てあら</rt></ruby>いは あそこです。</div><div class=\"id\">Kamar kecil di sana.</div></div><div class=\"ex\"><div class=\"jp\">② <ruby>電話<rt>でんわ</rt></ruby>は 2<ruby>階<rt>かい</rt></ruby>です。</div><div class=\"id\">Telepon di lantai dua.</div></div>",
@@ -12634,7 +12634,7 @@
   "fields": [
    "Pelajaran 03",
    "Latihan Grammar",
-   "[Kata Benda] は [tempat] です",
+   "[Kata Benda] + は + [tempat] + です",
    "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"blank\">［ ］</span>です。</div>",
    "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"ans\">あそこ</span>です。</div><div class=\"line\">Kamar kecil di sana.</div><div class=\"explain\">Pola Kata Benda は tempat です menyatakan tempat keberadaan; あそこ = jauh dari pembicara dan lawan bicara.</div>",
    "[\"あそこ\"]"
@@ -12709,7 +12709,7 @@
   "fields": [
    "Pelajaran 03",
    "Pola 4",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<p>Jika [Kata Benda₁] adalah nama negara dan [Kata Benda₂] adalah produknya, maka [Kata Benda₁] の berarti buatan dari negara tersebut. Kalau [Kata Benda₁] adalah nama perusahaan, dan [Kata Benda₂] adalah produknya, [Kata Benda₁] の berarti buatan perusahaan tersebut. Untuk kedua pertanyaan digunakan [Kata Tanya] どこ.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑧ これは どこの コンピューターですか。</div><div class=\"id\">Ini komputer buatan mana?</div><div class=\"id\">……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"id\">……Komputer buatan Jepang.</div><div class=\"id\">……パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"id\">……Komputer Power Elektronik.</div></div>",
@@ -12732,7 +12732,7 @@
   "fields": [
    "Pelajaran 03",
    "Latihan Grammar",
-   "[Kata Benda₁] の [Kata Benda₂]",
+   "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">これは<span class=\"blank\">［ ］</span>コンピューターですか。</div>",
    "<div class=\"line\">これは<span class=\"ans\">どこの</span>コンピューターですか。</div><div class=\"line\">Ini komputer buatan mana?</div><div class=\"line\">……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"line\">……Komputer buatan Jepang.</div><div class=\"line\">……パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"line\">……Komputer Power Elektronik.</div><div class=\"explain\">どこの menanyakan asal pembuat (negara/perusahaan) untuk produk.</div>",
    "[\"どこの\"]"
@@ -16832,7 +16832,7 @@
   "fields": [
    "Pelajaran 04",
    "Pola 2",
-   "[Kata Kerja] ます／[Kata Kerja] ません／[Kata Kerja] ました／[Kata Kerja] ませんでした",
+   "[Kata Kerja] + ます／[Kata Kerja] + ません／[Kata Kerja] + ました／[Kata Kerja] + ませんでした",
    "<p>1) [Kata Kerja] ます berfungsi sebagai predikat pada kalimat. ます menyatakan sikap halus terhadap lawan bicara.</p><hr class=\"rule-sep\"><p>2) [Kata Kerja] ます digunakan untuk menjelaskan kebiasaan dan kebenaran saat ini, dan aksi serta peristiwa yang akan terjadi masa depan. Kalimat negatif dan bentuk lampau berubah menjadi seperti berikut:</p><hr class=\"rule-sep\"><p>3) Kalimat Tanya tidak mengubah susunan kata, tetapi dibubuhkan か pada akhir kalimat. [Kata Tanya] diletakkan di bagian yang ingin tanyakan. Untuk jawabannya, menjawab dengan mengulang [Kata Kerja] yang terdapat di dalam kalimat tanya. そうです, ちがいます (Lihat Pel.2) tidak dapat digunakan sebagai jawaban untuk kalimat tanya dari kalimat verbal.</p>",
    "<table><tr><th></th><th>Waktu non lampau (Sekarang dan masa depan)</th><th>Waktu lampau</th></tr><tr><td>Positif</td><td>おきます</td><td>おきました</td></tr><tr><td>Negatif</td><td>おきません</td><td>おきませんでした</td></tr></table>",
    "<div class=\"ex\"><div class=\"jp\">② わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"id\">Saya belajar setiap hari.</div></div><div class=\"ex\"><div class=\"jp\">③ <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby>に <ruby>起<rt>お</rt></ruby>きます。</div><div class=\"id\">Setiap pagi saya bangun pukul enam.</div></div>",
@@ -16855,7 +16855,7 @@
   "fields": [
    "Pelajaran 04",
    "Latihan Grammar",
-   "[Kata Kerja] ます／[Kata Kerja] ません／[Kata Kerja] ました／[Kata Kerja] ませんでした",
+   "[Kata Kerja] + ます／[Kata Kerja] + ません／[Kata Kerja] + ました／[Kata Kerja] + ませんでした",
    "<div class=\"line\">わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby><span class=\"ans\">します</span>。</div><div class=\"line\">Saya belajar setiap hari.</div><div class=\"explain\">Bentuk ます = positif non-lampau (kebiasaan sekarang/masa depan). Bentuk lain: ません, ました, ませんでした.</div>",
    "[\"します\"]"
@@ -16881,7 +16881,7 @@
   "fields": [
    "Pelajaran 04",
    "Pola 3",
-   "[Kata Benda (waktu)] に [Kata Kerja]",
+   "[Kata Benda (waktu)] + に + [Kata Kerja]",
    "<p>Setelah [Kata Benda] yang menunjukkan waktu, dibubuhkan partikel に untuk menunjukkan waktu ketika melakukan sesuatu.</p><p>きょう, あした, あさって, きのう, おととい, けさ, こんばん, いま, まいあさ, まいばん, まいにち, せんしゅう (Pel.5), こんしゅう (Pel.5), らいしゅう (Pel.5), いつ (Pel.5), せんげつ (Pel.5), こんげつ (Pel.5), らいげつ (Pel.5), ことし (Pel.5), らいねん (Pel.5), きょねん (Pel.5), dan lain-lain.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑧ 6<ruby>時半<rt>じはん</rt></ruby>に <ruby>起<rt>お</rt></ruby>きます。</div><div class=\"id\">Bangun pukul setengah tujuh.</div></div><div class=\"ex\"><div class=\"jp\">⑨ 7<ruby>月<rt>がつ</rt></ruby>2<ruby>日<rt>ふつか</rt></ruby>に <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">Datang ke Jepang pada tanggal 2 Juli yang lalu. (Pel.5)</div></div>",
@@ -16904,7 +16904,7 @@
   "fields": [
    "Pelajaran 04",
    "Latihan Grammar",
-   "[Kata Benda (waktu)] に [Kata Kerja]",
+   "[Kata Benda (waktu)] + に + [Kata Kerja]",
    "<div class=\"line\">6<ruby>時半<rt>じはん</rt></ruby><span class=\"blank\">［ ］</span><ruby>起<rt>お</rt></ruby>きます。</div>",
    "<div class=\"line\">6<ruby>時半<rt>じはん</rt></ruby><span class=\"ans\">に</span><ruby>起<rt>お</rt></ruby>きます。</div><div class=\"line\">Bangun pukul setengah tujuh.</div><div class=\"explain\">Partikel に dibubuhkan setelah kata benda waktu (6時半に) untuk menunjuk waktu aksi.</div>",
    "[\"に\"]"
@@ -16930,7 +16930,7 @@
   "fields": [
    "Pelajaran 04",
    "Pola 4",
-   "[Kata Benda₁] から [Kata Benda₂] まで",
+   "[Kata Benda₁] + から + [Kata Benda₂] + まで",
    "<p>1) から menunjukkan titik permulaan waktu atau tempat, sedangkan まで menunjukkan titik akhir waktu atau tempat.</p><hr class=\"rule-sep\"><p>2) から dan まで tidak selalu dipakai secara bersamaan, tetapi juga dipakai sendiri.</p><hr class=\"rule-sep\"><p>3) Untuk menyatakan waktu atau tanggal mulai dan selesainya [Kata Benda] yang diangkat pada topik, dapat digunakan dengan です di belakang ～から, ～まで, ～から～まで.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑫ 9<ruby>時<rt>じ</rt></ruby>から 5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"id\">Belajar dari pukul sembilan sampai dengan pukul lima.</div></div><div class=\"ex\"><div class=\"jp\">⑬ <ruby>大阪<rt>おおさか</rt></ruby>から <ruby>東京<rt>とうきょう</rt></ruby>まで 3<ruby>時間<rt>じかん</rt></ruby> かかります。</div><div class=\"id\">Menghabiskan waktu tiga jam dari Osaka sampai di Tokyo. (Pel.11)</div></div>",
@@ -16953,7 +16953,7 @@
   "fields": [
    "Pelajaran 04",
    "Latihan Grammar",
-   "[Kata Benda₁] から [Kata Benda₂] まで",
+   "[Kata Benda₁] + から + [Kata Benda₂] + まで",
    "<div class=\"line\">9<ruby>時<rt>じ</rt></ruby><span class=\"blank\">［ ］</span>5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div>",
    "<div class=\"line\">9<ruby>時<rt>じ</rt></ruby><span class=\"ans\">から</span>5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line\">Belajar dari pukul sembilan sampai dengan pukul lima.</div><div class=\"explain\">から = titik awal, まで = titik akhir (waktu atau tempat).</div>",
    "[\"から\"]"
@@ -16979,7 +16979,7 @@
   "fields": [
    "Pelajaran 04",
    "Pola 5",
-   "[Kata Benda₁] と [Kata Benda₂]",
+   "[Kata Benda₁] + と + [Kata Benda₂]",
    "<p>Jika menyambung [Kata Benda] secara setaraf, [Kata Benda] dan [Kata Benda] disambung dengan と.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑰ <ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby>と <ruby>日曜日<rt>にちようび</rt></ruby>です。</div><div class=\"id\">Hari libur bank adalah hari Sabtu dan hari Minggu.</div></div>",
@@ -17002,7 +17002,7 @@
   "fields": [
    "Pelajaran 04",
    "Latihan Grammar",
-   "[Kata Benda₁] と [Kata Benda₂]",
+   "[Kata Benda₁] + と + [Kata Benda₂]",
    "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby><span class=\"blank\">［ ］</span><ruby>日曜日<rt>にちようび</rt></ruby>です。</div>",
    "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby><span class=\"ans\">と</span><ruby>日曜日<rt>にちようび</rt></ruby>です。</div><div class=\"line\">Hari libur bank adalah hari Sabtu dan hari Minggu.</div><div class=\"explain\">と menyambung kata benda setaraf ('dan').</div>",
    "[\"と\"]"
@@ -21412,7 +21412,7 @@
   "fields": [
    "Pelajaran 05",
    "Pola 1",
-   "[Kata Benda (tempat)] へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "[Kata Benda (tempat)] + へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<p>Jika menunjukkan pindah, arah pindahnya dinyatakan dengan membubuhkan partikel へ.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">Pergi ke Kyoto.</div></div><div class=\"ex\"><div class=\"jp\">② <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">Datang ke Jepang.</div></div>",
@@ -21435,7 +21435,7 @@
   "fields": [
    "Pelajaran 05",
    "Latihan Grammar",
-   "[Kata Benda (tempat)] へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "[Kata Benda (tempat)] + へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby><span class=\"blank\">［ ］</span><ruby>行<rt>い</rt></ruby>きます。</div>",
    "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby><span class=\"ans\">へ</span><ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line\">Pergi ke Kyoto.</div><div class=\"explain\">Partikel へ (dibaca え) menunjukkan arah perpindahan dengan 行きます/来ます/帰ります.</div>",
    "[\"え\", \"へ\"]"
@@ -21511,7 +21511,7 @@
   "fields": [
    "Pelajaran 05",
    "Pola 3",
-   "[Kata Benda (kendaraan)] で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "[Kata Benda (kendaraan)] + で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<p>Partikel で menunjukkan sarana dan cara. Yang dimaksud di bagian ini yang diikuti [Kata Benda] yang menunjukkan kendaraan adalah menunjukkan sarana transportasi.</p><p>Jika pergi dengan jalan kaki digunakan あるいて, tetapi tidak dibubuhkan partikel で.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑦ <ruby>電車<rt>でんしゃ</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">Pergi dengan kereta rel listrik.</div></div><div class=\"ex\"><div class=\"jp\">⑧ タクシーで <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">Datang dengan taksi.</div></div>",
@@ -21534,7 +21534,7 @@
   "fields": [
    "Pelajaran 05",
    "Latihan Grammar",
-   "[Kata Benda (kendaraan)] で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "[Kata Benda (kendaraan)] + で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<div class=\"line\">タクシー<span class=\"blank\">［ ］</span><ruby>来<rt>き</rt></ruby>ました。</div>",
    "<div class=\"line\">タクシー<span class=\"ans\">で</span><ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line\">Datang dengan taksi.</div><div class=\"explain\">Partikel で menunjukkan sarana/kendaraan; あるいて tidak memakai で.</div>",
    "[\"で\"]"
@@ -21560,7 +21560,7 @@
   "fields": [
    "Pelajaran 05",
    "Pola 4",
-   "[Kata Benda (orang/hewan)] と [Kata Kerja]",
+   "[Kata Benda (orang/hewan)] + と + [Kata Kerja]",
    "<p>Jika melakukan sesuatu bersama orang (hewan) maka ditunjukkan dengan membubuhkan partikel と.</p><p>Jika melakukan suatu aksi sendiri digunakan ひとりで. Dalam hal ini tidak menggunakan partikel と.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑩ <ruby>家族<rt>かぞく</rt></ruby>と <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">Datang ke Jepang bersama dengan keluarga.</div></div><div class=\"ex\"><div class=\"jp\">⑪ <ruby>一人<rt>ひとり</rt></ruby>で <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">Pergi ke Tokyo sendirian.</div></div>",
@@ -21583,7 +21583,7 @@
   "fields": [
    "Pelajaran 05",
    "Latihan Grammar",
-   "[Kata Benda (orang/hewan)] と [Kata Kerja]",
+   "[Kata Benda (orang/hewan)] + と + [Kata Kerja]",
    "<div class=\"line\"><ruby>家族<rt>かぞく</rt></ruby><span class=\"blank\">［ ］</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div>",
    "<div class=\"line\"><ruby>家族<rt>かぞく</rt></ruby><span class=\"ans\">と</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line\">Datang ke Jepang bersama dengan keluarga.</div><div class=\"explain\">Partikel と menunjukkan melakukan sesuatu bersama orang lain; untuk sendirian dipakai ひとりで.</div>",
    "[\"と\"]"
@@ -27139,7 +27139,7 @@
   "fields": [
    "Pelajaran 06",
    "Pola 1",
-   "[Kata Benda] を [Kata Kerja] ([Kata Kerja Transitif])",
+   "[Kata Benda] + を + [Kata Kerja] ([Kata Kerja Transitif])",
    "<p>Objek dari [Kata Kerja Transitif] ditunjukkan oleh partikel を.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① ジュースを <ruby>飲<rt>の</rt></ruby>みます。</div><div class=\"id\">Minum jus.</div></div>",
@@ -27162,7 +27162,7 @@
   "fields": [
    "Pelajaran 06",
    "Latihan Grammar",
-   "[Kata Benda] を [Kata Kerja] ([Kata Kerja Transitif])",
+   "[Kata Benda] + を + [Kata Kerja] ([Kata Kerja Transitif])",
    "<div class=\"line\">ジュース<span class=\"blank\">［ ］</span><ruby>飲<rt>の</rt></ruby>みます。</div>",
    "<div class=\"line\">ジュース<span class=\"ans\">を</span><ruby>飲<rt>の</rt></ruby>みます。</div><div class=\"line\">Minum jus.</div><div class=\"explain\">Partikel を menandai objek kata kerja transitif.</div>",
    "[\"お\", \"を\"]"
@@ -27189,7 +27189,7 @@
   "fields": [
    "Pelajaran 06",
    "Pola 2",
-   "[Kata Benda] を します",
+   "[Kata Benda] + を します",
    "<p>します disertai [Kata Benda] secara luas sebagai objek. します mempunyai arti bahwa melakukan hal yang ditunjukkan oleh objek tersebut. Beberapa contoh diberikan di bawah ini:</p><p>1) Olahraga, permainan dan lain-lain</p><hr class=\"rule-sep\"><p>2) Pertemuan, acara dan lain-lain</p><hr class=\"rule-sep\"><p>3) Dan lain-lain</p>",
    "<table><tr><th>Jepang</th><th>Arti</th></tr><tr><td>サッカーを します</td><td>bermain sepak bola</td></tr><tr><td>トランプを します</td><td>bermain kartu</td></tr></table><table><tr><th>Jepang</th><th>Arti</th></tr><tr><td>パーティーを します</td><td>berpesta</td></tr><tr><td><ruby>会議<rt>かいぎ</rt></ruby>を します</td><td>mengadakan rapat</td></tr></table><table><tr><th>Jepang</th><th>Arti</th></tr><tr><td><ruby>宿題<rt>しゅくだい</rt></ruby>を します</td><td>membuat PR</td></tr><tr><td><ruby>仕事<rt>しごと</rt></ruby>を します</td><td>bekerja</td></tr><tr><td><ruby>電話<rt>でんわ</rt></ruby>を します</td><td>menelepon</td></tr></table>",
    "",
@@ -27310,7 +27310,7 @@
   "fields": [
    "Pelajaran 06",
    "Pola 5",
-   "[Kata Benda (tempat)] で [Kata Kerja]",
+   "[Kata Benda (tempat)] + で + [Kata Kerja]",
    "<p>Partikel yang dipelajari di sini disertai [Kata Benda] yang menunjukkan tempat kemudian menunjukkan tempat yang melakukan aksi.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑪ <ruby>駅<rt>えき</rt></ruby>で <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div><div class=\"id\">Membeli surat kabar di stasiun.</div></div>",
@@ -27333,7 +27333,7 @@
   "fields": [
    "Pelajaran 06",
    "Latihan Grammar",
-   "[Kata Benda (tempat)] で [Kata Kerja]",
+   "[Kata Benda (tempat)] + で + [Kata Kerja]",
    "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby><span class=\"blank\">［ ］</span><ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div>",
    "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby><span class=\"ans\">で</span><ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div><div class=\"line\">Membeli surat kabar di stasiun.</div><div class=\"explain\">Partikel で menunjuk tempat terjadinya aksi.</div>",
    "[\"で\"]"
@@ -27359,7 +27359,7 @@
   "fields": [
    "Pelajaran 06",
    "Pola 6",
-   "[Kata Kerja] ませんか",
+   "[Kata Kerja] + ませんか",
    "<p>Ekspresi untuk mengajak lawan bicara.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑫ いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きませんか。</div><div class=\"id\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"id\">……ええ、いいですね。</div><div class=\"id\">……Ya, bagus ya.</div></div>",
@@ -27382,7 +27382,7 @@
   "fields": [
    "Pelajaran 06",
    "Latihan Grammar",
-   "[Kata Kerja] ませんか",
+   "[Kata Kerja] + ませんか",
    "<div class=\"line\">いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"ans\">ませんか</span>。</div><div class=\"line\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"line\">……ええ、いいですね。</div><div class=\"line\">……Ya, bagus ya.</div><div class=\"explain\">Kata kerja ませんか = ajakan ('bagaimana kalau kita ...?'); lebih menghormati keinginan lawan bicara daripada ましょう.</div>",
    "[\"ませんか\"]"
@@ -27408,7 +27408,7 @@
   "fields": [
    "Pelajaran 06",
    "Pola 7",
-   "[Kata Kerja] ましょう",
+   "[Kata Kerja] + ましょう",
    "<p>Ekspresi untuk mengusulkan secara aktif dan mengajak. Dipakai untuk menanggapi usulan atau ajakan secara aktif juga.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑬ ちょっと <ruby>休<rt>やす</rt></ruby>みましょう。</div><div class=\"id\">Mari istirahat sebentar.</div></div><div class=\"ex\"><div class=\"jp\">⑭ いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"id\">Bagaimana kita makan siang bersama-sama?</div><div class=\"id\">……ええ、<ruby>食<rt>た</rt></ruby>べましょう。</div><div class=\"id\">……Ya, ayo kita makan.</div></div>",
@@ -27431,7 +27431,7 @@
   "fields": [
    "Pelajaran 06",
    "Latihan Grammar",
-   "[Kata Kerja] ましょう",
+   "[Kata Kerja] + ましょう",
    "<div class=\"line\">ちょっと <ruby>休<rt>やす</rt></ruby>み<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">ちょっと <ruby>休<rt>やす</rt></ruby>み<span class=\"ans\">ましょう</span>。</div><div class=\"line\">Mari istirahat sebentar.</div><div class=\"explain\">Kata kerja ましょう = usulan/ajakan aktif ('mari ...').</div>",
    "[\"ましょう\"]"
@@ -32096,7 +32096,7 @@
   "fields": [
    "Pelajaran 07",
    "Pola 1",
-   "[Kata Benda (alat/sarana)] で [Kata Kerja]",
+   "[Kata Benda (alat/sarana)] + で + [Kata Kerja]",
    "<p>Di bagian ini mempelajari partikel で yang menunjukkan sarana dan cara.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① はしで <ruby>食<rt>た</rt></ruby>べます。</div><div class=\"id\">Makan dengan sumpit.</div></div><div class=\"ex\"><div class=\"jp\">② <ruby>日本語<rt>にほんご</rt></ruby>で レポートを <ruby>書<rt>か</rt></ruby>きます。</div><div class=\"id\">Menulis laporan dalam bahasa Jepang.</div></div>",
@@ -32119,7 +32119,7 @@
   "fields": [
    "Pelajaran 07",
    "Latihan Grammar",
-   "[Kata Benda (alat/sarana)] で [Kata Kerja]",
+   "[Kata Benda (alat/sarana)] + で + [Kata Kerja]",
    "<div class=\"line\">はし<span class=\"blank\">［ ］</span><ruby>食<rt>た</rt></ruby>べます。</div>",
    "<div class=\"line\">はし<span class=\"ans\">で</span><ruby>食<rt>た</rt></ruby>べます。</div><div class=\"line\">Makan dengan sumpit.</div><div class=\"explain\">Partikel で menunjukkan alat/sarana atau bahasa yang dipakai.</div>",
    "[\"で\"]"
@@ -32194,7 +32194,7 @@
   "fields": [
    "Pelajaran 07",
    "Pola 3",
-   "[Kata Benda₁ (orang)] に [Kata Benda₂] を あげます dan lain-lain",
+   "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を あげます dan lain-lain",
    "<p>[Kata Kerja] あげます, かします, おしえます dan lain-lainnya menunjukkan arti yang memberi barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. [Kata Benda₁ (orang)] tersebut dibubuhkan dengan partikel に.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑤ [わたしは] <ruby>木村<rt>きむら</rt></ruby>さんに <ruby>花<rt>はな</rt></ruby>を あげました。</div><div class=\"id\">Saya memberikan Sdr. Kimura bunga.</div></div><div class=\"ex\"><div class=\"jp\">⑥ [わたしは] イーさんに <ruby>本<rt>ほん</rt></ruby>を <ruby>貸<rt>か</rt></ruby>しました。</div><div class=\"id\">Saya meminjamkan buku kepada Sdr. Lee.</div></div>",
@@ -32217,7 +32217,7 @@
   "fields": [
    "Pelajaran 07",
    "Latihan Grammar",
-   "[Kata Benda₁ (orang)] に [Kata Benda₂] を あげます dan lain-lain",
+   "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を あげます dan lain-lain",
    "<div class=\"line\">[わたしは] <ruby>木村<rt>きむら</rt></ruby>さん<span class=\"blank\">［ ］</span><ruby>花<rt>はな</rt></ruby>を あげました。</div>",
    "<div class=\"line\">[わたしは] <ruby>木村<rt>きむら</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を あげました。</div><div class=\"line\">Saya memberikan Sdr. Kimura bunga.</div><div class=\"explain\">Kata kerja memberi (あげます, かします, おしえます) memakai に untuk menandai penerima.</div>",
    "[\"に\"]"
@@ -32243,7 +32243,7 @@
   "fields": [
    "Pelajaran 07",
    "Pola 4",
-   "[Kata Benda₁ (orang)] に [Kata Benda₂] を もらいます dan lain-lain",
+   "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を もらいます dan lain-lain",
    "<p>[Kata Kerja] もらいます, かります, ならいます dan lain-lainnya menunjukkan arti yang menerima barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. [Kata Benda₁ (orang)] tersebut dibubuhkan dengan partikel に.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑧ [わたしは] <ruby>山田<rt>やまだ</rt></ruby>さんに <ruby>花<rt>はな</rt></ruby>を もらいました。</div><div class=\"id\">Saya mendapatkan bunga dari Sdr. Yamada.</div></div><div class=\"ex\"><div class=\"jp\">⑨ [わたしは] カリナさんに CDを <ruby>借<rt>か</rt></ruby>りました。</div><div class=\"id\">Saya meminjam CD dari Karina.</div></div>",
@@ -32266,7 +32266,7 @@
   "fields": [
    "Pelajaran 07",
    "Latihan Grammar",
-   "[Kata Benda₁ (orang)] に [Kata Benda₂] を もらいます dan lain-lain",
+   "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を もらいます dan lain-lain",
    "<div class=\"line\">[わたしは] <ruby>山田<rt>やまだ</rt></ruby>さん<span class=\"blank\">［ ］</span><ruby>花<rt>はな</rt></ruby>を もらいました。</div>",
    "<div class=\"line\">[わたしは] <ruby>山田<rt>やまだ</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を もらいました。</div><div class=\"line\">Saya mendapatkan bunga dari Sdr. Yamada.</div><div class=\"explain\">Kata kerja menerima (もらいます, かります, ならいます) memakai に untuk menandai pemberi; から juga bisa, terutama untuk organisasi.</div>",
    "[\"に\"]"
@@ -32292,7 +32292,7 @@
   "fields": [
    "Pelajaran 07",
    "Pola 5",
-   "もう [Kata Kerja] ました",
+   "もう + [Kata Kerja] + ました",
    "<p>もう mempunyai arti sudah dan digunakan dengan kombinasi [Kata Kerja] ました. Dalam hal ini, [Kata Kerja] ました bermaksud bahwa perbuatan telah diselesaikan saat ini.</p><p>Jawaban untuk pertanyaan mengenai apakah perbuatannya telah diselesaikan atau belum yaitu もう [Kata Kerja] ましたか adalah jika telah diselesaikan atau jawaban positif はい、もう [Kata Kerja] ました, sedangkan belum diselesaikan atau jawaban negatif いいえ、[Kata Kerja]て いません (Lihat Pel.31), atau いいえ、まだです. いいえ、[Kata Kerja]ませんでした tidak dapat digunakan sebab mempunyai arti yang tidak dilakukan pada waktu lampau.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑬ もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"id\">Apakah barang sudah dikirim?</div><div class=\"id\">……はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"id\">……Ya, sudah dikirim.</div><div class=\"id\">……いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"id\">……Belum, belum dikirim. (Pel.31)</div><div class=\"id\">……いいえ、まだです。</div><div class=\"id\">……Belum.</div></div>",
@@ -32315,7 +32315,7 @@
   "fields": [
    "Pelajaran 07",
    "Latihan Grammar",
-   "もう [Kata Kerja] ました",
+   "もう + [Kata Kerja] + ました",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div>",
    "<div class=\"line\"><span class=\"ans\">もう</span><ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line\">Apakah barang sudah dikirim?</div><div class=\"line\">……はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"line\">……Ya, sudah dikirim.</div><div class=\"line\">……いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"line\">……Belum, belum dikirim. (Pel.31)</div><div class=\"line\">……いいえ、まだです。</div><div class=\"line\">……Belum.</div><div class=\"explain\">もう + kata kerja ました = sudah selesai. Jawaban negatif: いいえ、まだです. ませんでした tidak dipakai untuk 'belum'.</div>",
    "[\"もう\"]"
@@ -37207,7 +37207,7 @@
   "fields": [
    "Pelajaran 08",
    "Pola 2",
-   "[Kata Benda] は [Kata Sifat] な[な]です／[Kata Benda] は [Kata Sifat] い(～い)です",
+   "[Kata Benda] + は + [Kata Sifat] + な[な]です／[Kata Benda] + は + [Kata Sifat] + い(～い)です",
    "<p>Kalimat adjektival positif waktu non lampau diakhiri です. です menunjukkan sikap yang hormat terhadap pendengar. [Kata Sifat] な disambung dengan です tanpa な, sedangkan [Kata Sifat] い disambung dengan です dalam bentuk yang sama.</p><p>1) [Kata Sifat] な[な] じゃ(では) ありません</p><p>Negatif waktu non lampau dari [Kata Sifat] な dibuat dengan dibubuhkan じゃ(では) ありません pada bentuk tanpa な dari [Kata Sifat] な.</p><hr class=\"rule-sep\"><p>2) [Kata Sifat] い(～い)です → ～くないです</p><p>Negatif waktu non lampau dari [Kata Sifat] い dibuat dengan dibubuhkan くないです pada bentuk yang dihilangkan い di bagian akhir dari [Kata Sifat] い.</p><hr class=\"rule-sep\"><p>3) Rangkuman Perubahan Bentuk</p><hr class=\"rule-sep\"><p>4) Cara membuat kalimat tanya dari kalimat adjektival sama seperti kalimat nominal (Lihat Pel.1) dan kalimat verbal (Lihat Pel.4). Untuk jawabannya digunakan [Kata Sifat], dan tidak dapat menjawab dengan menggunakan そうです atau ちがいます.</p>",
    "<table><tr><th></th><th>[Kata Sifat] な</th><th>[Kata Sifat] い</th></tr><tr><td>Positif waktu non lampau</td><td>しんせつです</td><td>たかいです</td></tr><tr><td>Negatif waktu non lampau</td><td>しんせつじゃ(では) ありません</td><td>たかくないです</td></tr></table>",
    "<div class=\"ex\"><div class=\"jp\">① ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby>です。</div><div class=\"id\">Bapak Watt baik hati.</div></div><div class=\"ex\"><div class=\"jp\">② <ruby>富士山<rt>ふじさん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いです。</div><div class=\"id\">Gunung Fuji tinggi.</div></div>",
@@ -37230,7 +37230,7 @@
   "fields": [
    "Pelajaran 08",
    "Latihan Grammar",
-   "[Kata Benda] は [Kata Sifat] な[な]です／[Kata Benda] は [Kata Sifat] い(～い)です",
+   "[Kata Benda] + は + [Kata Sifat] + な[な]です／[Kata Benda] + は + [Kata Sifat] + い(～い)です",
    "<div class=\"line\">あそこは <ruby>静<rt>しず</rt></ruby>か<span class=\"blank\">［ ］</span>。</div>",
    "<div class=\"line\">あそこは <ruby>静<rt>しず</rt></ruby>か<span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line\">Di sana tidak sunyi.</div><div class=\"explain\">Negatif kata sifat な: buang な lalu + じゃ(では) ありません. Negatif kata sifat い: ～い → ～くないです (いいです → よくないです).</div>",
    "[\"じゃありません\", \"ではありません\", \"でわありません\"]"
@@ -37258,7 +37258,7 @@
   "fields": [
    "Pelajaran 08",
    "Pola 3",
-   "[Kata Sifat] な[な] [Kata Benda]／[Kata Sifat] い(～い) [Kata Benda]",
+   "[Kata Sifat] + な[な] + [Kata Benda]／[Kata Sifat] + い(～い) + [Kata Benda]",
    "<p>Jika [Kata Sifat] menerangkan [Kata Benda], [Kata Sifat] diletakan di depan [Kata Benda]. [Kata Sifat] な menerangkan [Kata Benda] dengan bentuk diikuti な.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑦ ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby>な <ruby>先生<rt>せんせい</rt></ruby>です。</div><div class=\"id\">Bapak Watt adalah guru yang baik hati.</div></div><div class=\"ex\"><div class=\"jp\">⑧ <ruby>富士山<rt>ふじさん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>い <ruby>山<rt>やま</rt></ruby>です。</div><div class=\"id\">Gunung Fuji adalah gunung yang tinggi.</div></div>",
@@ -37281,7 +37281,7 @@
   "fields": [
    "Pelajaran 08",
    "Latihan Grammar",
-   "[Kata Sifat] な[な] [Kata Benda]／[Kata Sifat] い(～い) [Kata Benda]",
+   "[Kata Sifat] + な[な] + [Kata Benda]／[Kata Sifat] + い(～い) + [Kata Benda]",
    "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby><span class=\"blank\">［ ］</span><ruby>先生<rt>せんせい</rt></ruby>です。</div>",
    "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby><span class=\"ans\">な</span><ruby>先生<rt>せんせい</rt></ruby>です。</div><div class=\"line\">Bapak Watt adalah guru yang baik hati.</div><div class=\"explain\">Kata sifat な memakai な sebelum menerangkan kata benda (親切な 先生); kata sifat い langsung di depan kata benda.</div>",
    "[\"な\"]"
@@ -37405,7 +37405,7 @@
   "fields": [
    "Pelajaran 08",
    "Pola 6",
-   "[Kata Benda] は どうですか",
+   "[Kata Benda] + は どうですか",
    "<p>[Kata Benda] は どうですか menanyakan citra, pendapat, dan kesan mengenai hal yang dialami tentang tempat yang telah dikunjungi atau orang yang pernah dijumpai dan lain-lainnya oleh lawan bicara.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑭ <ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は どうですか。</div><div class=\"id\">Bagaimana kehidupan di Jepang?</div><div class=\"id\">……<ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"id\">……Senang.</div></div>",
@@ -37428,7 +37428,7 @@
   "fields": [
    "Pelajaran 08",
    "Latihan Grammar",
-   "[Kata Benda] は どうですか",
+   "[Kata Benda] + は どうですか",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は<span class=\"blank\">［ ］</span>ですか。</div>",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は<span class=\"ans\">どう</span>ですか。</div><div class=\"line\">Bagaimana kehidupan di Jepang?</div><div class=\"line\">……<ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"line\">……Senang.</div><div class=\"explain\">Kata Benda は どうですか menanyakan kesan/pendapat tentang hal yang dialami lawan bicara.</div>",
    "[\"どう\"]"
@@ -37454,7 +37454,7 @@
   "fields": [
    "Pelajaran 08",
    "Pola 7",
-   "[Kata Benda₁] は どんな [Kata Benda₂] ですか",
+   "[Kata Benda₁] + は どんな + [Kata Benda₂] + ですか",
    "<p>どんな adalah [Kata Tanya] untuk menanyakan keadaan atau sifat orang dan benda, kemudian digunakan untuk menerangkan [Kata Benda].</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>奈良<rt>なら</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"id\">Nara kota bagaimana?</div><div class=\"id\">……<ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"id\">……Kota yang lama.</div></div>",
@@ -37477,7 +37477,7 @@
   "fields": [
    "Pelajaran 08",
    "Latihan Grammar",
-   "[Kata Benda₁] は どんな [Kata Benda₂] ですか",
+   "[Kata Benda₁] + は どんな + [Kata Benda₂] + ですか",
    "<div class=\"line\"><ruby>奈良<rt>なら</rt></ruby>は<span class=\"blank\">［ ］</span><ruby>町<rt>まち</rt></ruby>ですか。</div>",
    "<div class=\"line\"><ruby>奈良<rt>なら</rt></ruby>は<span class=\"ans\">どんな</span><ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"line\">Nara kota bagaimana?</div><div class=\"line\">……<ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"line\">……Kota yang lama.</div><div class=\"explain\">どんな + kata benda menanyakan sifat/keadaan orang atau benda.</div>",
    "[\"どんな\"]"
@@ -42223,7 +42223,7 @@
   "fields": [
    "Pelajaran 09",
    "Pola 1",
-   "[Kata Benda] が あります／わかります／[Kata Benda] が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
+   "[Kata Benda] + が あります／わかります／[Kata Benda] + が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
    "<p>Sebagian [Kata Kerja] atau [Kata Sifat] menunjukkan objek dengan partikel が.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"id\">Saya suka masakan Italia.</div></div><div class=\"ex\"><div class=\"jp\">② わたしは <ruby>日本語<rt>にほんご</rt></ruby>が わかります。</div><div class=\"id\">Saya mengerti bahasa Jepang.</div></div>",
@@ -42246,7 +42246,7 @@
   "fields": [
    "Pelajaran 09",
    "Latihan Grammar",
-   "[Kata Benda] が あります／わかります／[Kata Benda] が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
+   "[Kata Benda] + が あります／わかります／[Kata Benda] + が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
    "<div class=\"line\">わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby><span class=\"blank\">［ ］</span><ruby>好<rt>す</rt></ruby>きです。</div>",
    "<div class=\"line\">わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby><span class=\"ans\">が</span><ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line\">Saya suka masakan Italia.</div><div class=\"explain\">Kata kerja/sifat tertentu (あります, わかります, 好きです, 嫌いです, 上手です, 下手です) menandai objeknya dengan が.</div>",
    "[\"が\"]"
@@ -42272,7 +42272,7 @@
   "fields": [
    "Pelajaran 09",
    "Pola 2",
-   "どんな [Kata Benda]",
+   "どんな + [Kata Benda]",
    "<p>Cara menjawab untuk kalimat tanya dengan menggunakan どんな, selain cara menjawab yang telah dipelajari pada Pelajaran 8, dapat dijawab juga dengan memberikan nama secara kongkret.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">④ どんな スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"id\">Suka olahraga apa?</div><div class=\"id\">……サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"id\">……Suka sepak bola.</div></div>",
@@ -42295,7 +42295,7 @@
   "fields": [
    "Pelajaran 09",
    "Latihan Grammar",
-   "どんな [Kata Benda]",
+   "どんな + [Kata Benda]",
    "<div class=\"line\"><span class=\"blank\">［ ］</span>スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div>",
    "<div class=\"line\"><span class=\"ans\">どんな</span>スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"line\">Suka olahraga apa?</div><div class=\"line\">……サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line\">……Suka sepak bola.</div><div class=\"explain\">Pertanyaan どんな Kata Benda dapat dijawab dengan nama konkret (contoh: サッカーが 好きです).</div>",
    "[\"どんな\"]"
@@ -45787,7 +45787,7 @@
   "fields": [
    "Pelajaran 10",
    "Pola 1",
-   "[Kata Benda] が あります／います",
+   "[Kata Benda] + が あります／います",
    "<p>あります dan います menyatakan keberadaan benda atau orang. Kalimat ini adalah kalimat yang menggambarkan secara langsung untuk menyampaikan keberadaan benda atau orang, maka digunakan untuk menyatakan [Kata Benda] dengan membubuhkan partikel が.</p><p>1) あります digunakan untuk menyatakan keberadaan benda atau tumbuhan dan lain-lainnya yang tidak bergerak dengan sendirinya.</p><hr class=\"rule-sep\"><p>2) います digunakan untuk benda atau orang yang bergerak dengan sendirinya.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">① コンピューターが あります。</div><div class=\"id\">Ada komputer.</div></div><div class=\"ex\"><div class=\"jp\">② <ruby>桜<rt>さくら</rt></ruby>が あります。</div><div class=\"id\">Ada *Sakura*.</div></div>",
@@ -45810,7 +45810,7 @@
   "fields": [
    "Pelajaran 10",
    "Latihan Grammar",
-   "[Kata Benda] が あります／います",
+   "[Kata Benda] + が あります／います",
    "<div class=\"line\">コンピューター<span class=\"blank\">［ ］</span>あります。</div>",
    "<div class=\"line\">コンピューター<span class=\"ans\">が</span>あります。</div><div class=\"line\">Ada komputer.</div><div class=\"explain\">あります (benda mati) dan います (makhluk hidup) menyatakan keberadaan; kata bendanya ditandai partikel が.</div>",
    "[\"が\"]"
@@ -45836,7 +45836,7 @@
   "fields": [
    "Pelajaran 10",
    "Pola 2",
-   "[Tempat] に [Kata Benda] が あります／います",
+   "[Tempat] + に + [Kata Benda] + が あります／います",
    "<p>Dengan menggunakan pola kalimat ini menyatakan keberadaan benda atau orang di suatu tempat.</p><p>1) Tempat untuk keberadaan benda atau orang dinyatakan dengan partikel に.</p><hr class=\"rule-sep\"><p>2) [Kata Tanya] なに digunakan untuk menanyakan benda atau orang yang berada, dan [Kata Tanya] だれ digunakan untuk menanyakan keberadaan orang.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑥ わたしの <ruby>部屋<rt>へや</rt></ruby>に <ruby>机<rt>つくえ</rt></ruby>が あります。</div><div class=\"id\">Di kamar saya ada meja.</div></div><div class=\"ex\"><div class=\"jp\">⑦ <ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさんが います。</div><div class=\"id\">Di kantor ada Sdr. Miller.</div></div>",
@@ -45859,7 +45859,7 @@
   "fields": [
    "Pelajaran 10",
    "Latihan Grammar",
-   "[Tempat] に [Kata Benda] が あります／います",
+   "[Tempat] + に + [Kata Benda] + が あります／います",
    "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby><span class=\"blank\">［ ］</span><ruby>机<rt>つくえ</rt></ruby>が あります。</div>",
    "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby><span class=\"ans\">に</span><ruby>机<rt>つくえ</rt></ruby>が あります。</div><div class=\"line\">Di kamar saya ada meja.</div><div class=\"explain\">Pola Tempat に Kata Benda が あります/います: partikel に menandai tempat keberadaan.</div>",
    "[\"に\"]"
@@ -45885,7 +45885,7 @@
   "fields": [
    "Pelajaran 10",
    "Pola 3",
-   "[Kata Benda] は [tempat] に あります／います",
+   "[Kata Benda] + は + [tempat] + に あります／います",
    "<p>Ini adalah kalimat yang menyatakan keberadaan suatu benda dari 2.tempat に [Kata Benda] が あります／います yang dijadikan topik. Di belakang [Kata Benda] digunakan は yang diletakkan di paling depan dalam kalimat. [Kata Benda] adalah hal yang telah diakui oleh kedua belah pihak yaitu si pembicara dan lawan bicara.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑩ <ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby>に あります。</div><div class=\"id\">Tokyo Disneyland terletak di prefektur Chiba.</div></div><div class=\"ex\"><div class=\"jp\">⑪ ミラーさんは <ruby>事務所<rt>じむしょ</rt></ruby>に います。</div><div class=\"id\">Sdr. Miller ada di kantor.</div></div>",
@@ -45908,7 +45908,7 @@
   "fields": [
    "Pelajaran 10",
    "Latihan Grammar",
-   "[Kata Benda] は [tempat] に あります／います",
+   "[Kata Benda] + は + [tempat] + に あります／います",
    "<div class=\"line\"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby><span class=\"blank\">［ ］</span>あります。</div>",
    "<div class=\"line\"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby><span class=\"ans\">に</span>あります。</div><div class=\"line\">Tokyo Disneyland terletak di prefektur Chiba.</div><div class=\"explain\">Pola Kata Benda は tempat に あります/います menempatkan kata benda yang sudah dikenal sebagai topik di depan.</div>",
    "[\"に\"]"
@@ -45934,7 +45934,7 @@
   "fields": [
    "Pelajaran 10",
    "Pola 4",
-   "[Kata Benda₁ (benda/orang/tempat)] の [Kata Benda₂ (posisi)]",
+   "[Kata Benda₁ (benda/orang/tempat)] + の + [Kata Benda₂ (posisi)]",
    "<p>うえ, した, まえ, うしろ, みぎ, ひだり, なか, そと, となり, ちかく, あいだ dan lain-lainnya menunjukkan hubungan posisi antara [Kata Benda₁] dan [Kata Benda₂].</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"id\">Di atas meja ada foto.</div></div><div class=\"ex\"><div class=\"jp\">⑯ <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に あります。</div><div class=\"id\">Kantor pos ada di sebelah bank.</div></div>",
@@ -45957,7 +45957,7 @@
   "fields": [
    "Pelajaran 10",
    "Latihan Grammar",
-   "[Kata Benda₁ (benda/orang/tempat)] の [Kata Benda₂ (posisi)]",
+   "[Kata Benda₁ (benda/orang/tempat)] + の + [Kata Benda₂ (posisi)]",
    "<div class=\"line\"><ruby>机<rt>つくえ</rt></ruby><span class=\"blank\">［ ］</span><ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div>",
    "<div class=\"line\"><ruby>机<rt>つくえ</rt></ruby><span class=\"ans\">の</span><ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line\">Di atas meja ada foto.</div><div class=\"explain\">Kata Benda₁ の Kata Benda₂ (posisi): の menghubungkan benda dengan posisi (うえ, した, となり, あいだ, dll.).</div>",
    "[\"の\"]"
@@ -45983,7 +45983,7 @@
   "fields": [
    "Pelajaran 10",
    "Pola 5",
-   "[Kata Benda₁] や [Kata Benda₂]",
+   "[Kata Benda₁] + や + [Kata Benda₂]",
    "<p>Partikel と yang telah dipelajari di Pelajaran 4 digunakan untuk menyebutkan semua [Kata Benda] secara setara, sedangkan partikel や mengambil beberapa hal saja yang mewakili (lebih dari dua) untuk menyebutkannya secara setara. Adakalanya untuk menyatakan bahwa masih ada [Kata Benda] yang tidak disebutkan secara jelas, dengan membubuhkan など di belakang [Kata Benda] yang disebut terakhir.</p>",
    "",
    "<div class=\"ex\"><div class=\"jp\">⑲ <ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby>や <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"id\">Di dalam kotak ada surat dan foto.</div></div><div class=\"ex\"><div class=\"jp\">⑳ <ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby>や <ruby>写真<rt>しゃしん</rt></ruby>などが あります。</div><div class=\"id\">Di dalam kotak ada surat, foto dan lain-lainnya.</div></div>",
@@ -46006,7 +46006,7 @@
   "fields": [
    "Pelajaran 10",
    "Latihan Grammar",
-   "[Kata Benda₁] や [Kata Benda₂]",
+   "[Kata Benda₁] + や + [Kata Benda₂]",
    "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby><span class=\"blank\">［ ］</span><ruby>写真<rt>しゃしん</rt></ruby>が あります。</div>",
    "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby><span class=\"ans\">や</span><ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line\">Di dalam kotak ada surat dan foto.</div><div class=\"explain\">や menyebut beberapa hal yang mewakili (masih ada yang lain); など dapat ditambahkan di belakang.</div>",
    "[\"や\"]"

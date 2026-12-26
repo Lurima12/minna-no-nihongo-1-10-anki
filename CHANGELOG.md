@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Pattern plus signs)
+- Judul pola grammar kini memakai tanda `+` di antara komponen berpola: contoh `[Kata Benda (waktu)] に [Kata Kerja]` → `[Kata Benda (waktu)] + に + [Kata Kerja]`; berlaku di kartu Pola (depan & belakang) dan Meta Latihan (Bunpo). Alternatif `／` dipisah per segmen; teks penjelasan Latin (`dan lain-lain`, `(kalimat tanya)`, `yang berfungsi…`) tidak diberi `+`. Rebuild + checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Grammar separators)
 - Pola rule text: garis pemisah pendek `<hr class="rule-sep">` (38% lebar, warna aksen, centered) ditambahkan antar sub-poin bernomor (`1)`, `2)`, …) — 10 kartu Pola terdampak. Rebuild + checks 11/11 PASS.
 

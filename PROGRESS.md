@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Garis pemisah pendek antar sub-poin bernomor di teks aturan Pola (.rule-sep); 10 kartu Pola; rebuild 11/11 PASS
+last_change:    Judul pola diberi tanda '+' antar komponen ([Kata Benda (waktu)] + に + [Kata Kerja]); semua kartu Pola & Meta Latihan (Bunpo); 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -76,6 +76,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — Latihan front bersih: `LATIHAN_FRONT_INNER` tanpa `{{Meta}}`; `mask_answer_text` masking bacaan kana (termasuk bentuk berspasi) di prompt Kotoba; `check.py` C7 `latihan_front_pure=True`, C11 leaks=0; 1.692 note / 2.449 kartu; 11/11 PASS.
 
 - 2026-12-26 — Separator aturan Pola: `render_rule_html` menyisipkan `<hr class="rule-sep">` sebelum sub-poin bernomor berikutnya; CSS garis pendek centered warna aksen; 10 kartu Pola ber-separator; check 11/11 PASS.
+
+- 2026-12-26 — Judul pola `+`: `plus_pattern_md` di `build.py` dipakai di `bracket_title` (Pola qfmt/afmt + Latihan Grammar Meta); contoh L4-3 → `[Kata Benda (waktu)] + に + [Kata Kerja]`; rebuild + check 11/11 PASS.
 
 ## Verification log
 

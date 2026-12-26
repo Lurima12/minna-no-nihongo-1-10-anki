@@ -69,6 +69,7 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 
 ### Grammar presentation
 
+- **Tanda `+` pada judul pola:** komponen berpola dipisah `+` (mis. `[Kata Benda (waktu)] + に + [Kata Kerja]`, `[Kata Benda₁] + は + [Kata Benda₂] + です`); alternatif `／` diformat per segmen; teks Latin seperti `dan lain-lain` / `(kalimat tanya)` tidak diberi `+`.
 - **Kurung siku pemisah peran:** `Kata Benda₁` → `[Kata Benda₁]`, `Kata Benda₂` → `[Kata Benda₂]`, `Kata Benda (waktu)` → `[Kata Benda (waktu)]`, `Kata Kerja` → `[Kata Kerja]`, `Kata Kerja Transitif` → `[Kata Kerja Transitif]`, `Kata Sifat` → `[Kata Sifat]`, `Kata Tanya`, `Kata Keterangan`, `Kata Bantu Bilangan`, dan di judul pola `tempat`/`Tempat` → `[tempat]`/`[Tempat]`. Diterapkan di judul Pola, judul di Latihan Grammar, paragraf aturan, catatan, dan sel tabel; **tidak** pada kalimat contoh asli.
 - **Furigana (CR-6):** ruby HTML; `rt` 0.45em digeser ke atas (`top:-.25em`). **Default tersembunyi:** JS menambahkan kelas `furi-hidden` ke `.mn` (CSS `ruby rt { visibility:hidden; opacity:0 }`), klik pada `<ruby>` men-toggle kelas `show-rt` sehingga furigana muncul/hilang. Tanpa JS, furigana tetap tampil (progressive enhancement).
 - **Warna aksen kategori:** Kosakata terakota `#b4532a`, Grammar teal `#1f6b66`, Simulasi JLPT indigo `#4946a5`, Latihan plum `#973c72` (versi gelap: `#f2a36f`, `#7fd4cb`, `#aaa6ff`, `#f09ac8`). Tiap kartu dibungkus panel `.mn` dengan garis aksen atas, sudut membulat, dan latar panel.
