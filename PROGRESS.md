@@ -5,8 +5,8 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Tombol Periksa + feedback JS di Latihan dihapus; type-in native murni; rebuild 11/11 PASS
-next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
+last_change:    Variasi JLPT ditambah: Yomi (kanji→kana) 10, Hyoki (kana→kanji) 10, Bunpou 2 ★ 20; total JLPT 80 (8/pelajaran); 1.732 note / 2.489 kartu; 11/11 PASS
+next:           user imports export/minna-1-10.apkg (1.732 notes / 2.489 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
 
@@ -27,19 +27,19 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 
 ## Coverage per lesson (final, `data/coverage.json`)
 
-| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT | Latihan Kosakata | Latihan Grammar | Kartu |
+| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT (Isian/Yomi/Hyoki/★) | Latihan Kosakata | Latihan Grammar | Kartu |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 01 | 98 | 98 | 0 | 6 | 4 | 95 | 6 | 307 |
-| 02 | 66 | 46 | 20 | 8 | 4 | 45 | 7 | 176 |
-| 03 | 60 | 60 | 0 | 6 | 4 | 60 | 4 | 194 |
-| 04 | 71 | 71 | 0 | 6 | 4 | 69 | 6 | 227 |
-| 05 | 77 | 77 | 0 | 7 | 4 | 77 | 7 | 249 |
-| 06 | 97 | 95 | 2 | 8 | 4 | 95 | 7 | 306 |
-| 07 | 81 | 81 | 0 | 6 | 4 | 81 | 6 | 259 |
-| 08 | 85 | 85 | 0 | 8 | 4 | 85 | 7 | 274 |
-| 09 | 85 | 85 | 0 | 5 | 4 | 81 | 5 | 265 |
-| 10 | 59 | 59 | 0 | 6 | 4 | 58 | 6 | 192 |
-| **Total** | **779** | **757** | **22** | **66** | **40** | **746** | **61** | **2.449** |
+| 01 | 98 | 98 | 0 | 6 | 8 | 95 | 6 | 311 |
+| 02 | 66 | 46 | 20 | 8 | 8 | 45 | 7 | 180 |
+| 03 | 60 | 60 | 0 | 6 | 8 | 60 | 4 | 198 |
+| 04 | 71 | 71 | 0 | 6 | 8 | 69 | 6 | 231 |
+| 05 | 77 | 77 | 0 | 7 | 8 | 77 | 7 | 253 |
+| 06 | 97 | 95 | 2 | 8 | 8 | 95 | 7 | 310 |
+| 07 | 81 | 81 | 0 | 6 | 8 | 81 | 6 | 263 |
+| 08 | 85 | 85 | 0 | 8 | 8 | 85 | 7 | 278 |
+| 09 | 85 | 85 | 0 | 5 | 8 | 81 | 5 | 269 |
+| 10 | 59 | 59 | 0 | 6 | 8 | 58 | 6 | 196 |
+| **Total** | **779** | **757** | **22** | **66** | **80** | **746** | **61** | **2489** |
 
 Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tanpa contoh = CR-1 (hanya Pola). `Latihan Kosakata` = 746 dari 757 note dua arah (bacaan kana bersih; 11 dilewati karena kanonik mengandung Latin/angka). `1 arah` = 20 marga + `たまご` + `毎日屋`.
 
@@ -94,6 +94,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — Native type-in: bandingkan `wanikani-anki-deck/src/models.py` (pakai `{{type:...}}` → `input#typeans`; AnkiDroid hanya mendukung yang native). Latihan diubah ke `{{type:Typed}}`; field `Typed` ditambah; JS `getElementById('typeans')`; CSS `input#typeans`; CSV Latihan + kolom Typed; `node --check` 0 error; rebuild + check 11/11 PASS; total tetap 1.692 note / 2.449 kartu.
 
 - 2026-12-26 — Latihan tanpa tombol Periksa: `LATIHAN_FRONT_INNER` hanya chip + prompt + `{{type:Typed}}` + typehint; script/feedback/`TYPEIN_JS` dihapus dari template; CSS tombol dihapus; check C7 `latihan_native=True`; 11/11 PASS.
+
+- 2026-12-26 — CR-9 variasi JLPT: `content_jlpt_variants.py` (HYOKI 20: 10 Yomi + 10 Hyoki; BUNPOU2 20); field `Variant` ditambah; JLPT 40 → 80 soal (8/pelajaran); `check.py` C6 komposisi varian + C9 pengecualian `.q-target`/Hyoki options; `ruby_keep` menjaga spasi fragmen; rebuild 1.732 note / 2.489 kartu; 11/11 PASS.
 
 ## Verification log
 

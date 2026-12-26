@@ -12,6 +12,11 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Added — 2026-12-26 (CR-9: JLPT variations Yomi, Hyoki, Bunpou 2 ★)
+- Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Isian + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
+- Template JLPT: field baru `Variant` (chip `Pelajaran XX · Simulasi JLPT · Varian`), gaya `.q-target` (garis bawah aksen), `.blank.star` (kotak ★), `.line.inst` untuk instruksi Yomi/Hyoki, spasi antar fragmen dipertahankan (`ruby_keep`).
+- `check.py` C6 diperbarui (komposisi varian per pelajaran, 4 blank + ★, q-target) dan C9 pengecualian terbatas untuk Hyoki. Total 1.732 note / 2.489 kartu; checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Remove Periksa button)
 - Tombol Periksa, blok feedback, dan script pengecekan kustom di kartu Latihan dihapus (tidak berfungsi di AnkiDroid). Kartu Latihan kini murni type-in native `{{type:Typed}}`: ketik jawaban (hiragana/katakana/romaji) lalu tekan Tampilkan Jawaban untuk melihat kunci + penjelasan. Petunjuk teks tetap ada. Field `Accepted` dan `src/typein.js` disimpan sebagai data referensi. Rebuild + checks 11/11 PASS.
 

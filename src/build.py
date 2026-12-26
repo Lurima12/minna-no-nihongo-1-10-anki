@@ -14,10 +14,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from parse_md import to_ruby_html, base_reading, strip_ruby_md  # noqa: E402
+from parse_md import to_ruby_html, base_reading, strip_ruby_md, RE_RUBY  # noqa: E402
 from content_en import EN  # noqa: E402
 from content_cloze import CLOZE  # noqa: E402
 from content_jlpt import JLPT  # noqa: E402
+from content_jlpt_variants import HYOKI, BUNPOU2  # noqa: E402
 
 import genanki  # noqa: E402
 
@@ -48,7 +49,7 @@ ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; col
 .mn.furi-hidden ruby { cursor:pointer; }
 .mn.furi-hidden ruby rt { visibility:hidden; opacity:0; }
 .mn.furi-hidden ruby.show-rt rt { visibility:visible; opacity:1; }
-.chip { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 14px; margin-bottom:14px; }
+.chip { display:inline-block; max-width:100%; font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 14px; margin-bottom:14px; line-height:1.5; }
 .term { font-size:44px; font-weight:700; line-height:1.8; letter-spacing:.02em; }
 .reading { display:inline-block; font-size:19px; color:var(--teal); background:var(--teal-soft); border-radius:999px; padding:2px 16px; margin:4px 0 10px; letter-spacing:.06em; }
 .meaning { font-size:27px; font-weight:600; line-height:1.5; }
@@ -82,6 +83,9 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .line.id { font-size:16px !important; color:var(--muted); margin-top:-4px; line-height:1.65 !important; }
 .line.reply { margin-top:10px; }
 .line.reply::before { content:"→ "; color:var(--accent); font-weight:700; }
+.line.inst { font-size:16px; color:var(--muted); margin-top:6px; }
+.q-target { font-weight:700; border-bottom:2px solid var(--accent); padding:0 2px; }
+.blank.star { border-style:solid; border-width:2px; background:var(--accent); color:#fff; }
 .blank { display:inline-block; min-width:2.6em; padding:0 .5em; border-radius:9px; border:1.5px dashed var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:700; line-height:1.5; }
 .ans { font-weight:700; color:var(--accent); background:var(--accent-soft); border-radius:7px; padding:0 .28em; }
 .explain { display:inline-block; max-width:640px; margin:16px auto 0; font-size:16.5px; line-height:1.75; color:var(--ink); background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:12px; padding:10px 18px; text-align:center; }
@@ -308,7 +312,7 @@ POLA_A = """<div class="mn cat-grammar">
 MODEL_POLA = genanki.Model(did("model:grammar-pola"), "Minna Grammar — Pola", fields=[{'name': f} for f in POLA_FIELDS], templates=[
     {"name": "Pola", "qfmt": furi(POLA_Q), "afmt": furi(POLA_A)}], css=CSS)
 
-JLPT_FIELDS = ["Lesson", "Ref", "Question", "Options", "Answer", "AnswerText", "Full", "Explanation"]
+JLPT_FIELDS = ["Lesson", "Variant", "Ref", "Question", "Options", "Answer", "AnswerText", "Full", "Explanation"]
 JLPT_JS = """
 (function(){
   window.__jlptPick = function(btn){
@@ -328,7 +332,7 @@ JLPT_JS = """
   };
 })();
 """
-JLPT_FRONT_INNER = """<div class="chip">{{Lesson}} · Simulasi JLPT</div>
+JLPT_FRONT_INNER = """<div class="chip">{{Lesson}} · Simulasi JLPT · {{Variant}}</div>
 <div class="sentence">{{Question}}</div>
 <div class="options">{{Options}}</div>
 <div id="answer-key" style="display:none">{{Answer}}</div>
@@ -558,6 +562,45 @@ def bracket_title(g):
     return to_ruby_html(plus_pattern_md(bracket_terms_md(g["title_md"], title=True)))
 
 
+
+def ruby_keep(s):
+    """Like to_ruby_html but keeps leading/trailing spaces (needed when joining sentence fragments)."""
+    return RE_RUBY.sub(lambda m: f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>", s)
+
+
+def render_hyoki_sentence(sentence_md):
+    """Convert '... [[target]] ...' to html with <span class="q-target"> and return (html, target_md)."""
+    parts = re.split(r"\[\[(.+?)\]\]", sentence_md)
+    html, target = "", ""
+    for idx, part in enumerate(parts):
+        if idx % 2 == 0:
+            html += ruby_keep(part)
+        else:
+            target = part
+            html += f'<span class="q-target">{ruby_keep(part)}</span>'
+    return html, target
+
+
+def render_bunpou2(sentence_md, opts_md, seq):
+    """Star ordering: sentence has four ＿＿ blanks (3rd is ★); seq = option indices in blank order."""
+    parts = sentence_md.split("＿＿")
+    if len(parts) != 5:
+        raise ValueError(f"bunpou2 sentence needs 4 blanks: {sentence_md!r}")
+    q = ""
+    for k in range(4):
+        span = '<span class="blank star">★</span>' if k == 2 else '<span class="blank">＿</span>'
+        q += ruby_keep(parts[k]) + span
+    q += ruby_keep(parts[4])
+    full = ""
+    for k in range(4):
+        frag = ruby_keep(opts_md[seq[k]])
+        if k == 2:
+            frag = f'<span class="ans">{frag}</span>'
+        full += ruby_keep(parts[k]) + frag
+    full += ruby_keep(parts[4])
+    return f'<div class="line">{q}</div>', f'<div class="line">{full}</div>', seq[2]
+
+
 def main():
     os.makedirs(CSVDIR, exist_ok=True)
     lessons = {}
@@ -649,10 +692,10 @@ def main():
             if not any(g["num"] == sec for g in d["grammar"]):
                 problems.append(f"L{n}: cloze spec for missing section {sec}")
 
-        # ---- JLPT simulation ----
+        # ---- JLPT simulation: Isian (4) + Yomi/Hyoki (2) + Bunpou 2 ★ (2) ----
         items = JLPT.get(n, [])
         if len(items) != 4:
-            problems.append(f"L{n}: JLPT items = {len(items)} (expected 4)")
+            problems.append(f"L{n}: JLPT isian items = {len(items)} (expected 4)")
         for k, it in enumerate(items, 1):
             if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or not (0 <= it["ans"] < 4):
                 problems.append(f"L{n} JLPT {k}: invalid options/answer")
@@ -663,11 +706,65 @@ def main():
             ans_text = to_ruby_html(it["opts"][it["ans"]])
             q_html = format_dialogue_html(it["q"])
             full = format_dialogue_html(it["q"], f'<span class="ans">{ans_text}</span>')
-            fields = [f"Pelajaran {n:02d}", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            fields = [f"Pelajaran {n:02d}", "Isian", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-{k}"), "model": "jlpt", "fields": fields,
-                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived"],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": it["ans"],
+                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "isian"],
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": it["ans"], "variant": "Isian",
+            })
+
+        hy = HYOKI.get(n, [])
+        if len(hy) != 2:
+            problems.append(f"L{n}: HYOKI items = {len(hy)} (expected 2)")
+        for k, it in enumerate(hy, 1):
+            if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or not (0 <= it["ans"] < 4):
+                problems.append(f"L{n} HYOKI {k}: invalid options/answer")
+                continue
+            variant = "Yomi" if it["kind"] == "reading" else "Hyoki"
+            letters = "ABCD"
+            sent_html, target = render_hyoki_sentence(it["sentence"])
+            instr = "＿＿の ことばの よみかたは どれですか。" if variant == "Yomi" else "＿＿の ことばは どう かきますか。"
+            q_html = f'<div class="line">{sent_html}</div><div class="line inst">{instr}</div>'
+            opts_html = "".join(
+                f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
+                for j, o in enumerate(it["opts"]))
+            if variant == "Hyoki":
+                # whole-word ruby works for kanji + okurigana (e.g. 静か(しずか))
+                ans_text = f'<ruby>{it["opts"][it["ans"]]}<rt>{target}</rt></ruby>'
+                full = f'<div class="line">{sent_html}</div><div class="line reply">{target} → {ans_text}</div>'
+            else:
+                ans_text = to_ruby_html(it["opts"][it["ans"]])
+                full = f'<div class="line">{sent_html}</div><div class="line reply"><span class="q-target">{to_ruby_html(target)}</span> → {ans_text}</div>'
+            fields = [f"Pelajaran {n:02d}", variant, "Hyoki/Yomi", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            notes.append({
+                "guid": guid_for(f"jlpt-L{n:02d}-hyoki-{k}"), "model": "jlpt", "fields": fields,
+                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "hyoki-yomi", variant.lower()],
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-hyoki-{k}", "cards": 1, "ans": it["ans"], "variant": variant,
+            })
+
+        bp = BUNPOU2.get(n, [])
+        if len(bp) != 2:
+            problems.append(f"L{n}: BUNPOU2 items = {len(bp)} (expected 2)")
+        for k, it in enumerate(bp, 1):
+            seq = it["seq"]
+            if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or sorted(seq) != [0, 1, 2, 3]:
+                problems.append(f"L{n} BUNPOU2 {k}: invalid options/sequence")
+                continue
+            letters = "ABCD"
+            try:
+                q_html, full_html, ans_idx = render_bunpou2(it["sentence"], it["opts"], seq)
+            except ValueError as e:
+                problems.append(f"L{n} BUNPOU2 {k}: {e}")
+                continue
+            opts_html = "".join(
+                f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
+                for j, o in enumerate(it["opts"]))
+            ans_text = to_ruby_html(it["opts"][ans_idx])
+            fields = [f"Pelajaran {n:02d}", "Bunpou 2 ★", "Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, it["exp"]]
+            notes.append({
+                "guid": guid_for(f"jlpt-L{n:02d}-bunpou2-{k}"), "model": "jlpt", "fields": fields,
+                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou2"],
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-bunpou2-{k}", "cards": 1, "ans": ans_idx, "variant": "Bunpou 2 ★",
             })
 
     if problems:
@@ -761,6 +858,10 @@ def main():
             "vocab_one_way": sum(1 for x in lnotes if x["kind"] == "vocab" and x["cards"] == 1),
             "pola": sum(1 for x in lnotes if x["kind"] == "pola"),
             "jlpt": sum(1 for x in lnotes if x["kind"] == "jlpt"),
+            "jlpt_isian": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Isian"),
+            "jlpt_yomi": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Yomi"),
+            "jlpt_hyoki": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Hyoki"),
+            "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bunpou 2 ★"),
             "latihan_kosakata": sum(1 for x in lnotes if x["kind"] == "latihan_kosakata"),
             "latihan_grammar": sum(1 for x in lnotes if x["kind"] == "latihan_grammar"),
             "cards": sum(x["cards"] for x in lnotes),

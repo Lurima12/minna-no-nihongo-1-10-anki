@@ -1,13 +1,13 @@
 {
  "root_deck": "Minna no Nihongo I (Pelajaran 1 - 10)",
- "notes_total": 1692,
- "cards_total": 2449,
+ "notes_total": 1732,
+ "cards_total": 2489,
  "counts_by_kind": {
   "vocab": 779,
   "latihan_kosakata": 746,
   "pola": 66,
   "latihan_grammar": 61,
-  "jlpt": 40
+  "jlpt": 80
  },
  "models": {
   "kosakata": {
@@ -105,7 +105,7 @@
   "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT": 9215377765131295022
  },
  "apkg": "export/minna-1-10.apkg",
- "apkg_sha256": "d6b7728b2d8699c7f57d8cb44a2589eff85359c915a656a015b909eece2ac330",
+ "apkg_sha256": "b66b4a4f7953f1e0ccb03783ed91c735feccabc1a2f180ca55bded0dfb565ad9",
  "csv": [
   {
    "file": "csv/kosakata_all.csv",
@@ -197,47 +197,47 @@
   },
   {
    "file": "csv/jlpt_all.csv",
-   "rows": 40
+   "rows": 80
   },
   {
    "file": "csv/jlpt_L01.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L02.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L03.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L04.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L05.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L06.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L07.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L08.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L09.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/jlpt_L10.csv",
-   "rows": 4
+   "rows": 8
   },
   {
    "file": "csv/latihan_kosakata_all.csv",
@@ -334,10 +334,14 @@
    "vocab_two_way": 98,
    "vocab_one_way": 0,
    "pola": 6,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 95,
    "latihan_grammar": 6,
-   "cards": 307,
+   "cards": 311,
    "source_vocab_rows": 98,
    "source_grammar_sections": 6
   },
@@ -346,10 +350,14 @@
    "vocab_two_way": 46,
    "vocab_one_way": 20,
    "pola": 8,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 45,
    "latihan_grammar": 7,
-   "cards": 176,
+   "cards": 180,
    "source_vocab_rows": 66,
    "source_grammar_sections": 8
   },
@@ -358,10 +366,14 @@
    "vocab_two_way": 60,
    "vocab_one_way": 0,
    "pola": 6,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 60,
    "latihan_grammar": 4,
-   "cards": 194,
+   "cards": 198,
    "source_vocab_rows": 60,
    "source_grammar_sections": 6
   },
@@ -370,10 +382,14 @@
    "vocab_two_way": 71,
    "vocab_one_way": 0,
    "pola": 6,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 69,
    "latihan_grammar": 6,
-   "cards": 227,
+   "cards": 231,
    "source_vocab_rows": 71,
    "source_grammar_sections": 6
   },
@@ -382,10 +398,14 @@
    "vocab_two_way": 77,
    "vocab_one_way": 0,
    "pola": 7,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 77,
    "latihan_grammar": 7,
-   "cards": 249,
+   "cards": 253,
    "source_vocab_rows": 77,
    "source_grammar_sections": 7
   },
@@ -394,10 +414,14 @@
    "vocab_two_way": 95,
    "vocab_one_way": 2,
    "pola": 8,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 95,
    "latihan_grammar": 7,
-   "cards": 306,
+   "cards": 310,
    "source_vocab_rows": 97,
    "source_grammar_sections": 8
   },
@@ -406,10 +430,14 @@
    "vocab_two_way": 81,
    "vocab_one_way": 0,
    "pola": 6,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 81,
    "latihan_grammar": 6,
-   "cards": 259,
+   "cards": 263,
    "source_vocab_rows": 81,
    "source_grammar_sections": 6
   },
@@ -418,10 +446,14 @@
    "vocab_two_way": 85,
    "vocab_one_way": 0,
    "pola": 8,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 85,
    "latihan_grammar": 7,
-   "cards": 274,
+   "cards": 278,
    "source_vocab_rows": 85,
    "source_grammar_sections": 8
   },
@@ -430,10 +462,14 @@
    "vocab_two_way": 85,
    "vocab_one_way": 0,
    "pola": 5,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 81,
    "latihan_grammar": 5,
-   "cards": 265,
+   "cards": 269,
    "source_vocab_rows": 85,
    "source_grammar_sections": 5
   },
@@ -442,10 +478,14 @@
    "vocab_two_way": 59,
    "vocab_one_way": 0,
    "pola": 6,
-   "jlpt": 4,
+   "jlpt": 8,
+   "jlpt_isian": 4,
+   "jlpt_yomi": 1,
+   "jlpt_hyoki": 1,
+   "jlpt_bunpou2": 2,
    "latihan_kosakata": 58,
    "latihan_grammar": 6,
-   "cards": 192,
+   "cards": 196,
    "source_vocab_rows": 59,
    "source_grammar_sections": 6
   }

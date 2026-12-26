@@ -6,7 +6,7 @@ Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **S
 
 | File | Isi |
 | --- | --- |
-| `export/minna-1-10.apkg` | Paket Anki siap impor (**1.692 note · 2.449 kartu**) |
+| `export/minna-1-10.apkg` | Paket Anki siap impor (**1.732 note · 2.489 kartu**) |
 | `export/csv/*.csv` | 55 CSV (header = nama field + Tags): `kosakata`, `pola`, `jlpt`, `latihan_kosakata`, `latihan_grammar` — masing-masing `*_all.csv` + `*_L01..L10.csv` |
 | `data/coverage.json`, `data/manifest.json` | Laporan cakupan & manifest build |
 | `checks/latest.json`, `checks/history.log` | Hasil verifikasi terakhir (11/11 lolos) |
@@ -36,10 +36,10 @@ Minna no Nihongo I (Pelajaran 1 - 10)
 | Kosakata dua arah | 757 | 1.514 | JP→ID dan ID→JP; English gloss turunan (`derived-en`) di kedua sisi |
 | Kosakata satu arah | 22 | 22 | 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) — hanya JP→ID |
 | Grammar — Pola | 66 | 66 | Subdeck `Pelajaran XX::Grammar`; 1 per bagian `IV. Keterangan Tata Bahasa`; label peran ditulis dalam kurung siku: `[Kata Benda₁] は [Kata Benda₂] です` |
-| Simulasi JLPT | 40 | 40 | 4 soal/pelajaran; semua opsi bisa diklik (hijau = benar, merah = salah); kanji berfurigana; turunan, bukan soal asli |
+| Simulasi JLPT | 80 | 80 | 8 soal/pelajaran: **4 Isian** (rumpang), **1 Yomi** (kanji tebal → pilih hiragana), **1 Hyoki** (hiragana tebal → pilih kanji), **2 Bunpou 2 ★** (susun kalimat / soal bintang); semua opsi bisa diklik; kanji berfurigana (pilihan kanji Hyoki sengaja tanpa furigana); turunan, bukan soal asli |
 | Latihan — Kotoba (type-in) | 746 | 746 | Subdeck `Pelajaran XX::Latihan::Kotoba` (tag `latihan-kotoba`, chip `Latihan Kotoba`); arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
 | Latihan — Bunpo (type-in) | 61 | 61 | Subdeck `Pelajaran XX::Latihan::Bunpo` (tag `latihan-bunpo`, chip `Latihan Bunpo`); kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
-| **Total** | **1.692** | **2.449** | |
+| **Total** | **1.732** | **2.489** | |
 
 ### Tampilan
 
@@ -67,7 +67,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 - `src/content_en.py` — English gloss (urutan = `data/lessons-XX.json` → `vocab`).
 - `src/content_cloze.py` — definisi blank untuk Latihan Grammar.
-- `src/content_jlpt.py` — bank soal Simulasi JLPT (kanji berfurigana).
+- `src/content_jlpt.py` — bank soal Simulasi JLPT tipe Isian (kanji berfurigana).
+- `src/content_jlpt_variants.py` — bank soal Yomi, Hyoki, dan Bunpou 2 ★ (soal bintang).
 - Kartu Latihan type-in memakai field native Anki `{{type:Typed}}` (`#typeans`) agar keyboard HP (AnkiDroid/AnkiMobile) muncul otomatis. Ketik jawaban (hiragana/katakana/romaji) lalu tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan — tanpa tombol Periksa.
 - `src/typein.js` — normalisasi jawaban type-in (hiragana/katakana/romaji → hiragana) yang disematkan ke kartu Latihan.
 - `src/parse_md.py` — parser tabel & grammar + konversi furigana ke ruby.

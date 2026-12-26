@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:51:59+00:00",
+ "generated_at": "2026-12-26T08:11:17+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -36,15 +36,15 @@
   },
   {
    "id": "C6",
-   "name": "JLPT simulation (4 per lesson, 4 unique clickable options A-D, answer + explanation, derived tag)",
+   "name": "JLPT simulation (per lesson: 4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 8; clickable options, answer + explanation, derived tag)",
    "pass": true,
-   "detail": "items=40 "
+   "detail": "items=80 "
   },
   {
    "id": "C7",
    "name": "Deck integrity + CSV mirror",
    "pass": true,
-   "detail": "zip_ok notes=1692 cards=2449 decks=72 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_native=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
+   "detail": "zip_ok notes=1732 cards=2489 decks=72 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_native=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=80, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
   },
   {
    "id": "C8",
@@ -72,15 +72,15 @@
   }
  ],
  "headline": {
-  "notes": 1692,
-  "cards": 2449,
+  "notes": 1732,
+  "cards": 2489,
   "counts_by_kind": {
    "vocab": 779,
    "latihan_kosakata": 746,
    "pola": 66,
    "latihan_grammar": 61,
-   "jlpt": 40
+   "jlpt": 80
   },
-  "apkg_bytes": 1294554
+  "apkg_bytes": 1343706
  }
 }

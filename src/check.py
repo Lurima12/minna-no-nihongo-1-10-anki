@@ -98,25 +98,37 @@ def main():
         gbad.append(f"rumpang notes still present: {stale_rumpang}")
     add("C5", "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 5 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in range(1,11))} pola={sum(1 for x in notes if x['kind']=='pola')} latihan_grammar={sum(1 for x in notes if x['kind']=='latihan_grammar')} rumpang_in_grammar={stale_rumpang} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
 
-    # C6 JLPT simulation
+    # C6 JLPT simulation (Isian + Yomi + Hyoki + Bunpou 2 ★)
     jbad = []
+    jtotal = 0
     for n in range(1, 11):
         items = [x for x in notes if x["kind"] == "jlpt" and x["lesson"] == n]
-        if len(items) != 4:
-            jbad.append(f"L{n}: count={len(items)}")
+        vc = {}
         for it in items:
-            opts = re.findall(r'<button[^>]*class="opt"[^>]*data-letter="([A-D])"[^>]*>\1\. (.+?)</button>', it["fields"][3])
+            vc[it["fields"][1]] = vc.get(it["fields"][1], 0) + 1
+        for v, want in (("Isian", 4), ("Yomi", 1), ("Hyoki", 1), ("Bunpou 2 ★", 2)):
+            if vc.get(v, 0) != want:
+                jbad.append(f"L{n}: {v}={vc.get(v, 0)} (expected {want})")
+        for it in items:
+            jtotal += 1
+            variant = it["fields"][1]
+            qfield, opts_field, ans, exp = it["fields"][3], it["fields"][4], it["fields"][5], it["fields"][8]
+            opts = re.findall(r'<button[^>]*class="opt"[^>]*data-letter="([A-D])"[^>]*>\1\. (.+?)</button>', opts_field)
             if len(opts) != 4 or len({o[0] for o in opts}) != 4:
                 jbad.append(f"{it['key']}: options invalid")
-            if it["fields"][3].count('onclick="window.__jlptPick') != 4:
+            if opts_field.count('onclick="window.__jlptPick') != 4:
                 jbad.append(f"{it['key']}: options not clickable")
-            if it["fields"][4] not in "ABCD" or not it["fields"][7].strip():
+            if ans not in "ABCD" or not exp.strip():
                 jbad.append(f"{it['key']}: answer/explanation missing")
-            if "＿＿" not in it["fields"][2]:
+            if variant == "Isian" and "＿＿" not in qfield:
                 jbad.append(f"{it['key']}: no blank in question")
+            if variant == "Bunpou 2 ★" and (qfield.count('class="blank') != 4 or 'class="blank star"' not in qfield):
+                jbad.append(f"{it['key']}: star question must have 4 blanks incl. ★")
+            if variant in ("Yomi", "Hyoki") and "q-target" not in qfield:
+                jbad.append(f"{it['key']}: hyoki/yomi question missing q-target")
             if "derived" not in it["tags"]:
                 jbad.append(f"{it['key']}: missing derived tag")
-    add("C6", "JLPT simulation (4 per lesson, 4 unique clickable options A-D, answer + explanation, derived tag)", not jbad, f"items={sum(1 for x in notes if x['kind']=='jlpt')} " + "; ".join(jbad[:8]))
+    add("C6", "JLPT simulation (per lesson: 4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 8; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} " + "; ".join(jbad[:8]))
 
     # C7 deck integrity
     apkg = os.path.join(EXPORT, "minna-1-10.apkg")
@@ -238,13 +250,19 @@ def main():
                 if re.search(f"[{KANJI}]", rest):
                     bad9.append(f"{x['key']}: bare kanji in pola field {fi}: {rest[:24]!r}")
         if x["kind"] == "jlpt":
-            plain = re.sub(r"<[^>]+>", "", x["fields"][2])
+            variant = x["fields"][1]
+            plain = re.sub(r"<[^>]+>", "", x["fields"][3])
             for a in ALLOWED_LATIN:
                 plain = plain.replace(a, "")
             if re.search(r"[A-Za-z]{2,}", plain):
                 bad9.append(f"{x['key']}: latin letters in JLPT question")
-            for fi, fname in ((2, "Question"), (3, "Options"), (5, "AnswerText"), (6, "Full")):
-                seg = re.sub(r"<ruby>.*?</ruby>", "", x["fields"][fi], flags=re.S)
+            for fi, fname in ((3, "Question"), (4, "Options"), (6, "AnswerText"), (7, "Full")):
+                seg = x["fields"][fi]
+                if variant in ("Yomi", "Hyoki") and fi in (3, 7):
+                    seg = re.sub(r'<span class="q-target">.*?</span>', "", seg, flags=re.S)
+                if variant == "Hyoki" and fi == 4:
+                    continue  # kanji choices deliberately carry no furigana in Hyoki (would reveal the reading)
+                seg = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
                 if re.search(f"[{KANJI}]", seg):
                     bad9.append(f"{x['key']}: bare kanji in JLPT {fname}")
     add("C9", "Language rules (no romaji in Japanese fields; all kanji in ruby; kana-only reading)", not bad9, f"bad={len(bad9)} " + "; ".join(bad9[:8]))
