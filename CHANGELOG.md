@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (UI polish)
+- Card CSS redesigned in `src/build.py` (applies to all 5 models): fully centered layout, warm paper palette, pill chips, rounded answer panels, dashed blank pill, option cards, gradient answer divider, compact tables/examples; light + dark (`.nightMode`/`.night_mode`) variable themes. Templates unchanged; apkg rebuilt, checks 10/10 PASS.
+
 ### Added — 2026-12-26 (M1–M3 build)
 - `src/parse_md.py`: parses 10 lessons → `data/lessons-XX.json` (779 vocab rows, 66 grammar sections, 151 numbered examples, 0 unhandled tables) with furigana→ruby alignment.
 - `src/content_en.py` (779 derived English glosses), `src/content_cloze.py` (61 cloze specs + explanations), `src/content_jlpt.py` (40 derived N5-style simulation items).

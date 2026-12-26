@@ -5,6 +5,7 @@ STATE
 milestone:      M4 — Handoff (M0–M3 done)       updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck (26 findings fixed, 10/10 lessons signed off); M1 parse (779 vocab, 66 sections); M2 content (779 EN, 61 cloze, 40 JLPT); M3 build + check (946 notes / 1,703 cards, 10/10 PASS)
 in flight:      none
+done_ui:        centered + beautified CSS applied to all 5 models; rebuilt (946 notes / 1,703 cards), checks 10/10 PASS
 next:           user reviews the deck; optional: sync corrected md back to Downloads (D9) or merge Simulasi JLPT into Grammar
 blocked by:     none; GUI import test not run (no display) — structural SQLite check passed
 ```
@@ -59,6 +60,8 @@ Notes on the numbers: `Rumpang` = grammar sections with ≥1 numbered source exa
 - Code: `src/parse_md.py`, `src/content_en.py`, `src/content_cloze.py`, `src/content_jlpt.py`, `src/build.py`, `src/check.py`
 - Generated: `data/lessons-XX.json`, `data/notes.json`, `data/manifest.json`, `data/coverage.json`, `export/minna-1-10.apkg`, `export/csv/*.csv` (44), `checks/latest.json`, `checks/history.log`
 - Scratch (gitignored): `work/pdf/pages/p-032..091.jpg`, `work/crops/`, `work/crosscheck/`, `.venv/`
+
+- 2026-12-26 — UI polish: CSS replaced in `src/build.py` (centered layout, warm palette, pills/panels, dark-mode variables); rebuilt apkg; `src/check.py` 10/10 PASS; verified all 5 models embed the new CSS in `collection.anki2`. Not run: visual screenshot (no browser/Qt renderer available in shell).
 
 ## Verification log
 
