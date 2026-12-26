@@ -90,3 +90,8 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 - **Grammar brackets:** `bracket_terms_md(text, title)` in `build.py` wraps `Kata Benda(₁|₂)?(...)`, `Kata Kerja (Transitif)`, `Kata Sifat`, `Kata Tanya`, `Kata Keterangan`, `Kata Bantu Bilangan`; in titles also `Tempat`/`tempat`. Applied to titles, rule paragraphs, notes, table cells — not to example sentences.
 - **Deck tree (CR-3):** Grammar deck only holds `pola` notes; the cloze `rumpang` model/notes were removed; the same 61 cloze specs now generate `latihan_grammar` notes in `Latihan::Grammar::Pelajaran XX`.
 - **Decisions added:** D13 Rumpang belongs to Latihan (type-in), Grammar is theory-only; D14 clickable JLPT options via JS; D15 category accent colours + light/dark variables; D16 furigana smaller with gap. D9 (sync corrected md back to Downloads) still open, non-blocking.
+
+## Deck placement final (CR-5)
+
+- Setiap `Pelajaran XX` punya 5 subdeck: `Grammar` (Pola), `Kosakata`, `Latihan (Bunpo)` (type-in grammar), `Latihan (Kotoba)` (type-in kosakata), `Simulasi JLPT`. Tidak ada cabang `Latihan` di root.
+- Tags Latihan: `latihan` + `latihan-bunpo` / `latihan-kotoba`. `build.py` membuat 5 subdeck per pelajaran di loop yang sama; `check.py` C7 mencocokkan 61 nama deck (62 baris DB dgn Default) dan C11 mencocokkan deck/tag tiap note Latihan.

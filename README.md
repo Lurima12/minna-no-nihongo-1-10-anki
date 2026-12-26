@@ -22,23 +22,22 @@ Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **S
 
 ```
 Minna no Nihongo I (1–10)
-├── Pelajaran 01 … 10
-│   ├── Kosakata        → menghafal daftar kosakata (dua arah JP↔ID + English)
-│   ├── Grammar         → penjelasan/teori pola tata bahasa saja
-│   └── Simulasi JLPT   → latihan pilihan ganda standar JLPT (opsi A–D bisa diklik)
-└── Latihan
-    ├── Kosakata::Pelajaran 01 … 10   → type-in: arti → ketik kata Jepangnya
-    └── Grammar::Pelajaran 01 … 10    → type-in: isi bagian ［ ］ (rumpang)
+└── Pelajaran 01 … Pelajaran 10
+    ├── Grammar            → penjelasan/teori pola tata bahasa saja (Pola)
+    ├── Kosakata           → menghafal daftar kosakata (dua arah JP↔ID + English)
+    ├── Latihan (Bunpo)    → type-in grammar: isi rumpang ［ ］
+    ├── Latihan (Kotoba)   → type-in kosakata: arti → ketik kata Jepang
+    └── Simulasi JLPT      → pilihan ganda standar JLPT (opsi A–D bisa diklik)
 ```
 
 | Jenis | Note | Kartu | Keterangan |
 | --- | ---: | ---: | --- |
 | Kosakata dua arah | 757 | 1.514 | JP→ID dan ID→JP; English gloss turunan (`derived-en`) di kedua sisi |
 | Kosakata satu arah | 22 | 22 | 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) — hanya JP→ID |
-| Grammar — Pola | 66 | 66 | 1 per bagian `IV. Keterangan Tata Bahasa`; label peran ditulis dalam kurung siku: `[Kata Benda₁] は [Kata Benda₂] です` |
+| Grammar — Pola | 66 | 66 | Subdeck `Pelajaran XX::Grammar`; 1 per bagian `IV. Keterangan Tata Bahasa`; label peran ditulis dalam kurung siku: `[Kata Benda₁] は [Kata Benda₂] です` |
 | Simulasi JLPT | 40 | 40 | 4 soal/pelajaran; semua opsi bisa diklik (hijau = benar, merah = salah); kanji berfurigana; turunan, bukan soal asli |
-| Latihan Kosakata (type-in) | 746 | 746 | Arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
-| Latihan Grammar (type-in) | 61 | 61 | Kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
+| Latihan (Kotoba) — type-in | 746 | 746 | Subdeck `Pelajaran XX::Latihan (Kotoba)`; arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
+| Latihan (Bunpo) — type-in | 61 | 61 | Subdeck `Pelajaran XX::Latihan (Bunpo)`; kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
 | **Total** | **1.692** | **2.449** | |
 
 ### Tampilan

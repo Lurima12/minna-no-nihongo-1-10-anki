@@ -33,18 +33,15 @@ An Anki deck for **Minna no Nihongo I Lessons 1–10**, sourced from `source/pel
 
 ```
 Minna no Nihongo I (1–10)
-├── Pelajaran 01 … Pelajaran 10
-│   ├── Kosakata        (vocab, expressions, reference tables)
-│   ├── Grammar         (Pola: teori/penjelasan tata bahasa)
-│   └── Simulasi JLPT   (clickable multiple-choice)
-└── Latihan
-    ├── Kosakata
-    │   └── Pelajaran 01 … Pelajaran 10   (type-in: arti → kata Jepang)
-    └── Grammar
-        └── Pelajaran 01 … Pelajaran 10   (type-in: isi rumpang ［ ］)
+└── Pelajaran 01 … Pelajaran 10
+    ├── Grammar            (Pola: teori/penjelasan tata bahasa)
+    ├── Kosakata           (vocab, expressions, reference tables)
+    ├── Latihan (Bunpo)    (type-in: isi rumpang ［ ］)
+    ├── Latihan (Kotoba)   (type-in: arti → kata Jepang)
+    └── Simulasi JLPT      (clickable multiple-choice)
 ```
 
-Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (vocab), `grammar`/`pola` (Pola), `jlpt`+`derived` (JLPT), `latihan`+`latihan-kosakata`/`latihan-grammar` (Latihan); `derived-en` where the English gloss appears.
+Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (vocab), `grammar`/`pola` (Pola), `jlpt`+`derived` (JLPT), `latihan`+`latihan-bunpo`/`latihan-kotoba` (Latihan); `derived-en` where the English gloss appears.
 
 ## Card types
 
@@ -84,15 +81,16 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 ## Build result (2026-12-26)
 
 - **1.692 note → 2.449 kartu**: Kosakata 779 (757 dua arah = 1.514 kartu; 22 satu arah = 22 kartu), Grammar Pola 66, Simulasi JLPT 40, Latihan Kosakata 746, Latihan Grammar 61.
-- **Deck**: 1 root + 10 Pelajaran + 30 subdeck + 23 subdeck Latihan = 64 deck (+ Anki Default = 65 baris di DB). CSV 55 file.
+- **Deck (CR-5):** 1 root + 10 Pelajaran + 10 × 5 subdeck (`Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`) = 61 deck (+ Anki Default = 62 baris di DB). CSV 55 file.
 - **CR-1:** 5 bagian tanpa contoh bernomor (L2 §7, L3 §1, L3 §5, L6 §2, L8 §1) tidak punya Latihan Grammar; hanya Pola.
 - **CR-2:** Simulasi JLPT tetap subdeck sendiri per pelajaran.
 - **CR-3 (2026-12-26):** klarifikasi user — deck Grammar hanya penjelasan/teori; kartu isian (rumpang) dipindah seluruhnya ke Latihan Grammar sebagai type-in; tipe `Grammar — Rumpang` dihapus dari deck Grammar.
 - **CR-4:** opsi JLPT bisa diklik; mode terang/gelap; warna aksen per kategori; furigana lebih kecil + berjarak; kurung siku peran di Grammar; deck Latihan type-in.
+- **CR-5 (2026-12-26):** Latihan masuk ke tiap deck pelajaran: `Pelajaran XX::Latihan (Bunpo)` (61 type-in grammar) dan `Pelajaran XX::Latihan (Kotoba)` (746 type-in kosakata); cabang `Latihan` di root dihapus. Nama pelajaran tetap `Pelajaran 01 … 10` (zero-padded) agar urutan rapi.
 
 ## Acceptance checklist
 
-- [x] R1 deck tree as above (incl. Latihan::Kosakata & Latihan::Grammar per lesson)
+- [x] R1 deck tree as above: each `Pelajaran XX` has Grammar, Kosakata, Latihan (Bunpo), Latihan (Kotoba), Simulasi JLPT
 - [x] R2 two-way vocab with ID + EN; 22 one-way notes for shared clues
 - [x] R3 coverage 779/779 parsed rows
 - [x] R4 expressions present (tag `ungkapan`)

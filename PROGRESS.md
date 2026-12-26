@@ -5,6 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
+last_change:    CR-5 — Latihan pindah ke tiap Pelajaran::Latihan (Bunpo) / Latihan (Kotoba); deck rows 62; 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -42,6 +43,8 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 
 Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tanpa contoh = CR-1 (hanya Pola). `Latihan Kosakata` = 746 dari 757 note dua arah (bacaan kana bersih; 11 dilewati karena kanonik mengandung Latin/angka). `1 arah` = 20 marga + `たまご` + `毎日屋`.
 
+- 2026-12-26 — **CR-5:** struktur akhir per pelajaran: `Pelajaran XX` → `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`; cabang `Latihan` root dihapus. 61 deck (+Default = 62 baris); note/kartu tetap 1.692/2.449.
+
 ## Key decisions
 
 - 2026-12-26 — Kickoff: `.apkg`+`.csv`; semua cakupan kosakata; dua arah + English; JLPT simulasi; subdeck per pelajaran.
@@ -62,6 +65,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - Code: `src/parse_md.py`, `src/content_en.py`, `src/content_cloze.py`, `src/content_jlpt.py`, `src/typein.js`, `src/build.py`, `src/check.py`
 - Generated: `data/lessons-XX.json`, `data/notes.json` (1.692 note), `data/manifest.json`, `data/coverage.json`, `export/minna-1-10.apkg`, `export/csv/*.csv` (55 file: kosakata, pola, jlpt, latihan_kosakata, latihan_grammar × all + L01..L10), `checks/latest.json`, `checks/history.log`
 - Scratch (gitignored): `work/`, `.venv/`
+
+- 2026-12-26 — CR-5 rebuild: `build.py` OK (1.692 note / 2.449 kartu); apkg `collection.anki2`: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan (Bunpo) 6, Latihan (Kotoba) 95, Simulasi JLPT 4; deck rows 62. `check.py`: **11/11 PASS**.
 
 ## Verification log
 

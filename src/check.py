@@ -134,11 +134,9 @@ def main():
         models_j, decks_j, _ = cur.execute("select models, decks, dconf from col").fetchone()
         decks = json.loads(decks_j)
         names = sorted(v["name"] for v in decks.values())
-        lat = f"{manifest['root_deck']}::Latihan"
         expected = ([manifest["root_deck"]] + [f"{manifest['root_deck']}::Pelajaran {n:02d}" for n in range(1, 11)]
-                    + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{s}" for n in range(1, 11) for s in ("Kosakata", "Grammar", "Simulasi JLPT")]
-                    + [lat, f"{lat}::Kosakata", f"{lat}::Grammar"]
-                    + [f"{lat}::{k}::Pelajaran {n:02d}" for n in range(1, 11) for k in ("Kosakata", "Grammar")])
+                    + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{sub}" for n in range(1, 11)
+                       for sub in ("Grammar", "Kosakata", "Latihan (Bunpo)", "Latihan (Kotoba)", "Simulasi JLPT")])
         missing = [e for e in expected if e not in names]
         guids = [g for (g,) in cur.execute("select guid from notes").fetchall()]
         # per-note field count matches model
@@ -271,8 +269,12 @@ def main():
             lat_bad.append(f"{x['key']}: front/back empty")
         if "latihan" not in x["tags"]:
             lat_bad.append(f"{x['key']}: missing latihan tag")
-        if "latihan-kosakata" not in x["tags"] and "latihan-grammar" not in x["tags"]:
-            lat_bad.append(f"{x['key']}: missing latihan kind tag")
+        want_tag = "latihan-kotoba" if x["kind"] == "latihan_kosakata" else "latihan-bunpo"
+        if want_tag not in x["tags"]:
+            lat_bad.append(f"{x['key']}: missing {want_tag} tag")
+        want_deck_suffix = "::Latihan (Kotoba)" if x["kind"] == "latihan_kosakata" else "::Latihan (Bunpo)"
+        if not x["deck"].endswith(want_deck_suffix) or f"Pelajaran {x['lesson']:02d}" not in x["deck"]:
+            lat_bad.append(f"{x['key']}: wrong deck {x['deck']}")
     expected_latg = {f"latihan-grammar-L{n:02d}-{g['num']}" for n in range(1, 11) for g in lessons[n]["grammar"] if g["examples"]}
     latg_keys = {x["key"] for x in lat_g}
     if expected_latg != latg_keys:

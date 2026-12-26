@@ -12,6 +12,11 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (CR-5: Latihan per pelajaran)
+- Deck `Latihan` di root dihapus; tiap `Pelajaran XX` kini berisi: `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`.
+- Note Latihan Kosakata → `Pelajaran XX::Latihan (Kotoba)` (tag `latihan-kotoba`); Latihan Grammar → `Pelajaran XX::Latihan (Bunpo)` (tag `latihan-bunpo`).
+- Tetap 1.692 note / 2.449 kartu / 55 CSV; deck rows 65 → 62 (61 + Default); `check.py` C7/C11 diperbarui; 11/11 PASS.
+
 ### Changed — 2026-12-26 (CR-3/CR-4: deck purposes, theme, type-in)
 - **Deck purposes clarified (CR-3):** `Grammar` = Pola theory only (66); the 61 cloze cards (`rumpang` model) removed from Grammar and delivered as type-in `Latihan::Grammar::Pelajaran 01..10` (61). New `Latihan::Kosakata::Pelajaran 01..10` (746 type-in vocab). New model `Minna Latihan (Type-in)` with `src/typein.js` normalization accepting hiragana, katakana, romaji; Periksa/Enter feedback.
 - **Simulasi JLPT:** options A–D are now clickable buttons (`__jlptPick`), instant green/red feedback, disabled after pick; Show Answer still reveals explanation. All kanji carry ruby.
