@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T05:19:46+00:00",
- "passed": 10,
- "total": 10,
+ "generated_at": "2026-12-26T05:48:54+00:00",
+ "passed": 11,
+ "total": 11,
  "all_pass": true,
  "results": [
   {
@@ -30,13 +30,13 @@
   },
   {
    "id": "C5",
-   "name": "Grammar coverage (Pola per section; Rumpang where source has examples; 5 CR-1 exceptions)",
+   "name": "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 5 CR-1 exceptions)",
    "pass": true,
-   "detail": "sections=66 pola=66 rumpang=61 exceptions=[(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)] "
+   "detail": "sections=66 pola=66 latihan_grammar=61 rumpang_in_grammar=0 exceptions=[(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)] "
   },
   {
    "id": "C6",
-   "name": "JLPT simulation (4 per lesson, 4 unique options, answer + explanation, derived tag)",
+   "name": "JLPT simulation (4 per lesson, 4 unique clickable options A-D, answer + explanation, derived tag)",
    "pass": true,
    "detail": "items=40 "
   },
@@ -44,7 +44,7 @@
    "id": "C7",
    "name": "Deck integrity + CSV mirror",
    "pass": true,
-   "detail": "zip_ok notes=946 cards=1703 decks=42 missing_decks=0 notes_with_wrong_field_count=0 | csv: kosakata_all.csv=779, pola_all.csv=66, rumpang_all.csv=61, jlpt_all.csv=40 | csv_files=44"
+   "detail": "zip_ok notes=1692 cards=2449 decks=65 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_js=True jlpt_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
   },
   {
    "id": "C8",
@@ -63,17 +63,24 @@
    "name": "Docs pack present + PROGRESS STATE block",
    "pass": true,
    "detail": "missing=[] state_block=True"
+  },
+  {
+   "id": "C11",
+   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty)",
+   "pass": true,
+   "detail": "latihan_kosakata=746 latihan_grammar=61 bad=0 "
   }
  ],
  "headline": {
-  "notes": 946,
-  "cards": 1703,
+  "notes": 1692,
+  "cards": 2449,
   "counts_by_kind": {
    "vocab": 779,
+   "latihan_kosakata": 746,
    "pola": 66,
-   "rumpang": 61,
+   "latihan_grammar": 61,
    "jlpt": 40
   },
-  "apkg_bytes": 704730
+  "apkg_bytes": 1237210
  }
 }

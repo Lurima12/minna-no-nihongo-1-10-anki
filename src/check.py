@@ -80,20 +80,23 @@ def main():
             miss.append(f"L{n}: parsed={len(lessons[n]['vocab'])} notes={len(vnotes)}")
     add("C4", "Coverage: every parsed in-scope vocab row has a note", not miss, f"source_vocab={sum(len(lessons[n]['vocab']) for n in range(1,11))} vocab_notes={sum(1 for x in notes if x['kind']=='vocab')} " + "; ".join(miss))
 
-    # C5 grammar coverage
+    # C5 grammar coverage (Grammar deck = Pola theory only; type-in is in Latihan::Grammar)
     gbad = []
     for n in range(1, 11):
         for g in lessons[n]["grammar"]:
             sec = g["num"]
             pola = [x for x in notes if x["kind"] == "pola" and x["lesson"] == n and x["fields"][1] == f"Pola {sec}"]
-            rump = [x for x in notes if x["kind"] == "rumpang" and x["lesson"] == n and x["fields"][1] == f"Pola {sec}"]
+            latg = [x for x in notes if x["kind"] == "latihan_grammar" and x["lesson"] == n and x["key"] == f"latihan-grammar-L{n:02d}-{sec}"]
             if len(pola) != 1:
                 gbad.append(f"L{n} §{sec}: pola={len(pola)}")
-            if g["examples"] and len(rump) != 1:
-                gbad.append(f"L{n} §{sec}: rumpang={len(rump)} (has {len(g['examples'])} examples)")
+            if g["examples"] and len(latg) != 1:
+                gbad.append(f"L{n} §{sec}: latihan_grammar={len(latg)} (has {len(g['examples'])} examples)")
             if not g["examples"] and ((n, sec) not in NO_CLOZE):
                 gbad.append(f"L{n} §{sec}: no examples but not in CR-1 exception list")
-    add("C5", "Grammar coverage (Pola per section; Rumpang where source has examples; 5 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in range(1,11))} pola={sum(1 for x in notes if x['kind']=='pola')} rumpang={sum(1 for x in notes if x['kind']=='rumpang')} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
+    stale_rumpang = sum(1 for x in notes if x["kind"] == "rumpang")
+    if stale_rumpang:
+        gbad.append(f"rumpang notes still present: {stale_rumpang}")
+    add("C5", "Grammar coverage (Pola theory card per section; Latihan type-in per section with source examples; 5 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in range(1,11))} pola={sum(1 for x in notes if x['kind']=='pola')} latihan_grammar={sum(1 for x in notes if x['kind']=='latihan_grammar')} rumpang_in_grammar={stale_rumpang} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
 
     # C6 JLPT simulation
     jbad = []
@@ -102,16 +105,18 @@ def main():
         if len(items) != 4:
             jbad.append(f"L{n}: count={len(items)}")
         for it in items:
-            opts = re.findall(r'<div class="opt">([A-D])\. (.+?)</div>', it["fields"][3])
-            if len(opts) != 4 or len({o[1] for o in opts}) != 4:
+            opts = re.findall(r'<button[^>]*class="opt"[^>]*data-letter="([A-D])"[^>]*>\1\. (.+?)</button>', it["fields"][3])
+            if len(opts) != 4 or len({o[0] for o in opts}) != 4:
                 jbad.append(f"{it['key']}: options invalid")
+            if it["fields"][3].count('onclick="window.__jlptPick') != 4:
+                jbad.append(f"{it['key']}: options not clickable")
             if it["fields"][4] not in "ABCD" or not it["fields"][7].strip():
                 jbad.append(f"{it['key']}: answer/explanation missing")
             if "＿＿" not in it["fields"][2]:
                 jbad.append(f"{it['key']}: no blank in question")
             if "derived" not in it["tags"]:
                 jbad.append(f"{it['key']}: missing derived tag")
-    add("C6", "JLPT simulation (4 per lesson, 4 unique options, answer + explanation, derived tag)", not jbad, f"items={sum(1 for x in notes if x['kind']=='jlpt')} " + "; ".join(jbad[:8]))
+    add("C6", "JLPT simulation (4 per lesson, 4 unique clickable options A-D, answer + explanation, derived tag)", not jbad, f"items={sum(1 for x in notes if x['kind']=='jlpt')} " + "; ".join(jbad[:8]))
 
     # C7 deck integrity
     apkg = os.path.join(EXPORT, "minna-1-10.apkg")
@@ -129,7 +134,11 @@ def main():
         models_j, decks_j, _ = cur.execute("select models, decks, dconf from col").fetchone()
         decks = json.loads(decks_j)
         names = sorted(v["name"] for v in decks.values())
-        expected = [manifest["root_deck"]] + [f"{manifest['root_deck']}::Pelajaran {n:02d}" for n in range(1, 11)] + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{s}" for n in range(1, 11) for s in ("Kosakata", "Grammar", "Simulasi JLPT")]
+        lat = f"{manifest['root_deck']}::Latihan"
+        expected = ([manifest["root_deck"]] + [f"{manifest['root_deck']}::Pelajaran {n:02d}" for n in range(1, 11)]
+                    + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{s}" for n in range(1, 11) for s in ("Kosakata", "Grammar", "Simulasi JLPT")]
+                    + [lat, f"{lat}::Kosakata", f"{lat}::Grammar"]
+                    + [f"{lat}::{k}::Pelajaran {n:02d}" for n in range(1, 11) for k in ("Kosakata", "Grammar")])
         missing = [e for e in expected if e not in names]
         guids = [g for (g,) in cur.execute("select guid from notes").fetchall()]
         # per-note field count matches model
@@ -141,8 +150,14 @@ def main():
                 fbad += 1
         # per deck counts
         deck_counts = dict(cur.execute("select did, count(*) from cards group by did").fetchall())
-        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad}"
-        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0)
+        wrapped = all(t["qfmt"].lstrip().startswith('<div class="mn cat-') and t["afmt"].lstrip().startswith('<div class="mn cat-') for m in models.values() for t in m["tmpls"])
+        css_ok = all(all(k in m["css"] for k in (".nightMode", ".cat-kosakata", ".cat-grammar", ".cat-jlpt", ".cat-latihan", "ruby rt")) for m in models.values())
+        lat_model = [m for m in models.values() if m["name"] == "Minna Latihan (Type-in)"]
+        lat_js_ok = bool(lat_model) and all("minnaNormalize" in t["qfmt"] and "typein" in t["qfmt"] for t in lat_model[0]["tmpls"])
+        jlpt_model = [m for m in models.values() if m["name"] == "Minna JLPT Simulasi"]
+        jlpt_js_ok = bool(jlpt_model) and all("__jlptPick" in t["qfmt"] for t in jlpt_model[0]["tmpls"])
+        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad} wrapped={wrapped} css={css_ok} latihan_js={lat_js_ok} jlpt_js={jlpt_js_ok}"
+        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0 and wrapped and css_ok and lat_js_ok and jlpt_js_ok)
         if missing:
             det7 += " missing=" + str(missing[:3])
     except Exception as e:  # noqa
@@ -151,7 +166,8 @@ def main():
     # CSV mirror
     csv_ok = True
     csv_det = []
-    for fname, key in (("kosakata_all.csv", "vocab"), ("pola_all.csv", "pola"), ("rumpang_all.csv", "rumpang"), ("jlpt_all.csv", "jlpt")):
+    for fname, key in (("kosakata_all.csv", "vocab"), ("pola_all.csv", "pola"), ("jlpt_all.csv", "jlpt"),
+                       ("latihan_kosakata_all.csv", "latihan_kosakata"), ("latihan_grammar_all.csv", "latihan_grammar")):
         p = os.path.join(EXPORT, "csv", fname)
         rows = list(csv.reader(open(p, encoding="utf-8")))
         n_expected = sum(1 for x in notes if x["kind"] == key)
@@ -160,7 +176,7 @@ def main():
             csv_det.append(f"{fname}: {len(rows)-1} != {n_expected}")
         csv_det.append(f"{fname}={len(rows)-1}")
     n_csv_files = len(glob.glob(os.path.join(EXPORT, "csv", "*.csv")))
-    add("C7", "Deck integrity + CSV mirror", ok7 and csv_ok and n_csv_files == 44, det7 + " | csv: " + ", ".join(csv_det) + f" | csv_files={n_csv_files}")
+    add("C7", "Deck integrity + CSV mirror", ok7 and csv_ok and n_csv_files == 55, det7 + " | csv: " + ", ".join(csv_det) + f" | csv_files={n_csv_files}")
 
     # C8 duplicates
     guids = [x["guid"] for x in notes]
@@ -209,6 +225,12 @@ def main():
                     rest = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
                     if re.search(f"[{KANJI}]", rest):
                         bad9.append(f"{x['key']}: bare kanji in rumpang sentence")
+        if x["kind"] in ("latihan_kosakata", "latihan_grammar"):
+            for fi in (3, 4):
+                for seg in re.findall(r'<div class="line">(.*?)</div>', x["fields"][fi]):
+                    rest = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
+                    if re.search(f"[{KANJI}]", rest):
+                        bad9.append(f"{x['key']}: bare kanji in latihan sentence")
         if x["kind"] == "pola":
             for fi in (2, 3, 4, 5, 6):
                 rest = re.sub(r"<ruby>.*?</ruby>", "", x["fields"][fi], flags=re.S)
@@ -233,6 +255,31 @@ def main():
     prov = open(os.path.join(ROOT, "PROGRESS.md"), encoding="utf-8").read()
     has_state = "STATE" in prov and "milestone:" in prov
     add("C10", "Docs pack present + PROGRESS STATE block", not missing_docs and has_state, f"missing={missing_docs} state_block={has_state}")
+
+    # C11 Latihan type-in deck
+    lat_bad = []
+    lat_k = [x for x in notes if x["kind"] == "latihan_kosakata"]
+    lat_g = [x for x in notes if x["kind"] == "latihan_grammar"]
+    for x in lat_k + lat_g:
+        try:
+            acc = json.loads(x["fields"][5])
+        except Exception:
+            acc = None
+        if not isinstance(acc, list) or not acc or any(not isinstance(a, str) or not re.fullmatch(r"[ぁ-ゖ]+", a) for a in acc):
+            lat_bad.append(f"{x['key']}: accepted invalid")
+        if not x["fields"][3].strip() or not x["fields"][4].strip():
+            lat_bad.append(f"{x['key']}: front/back empty")
+        if "latihan" not in x["tags"]:
+            lat_bad.append(f"{x['key']}: missing latihan tag")
+        if "latihan-kosakata" not in x["tags"] and "latihan-grammar" not in x["tags"]:
+            lat_bad.append(f"{x['key']}: missing latihan kind tag")
+    expected_latg = {f"latihan-grammar-L{n:02d}-{g['num']}" for n in range(1, 11) for g in lessons[n]["grammar"] if g["examples"]}
+    latg_keys = {x["key"] for x in lat_g}
+    if expected_latg != latg_keys:
+        lat_bad.append(f"latihan grammar does not match sections with examples: {len(latg_keys)} vs {len(expected_latg)}")
+    if len(lat_k) < 700:
+        lat_bad.append(f"latihan kosakata too few: {len(lat_k)}")
+    add("C11", "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty)", not lat_bad, f"latihan_kosakata={len(lat_k)} latihan_grammar={len(lat_g)} bad={len(lat_bad)} " + "; ".join(lat_bad[:6]))
 
     passed = sum(1 for r in results if r["pass"])
     out = {

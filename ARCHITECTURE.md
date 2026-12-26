@@ -28,8 +28,8 @@ minna-1-10-anki/
 │   ├── original/pelajaran-01..10.md   # untouched baseline copies (sha256 in source/original/SHA256SUMS)
 │   └── pelajaran-01..10.md            # corrected working copies → canonical for deck build
 ├── data/                              # generated: lessons-XX.json, notes.json, coverage.json, manifest.json
-├── src/                               # parse_md.py, content_en.py, content_cloze.py, content_jlpt.py, build.py, check.py
-├── export/                            # minna-1-10.apkg + csv/ (44 CSV files)
+├── src/                               # parse_md.py, content_en.py, content_cloze.py, content_jlpt.py, typein.js, build.py, check.py
+├── export/                            # minna-1-10.apkg + csv/ (55 CSV files)
 ├── checks/                            # latest.json, history.log
 ├── docs/crosscheck/                   # per-lesson review notes (optional evidence crops)
 └── work/                              # gitignored: rendered PDF pages, venv, scratch
@@ -80,3 +80,13 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 - `export/minna-1-10.apkg` — zip with `collection.anki2` (models, decks, notes, cards, revlog empty) + media.
 - `export/csv/*.csv` — `kosakata_all/pola_all/rumpang_all/jlpt_all` and per-lesson `*_L01..L10` (44 files), header = field names + Tags.
 - `checks/latest.json`, `checks/history.log` — check results and run history.
+
+## UI / practice architecture (2026-12-26, CR-4)
+
+- **CSS theme:** variables on `.card` (light + dark sets); `.mn` panel wrapper with category classes `.cat-kosakata` / `.cat-grammar` / `.cat-jlpt` / `.cat-latihan`; each sets `--accent/-soft` and dark `-d` variants; wrapper repeats front markup in `afmt` (no `{{FrontSide}}`) so accents apply on both sides. Night selectors: `.nightMode .card`, `.nightMode.card`, `body.nightMode`, `body.night_mode`, `.night_mode .card`, `html.nightMode .card`, `.night-mode .card`, and `.nightMode .mn` etc.
+- **Ruby:** `ruby rt { font-size:.45em; position:relative; top:-.25em; }` (smaller + gap) for every deck; containers carry larger line-height.
+- **JLPT click:** options are `<button class="opt" data-letter>` with inline `onclick="window.__jlptPick(this)"`; hidden `#answer-key` holds correct letter; script in `JLPT_Q` and `JLPT_A` marks correct green / chosen wrong red, disables buttons, writes `#jlpt-feedback`.
+- **Latihan type-in:** model `Minna Latihan (Type-in)` fields `Lesson, Kind, Meta, Front, Back, Accepted`; `qfmt` embeds `src/typein.js` (`minnaNormalize`, `minnaRomajiToKana`, `minnaKataToHira`, long-vowel expansion) + setup script (`__typeCheck`, Enter/Periksa handlers); `Accepted` is hidden JSON array of normalized hiragana answers. Python side mirrors normalization (`norm_kana`, `blank_to_variants`, `latihan_accepted_for_blank`) in `build.py`.
+- **Grammar brackets:** `bracket_terms_md(text, title)` in `build.py` wraps `Kata Benda(₁|₂)?(...)`, `Kata Kerja (Transitif)`, `Kata Sifat`, `Kata Tanya`, `Kata Keterangan`, `Kata Bantu Bilangan`; in titles also `Tempat`/`tempat`. Applied to titles, rule paragraphs, notes, table cells — not to example sentences.
+- **Deck tree (CR-3):** Grammar deck only holds `pola` notes; the cloze `rumpang` model/notes were removed; the same 61 cloze specs now generate `latihan_grammar` notes in `Latihan::Grammar::Pelajaran XX`.
+- **Decisions added:** D13 Rumpang belongs to Latihan (type-in), Grammar is theory-only; D14 clickable JLPT options via JS; D15 category accent colours + light/dark variables; D16 furigana smaller with gap. D9 (sync corrected md back to Downloads) still open, non-blocking.

@@ -27,58 +27,80 @@ CSVDIR = os.path.join(EXPORT, "csv")
 ROOT_DECK_NAME = "Minna no Nihongo I (1–10)"
 NO_CLOZE_SECTIONS = {(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)}  # CR-1: sections without example sentences
 
+TYPEIN_JS = open(os.path.join(ROOT, "src", "typein.js"), encoding="utf-8").read()
+
 CSS = """
 .card {
-  --bg:#f6f1e6; --panel:#fffdf8; --ink:#26211b; --muted:#7c7265; --line:#e8dec9;
-  --accent:#b4532a; --accent-soft:#fcefdf; --teal:#22665f; --teal-soft:#e3f1ee;
-  --ok:#1f6f43; --ok-soft:#e4f3e8; --shadow:0 1px 3px rgba(60,45,20,.08);
+  --bg:#f5efe3; --panel:#fffdf8; --ink:#26211b; --muted:#7c7265; --line:#e8dec9;
+  --teal:#22665f; --teal-soft:#e3f1ee; --ok:#1f6f43; --ok-soft:#e4f3e8; --bad:#b3261e; --bad-soft:#fbe5e2;
+  --shadow:0 2px 10px rgba(70,50,20,.09);
   box-sizing:border-box; font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
   font-size:22px; line-height:1.7; text-align:center; color:var(--ink);
-  background-color:var(--bg);
-  background-image:radial-gradient(circle at 50% 0%, rgba(180,83,42,.06), transparent 55%);
-  padding:30px 22px 38px;
+  background-color:var(--bg); padding:20px 14px 30px;
 }
 .card * { box-sizing:border-box; }
-ruby rt { font-size:.55em; color:var(--muted); font-weight:400; letter-spacing:0; }
-.chip { display:inline-block; font-size:12.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 14px; margin-bottom:16px; }
-.term { font-size:44px; font-weight:700; line-height:1.55; letter-spacing:.02em; }
-.reading { display:inline-block; font-size:19px; color:var(--teal); background:var(--teal-soft); border-radius:999px; padding:2px 16px; margin:2px 0 10px; letter-spacing:.06em; }
+.mn { max-width:720px; margin:0 auto; background:var(--panel); border-radius:20px; border-top:5px solid var(--accent); padding:24px 20px 28px; box-shadow:var(--shadow); }
+.mn.cat-kosakata { --accent:#b4532a; --accent-soft:#fcefdf; --accent-d:#f2a36f; --accent-soft-d:#33261d; }
+.mn.cat-grammar  { --accent:#1f6b66; --accent-soft:#e1f0ee; --accent-d:#7fd4cb; --accent-soft-d:#1c2f2e; }
+.mn.cat-jlpt     { --accent:#4946a5; --accent-soft:#ebe9fb; --accent-d:#aaa6ff; --accent-soft-d:#242247; }
+.mn.cat-latihan  { --accent:#973c72; --accent-soft:#f8e7f1; --accent-d:#f09ac8; --accent-soft-d:#34202e; }
+.nightMode .mn, .night_mode .mn, .night-mode .mn, html.nightMode .mn, html.night_mode .mn { --accent:var(--accent-d); --accent-soft:var(--accent-soft-d); }
+ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; color:var(--muted); position:relative; top:-.25em; }
+.chip { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 14px; margin-bottom:14px; }
+.term { font-size:44px; font-weight:700; line-height:1.8; letter-spacing:.02em; }
+.reading { display:inline-block; font-size:19px; color:var(--teal); background:var(--teal-soft); border-radius:999px; padding:2px 16px; margin:4px 0 10px; letter-spacing:.06em; }
 .meaning { font-size:27px; font-weight:600; line-height:1.5; }
 .meaning.big { font-size:34px; }
 .en { font-size:17px; color:var(--muted); font-style:italic; margin-top:6px; }
-.hint { font-weight:500; font-size:.72em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 10px; white-space:nowrap; }
-.note { display:inline-block; max-width:620px; font-size:15.5px; text-align:center; color:var(--muted); background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:8px 16px; margin:14px auto 0; box-shadow:var(--shadow); }
-hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:24px auto; background:linear-gradient(90deg, transparent, var(--line) 15%, var(--line) 85%, transparent); }
-.pattern { font-size:27px; font-weight:700; line-height:1.55; }
-.pattern.small { font-size:18px; font-weight:600; color:var(--muted); margin-bottom:10px; }
+.hint { font-weight:500; font-size:.7em; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:1px 10px; white-space:nowrap; }
+.note { display:inline-block; max-width:620px; font-size:15.5px; text-align:center; color:var(--muted); background:var(--accent-soft); border:1px solid var(--line); border-radius:12px; padding:8px 16px; margin:14px auto 0; }
+hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px auto; background:linear-gradient(90deg, transparent, var(--line) 15%, var(--line) 85%, transparent); }
+.pattern { font-size:27px; font-weight:700; line-height:1.7; }
+.pattern.small { font-size:18px; font-weight:600; color:var(--muted); margin-bottom:10px; line-height:1.65; }
 .prompt { font-size:15px; color:var(--muted); margin-top:10px; }
+.prompt-block { margin:4px auto; }
 .rule { max-width:660px; margin:0 auto; }
-.rule p { margin:8px 0; font-size:18.5px; line-height:1.85; text-align:center; }
+.rule p { margin:8px 0; font-size:18.5px; line-height:1.95; text-align:center; }
 .tables { margin:14px auto; }
-.tables table { border-collapse:separate; border-spacing:0; margin:0 auto; font-size:18px; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:var(--shadow); }
+.tables table { border-collapse:separate; border-spacing:0; margin:0 auto; font-size:18px; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .tables th { background:var(--accent-soft); color:var(--accent); font-weight:600; padding:6px 14px; border-bottom:1px solid var(--line); }
 .tables td { padding:6px 14px; border-top:1px solid var(--line); border-left:1px solid var(--line); }
 .tables tr:first-child th + th { border-left:1px solid var(--line); }
 .tables td:first-child, .tables th:first-child { border-left:none; }
 .examples { margin:16px auto; max-width:680px; }
-.examples .ex { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:10px 18px; margin:12px auto; box-shadow:var(--shadow); }
-.examples .jp { font-size:21px; line-height:1.8; }
+.examples .ex { background:var(--accent-soft); border-radius:14px; padding:10px 18px; margin:12px auto; }
+.examples .jp { font-size:21px; line-height:2.05; }
 .examples .id { font-size:15.5px; color:var(--muted); margin-top:2px; }
-.sentence { font-size:27px; line-height:2.15; }
+.sentence { font-size:27px; line-height:2.25; }
 .sentence .line { margin:2px 0; }
 .blank { display:inline-block; min-width:2.6em; padding:0 .5em; border-radius:9px; border:1.5px dashed var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:700; line-height:1.5; }
 .ans { font-weight:700; color:var(--accent); background:var(--accent-soft); border-radius:7px; padding:0 .28em; }
-.explain { display:inline-block; max-width:640px; margin:16px auto 0; font-size:16.5px; line-height:1.75; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:10px 18px; text-align:center; box-shadow:var(--shadow); }
+.explain { display:inline-block; max-width:640px; margin:16px auto 0; font-size:16.5px; line-height:1.75; color:var(--ink); background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:12px; padding:10px 18px; text-align:center; }
 .options { margin:18px auto 0; }
-.options .opt { display:block; max-width:480px; margin:9px auto; padding:7px 18px; font-size:21px; background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); }
+.options .opt { display:block; width:100%; max-width:480px; margin:9px auto; padding:8px 18px; font:inherit; font-size:21px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; cursor:pointer; transition:background .15s, border-color .15s; }
+.options .opt:hover:not(:disabled) { border-color:var(--accent); background:var(--accent-soft); }
+.options .opt:disabled { cursor:default; opacity:.9; }
+.options .opt.correct { border-color:#1f8a4c; background:#e2f4e8; color:#145c32; font-weight:700; }
+.options .opt.wrong { border-color:#c0392b; background:#fbe5e2; color:#8e1f14; }
 .answer { display:inline-block; font-size:20px; font-weight:700; color:var(--ok); background:var(--ok-soft); border-radius:999px; padding:4px 20px; margin-top:6px; }
 .full { font-size:19px; color:var(--muted); margin-top:10px; }
-.nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card {
+.feedback { margin-top:12px; font-size:17px; font-weight:600; min-height:1.2em; }
+.feedback.ok { color:var(--ok); }
+.feedback.no { color:var(--bad); }
+.typebox { display:flex; gap:8px; justify-content:center; align-items:stretch; max-width:520px; margin:18px auto 0; }
+.typebox input#typein { flex:1; min-width:0; font:inherit; font-size:24px; text-align:center; padding:8px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
+.typebox input#typein:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
+.typebox button { font:inherit; font-size:17px; font-weight:700; padding:0 18px; color:#fff; background:var(--accent); border:none; border-radius:12px; cursor:pointer; }
+.typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
+.answer-block { margin-top:4px; }
+.nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card {
   --bg:#191b20; --panel:#23262d; --ink:#ece8df; --muted:#a8a294; --line:#3a3e48;
-  --accent:#f2a36f; --accent-soft:#33261d; --teal:#8fd6cd; --teal-soft:#1e2f2e;
-  --ok:#7fd0a0; --ok-soft:#1e2f26; --shadow:0 1px 3px rgba(0,0,0,.35);
-  background-image:radial-gradient(circle at 50% 0%, rgba(242,163,111,.08), transparent 55%);
+  --teal:#8fd6cd; --teal-soft:#1e2f2e; --ok:#7fd0a0; --ok-soft:#1e2f26; --bad:#f19a90; --bad-soft:#3a2020;
+  --shadow:0 2px 12px rgba(0,0,0,.35);
 }
+.nightMode .options .opt.correct, .night_mode .options .opt.correct, .night-mode .options .opt.correct { border-color:#5fbf8a; background:#1d3327; color:#a6e6c0; }
+.nightMode .options .opt.wrong, .night_mode .options .opt.wrong, .night-mode .options .opt.wrong { border-color:#e07065; background:#3a2020; color:#f3b1a8; }
+.nightMode .typebox button, .night_mode .typebox button, .night-mode .typebox button { color:#191b20; }
 """
 
 
@@ -91,25 +113,96 @@ def guid_for(key):
     return genanki.guid_for("minna1-10", key)
 
 
+# ---------------- text helpers ----------------
+PLACEHOLDER_LABELS = r"Kata Benda(?:₁|₂)?(?:\s*\([^)]*\))?|Kata Kerja(?: Transitif)?|Kata Sifat|Kata Tanya|Kata Keterangan|Kata Bantu Bilangan"
+
+
+def bracket_terms_md(text, title=False):
+    """Wrap grammar role labels in square brackets, e.g. Kata Benda₁ -> [Kata Benda₁].
+    In pattern titles, standalone 'tempat'/'Tempat' placeholders are wrapped too."""
+    labels = PLACEHOLDER_LABELS + ("|Tempat|tempat" if title else "")
+    pat = re.compile(r"(?<!\[)(" + labels + r")")
+    return pat.sub(lambda m: f"[{m.group(1)}]", text)
+
+
+_KATA = {c: c - 0x60 for c in range(0x30A1, 0x30F7)}
+_VOWEL = {}
+for _chars, _v in (("あかさたなはまやらわがざだばぱぁゃゎ", "あ"), ("いきしちにひみりぎじぢびぴぃ", "い"),
+                   ("うくすつぬふむゆるぐずづぶぷぅゅゔ", "う"), ("えけせてねへめれげぜでべぺぇ", "え"),
+                   ("おこそとのほもよろをごぞどぼぽぉょ", "お")):
+    for _c in _chars:
+        _VOWEL[_c] = _v
+_PUNCT_RE = re.compile(r"[\s\u3000\[\]（）()【】「」『』、。，．,.!?！？・〜～~―\-–—…:：;；\"']")
+KANA_ONLY_RE = re.compile(r"^[ぁ-ゖ]+$")
+KANJI_RUN_RE = re.compile(r"[\u4e00-\u9fff々]+\(([\u3041-\u309f\u30a0-\u30ffー]+)\)")
+
+
+def norm_kana(s):
+    """Normalize kana: katakana->hiragana, expand ー, drop punctuation/spaces."""
+    s = "".join(chr(_KATA.get(ord(c), ord(c))) for c in s)
+    out = []
+    for ch in s:
+        if ch == "ー" and out:
+            out.append(_VOWEL.get(out[-1], ""))
+        else:
+            out.append(ch)
+    return _PUNCT_RE.sub("", "".join(out))
+
+
+def blank_to_variants(blank):
+    """Variants for a cloze blank in md notation."""
+    if "じゃ(では)" in blank:
+        return [blank.replace("じゃ(では)", "じゃ"), blank.replace("じゃ(では)", "では")]
+    return [KANJI_RUN_RE.sub(lambda m: m.group(1), blank)]
+
+
+def latihan_accepted_for_blank(blank):
+    acc = []
+    for v in blank_to_variants(blank):
+        nv = norm_kana(v)
+        if nv:
+            acc.append(nv)
+    # pronunciation alternates for particles typed in romaji (wa/e/o)
+    for nv in list(acc):
+        if "は" in nv:
+            acc.append(nv.replace("は", "わ"))
+        if "へ" in nv:
+            acc.append(nv.replace("へ", "え"))
+        if "を" in nv:
+            acc.append(nv.replace("を", "お"))
+    return sorted(set(acc))
+
+
 # ---------------- models ----------------
 VOCAB_FIELDS = ["Term", "Reading", "MeaningID", "MeaningEN", "Note", "Hint", "Kanji", "Lesson", "Section", "SourceRow"]
 
-VOCAB_Q1 = """<div class="chip">{{Lesson}} · {{Section}}</div>
-<div class="term">{{Term}}</div>"""
-VOCAB_A1 = """{{FrontSide}}
+VOCAB_Q1 = """<div class="mn cat-kosakata">
+<div class="chip">{{Lesson}} · {{Section}}</div>
+<div class="term">{{Term}}</div>
+</div>"""
+VOCAB_A1 = """<div class="mn cat-kosakata">
+<div class="chip">{{Lesson}} · {{Section}}</div>
+<div class="term">{{Term}}</div>
 <hr id=answer>
 <div class="reading">{{Reading}}</div>
 <div class="meaning">{{MeaningID}}{{#Hint}} <span class="hint">({{Hint}})</span>{{/Hint}}</div>
 <div class="en">{{MeaningEN}}</div>
-{{#Note}}<div class="note">{{Note}}</div>{{/Note}}"""
-VOCAB_Q2 = """<div class="chip">{{Lesson}} · {{Section}}</div>
+{{#Note}}<div class="note">{{Note}}</div>{{/Note}}
+</div>"""
+VOCAB_Q2 = """<div class="mn cat-kosakata">
+<div class="chip">{{Lesson}} · {{Section}}</div>
 <div class="meaning big">{{MeaningID}}{{#Hint}} <span class="hint">({{Hint}})</span>{{/Hint}}</div>
-<div class="en">{{MeaningEN}}</div>"""
-VOCAB_A2 = """{{FrontSide}}
+<div class="en">{{MeaningEN}}</div>
+</div>"""
+VOCAB_A2 = """<div class="mn cat-kosakata">
+<div class="chip">{{Lesson}} · {{Section}}</div>
+<div class="meaning big">{{MeaningID}}{{#Hint}} <span class="hint">({{Hint}})</span>{{/Hint}}</div>
+<div class="en">{{MeaningEN}}</div>
 <hr id=answer>
 <div class="term">{{Term}}</div>
 <div class="reading">{{Reading}}</div>
-{{#Note}}<div class="note">{{Note}}</div>{{/Note}}"""
+{{#Note}}<div class="note">{{Note}}</div>{{/Note}}
+</div>"""
 
 MODEL_VOCAB = genanki.Model(did("model:kosakata-dua-arah"), "Minna Kosakata (2 arah)", fields=[{'name': f} for f in VOCAB_FIELDS], templates=[
     {"name": "JP → ID", "qfmt": VOCAB_Q1, "afmt": VOCAB_A1},
@@ -120,45 +213,107 @@ MODEL_VOCAB1 = genanki.Model(did("model:kosakata-satu-arah"), "Minna Kosakata (J
 ], css=CSS)
 
 POLA_FIELDS = ["Lesson", "PolaNo", "Title", "Rule", "Tables", "Examples", "Note"]
-MODEL_POLA = genanki.Model(did("model:grammar-pola"), "Minna Grammar — Pola", fields=[{'name': f} for f in POLA_FIELDS], templates=[{
-    "name": "Pola",
-    "qfmt": """<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
+POLA_Q = """<div class="mn cat-grammar">
+<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
 <div class="pattern">{{Title}}</div>
-<div class="prompt">Jelaskan aturan pola ini dan berikan contohnya.</div>""",
-    "afmt": """{{FrontSide}}
+<div class="prompt">Jelaskan aturan pola ini dan berikan contohnya.</div>
+</div>"""
+POLA_A = """<div class="mn cat-grammar">
+<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
+<div class="pattern">{{Title}}</div>
+<div class="prompt">Jelaskan aturan pola ini dan berikan contohnya.</div>
 <hr id=answer>
 <div class="rule">{{Rule}}</div>
 {{#Tables}}<div class="tables">{{Tables}}</div>{{/Tables}}
 {{#Examples}}<div class="examples">{{Examples}}</div>{{/Examples}}
-{{#Note}}<div class="note">{{Note}}</div>{{/Note}}""",
-}], css=CSS)
-
-CLOZE_FIELDS = ["Lesson", "PolaNo", "Title", "Front", "Back", "Explanation"]
-MODEL_CLOZE = genanki.Model(did("model:grammar-rumpang"), "Minna Grammar — Rumpang", fields=[{'name': f} for f in CLOZE_FIELDS], templates=[{
-    "name": "Rumpang",
-    "qfmt": """<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
-<div class="pattern small">{{Title}}</div>
-<div class="sentence">{{Front}}</div>""",
-    "afmt": """{{FrontSide}}
-<hr id=answer>
-<div class="sentence">{{Back}}</div>
-<div class="explain">{{Explanation}}</div>""",
-}], css=CSS)
+{{#Note}}<div class="note">{{Note}}</div>{{/Note}}
+</div>"""
+MODEL_POLA = genanki.Model(did("model:grammar-pola"), "Minna Grammar — Pola", fields=[{'name': f} for f in POLA_FIELDS], templates=[
+    {"name": "Pola", "qfmt": POLA_Q, "afmt": POLA_A}], css=CSS)
 
 JLPT_FIELDS = ["Lesson", "Ref", "Question", "Options", "Answer", "AnswerText", "Full", "Explanation"]
-MODEL_JLPT = genanki.Model(did("model:jlpt-simulasi"), "Minna JLPT Simulasi", fields=[{'name': f} for f in JLPT_FIELDS], templates=[{
-    "name": "Simulasi JLPT",
-    "qfmt": """<div class="chip">{{Lesson}} · Simulasi JLPT</div>
+JLPT_JS = """
+(function(){
+  window.__jlptPick = function(btn){
+    var keyEl = document.getElementById('answer-key');
+    var key = keyEl ? (keyEl.textContent || '').trim().charAt(0) : '';
+    var opts = document.querySelectorAll('.mn .options .opt');
+    var picked = (btn.getAttribute('data-letter') || '').charAt(0);
+    var fb = document.getElementById('jlpt-feedback');
+    for (var i = 0; i < opts.length; i++) {
+      var o = opts[i];
+      o.disabled = true;
+      o.classList.remove('correct', 'wrong');
+      if (o.getAttribute('data-letter') === key) o.classList.add('correct');
+    }
+    if (picked === key) { btn.classList.add('correct'); if (fb) { fb.textContent = '\\u2713 Benar! Tekan "Tampilkan Jawaban" untuk melihat pembahasan.'; fb.className = 'feedback ok'; } }
+    else { btn.classList.add('wrong'); if (fb) { fb.textContent = '\\u2717 Belum tepat. Jawaban benar ditandai hijau.'; fb.className = 'feedback no'; } }
+  };
+})();
+"""
+JLPT_FRONT_INNER = """<div class="chip">{{Lesson}} · Simulasi JLPT</div>
 <div class="sentence">{{Question}}</div>
-<div class="options">{{Options}}</div>""",
-    "afmt": """{{FrontSide}}
-<hr id=answer>
-<div class="answer">Jawaban: {{Answer}} — {{AnswerText}}</div>
-<div class="full">{{Full}}</div>
-<div class="explain">{{Explanation}}</div>""",
-}], css=CSS)
+<div class="options">{{Options}}</div>
+<div id="answer-key" style="display:none">{{Answer}}</div>
+<div id="jlpt-feedback" class="feedback"></div>
+<script>""" + JLPT_JS + """</script>"""
+JLPT_Q = '<div class="mn cat-jlpt">\n' + JLPT_FRONT_INNER + '\n</div>'
+JLPT_A = ('<div class="mn cat-jlpt">\n' + JLPT_FRONT_INNER +
+          '\n<hr id=answer>\n<div class="answer">Jawaban: {{Answer}} — {{AnswerText}}</div>\n'
+          '<div class="full">{{Full}}</div>\n<div class="explain">{{Explanation}}</div>\n</div>')
+MODEL_JLPT = genanki.Model(did("model:jlpt-simulasi"), "Minna JLPT Simulasi", fields=[{'name': f} for f in JLPT_FIELDS], templates=[
+    {"name": "Simulasi JLPT", "qfmt": JLPT_Q, "afmt": JLPT_A}], css=CSS)
 
-MODELS = {"kosakata": (MODEL_VOCAB, VOCAB_FIELDS), "kosakata1": (MODEL_VOCAB1, VOCAB_FIELDS), "pola": (MODEL_POLA, POLA_FIELDS), "rumpang": (MODEL_CLOZE, CLOZE_FIELDS), "jlpt": (MODEL_JLPT, JLPT_FIELDS)}
+LATIHAN_FIELDS = ["Lesson", "Kind", "Meta", "Front", "Back", "Accepted"]
+LATIHAN_JS_SETUP = """
+(function(){
+  var acc = [];
+  try { acc = JSON.parse(document.getElementById('accepted').textContent || '[]'); } catch (e) { acc = []; }
+  window.__typeCheck = function(){
+    var inp = document.getElementById('typein');
+    var fb = document.getElementById('feedback');
+    if (!inp || !fb) return;
+    var val = minnaNormalize(inp.value);
+    if (!val) { fb.textContent = 'Ketik dulu jawabanmu.'; fb.className = 'feedback no'; return; }
+    for (var i = 0; i < acc.length; i++) {
+      if (acc[i] === val) { fb.textContent = '\\u2713 Benar! Tekan "Tampilkan Jawaban" untuk melihat detail.'; fb.className = 'feedback ok'; return; }
+    }
+    fb.textContent = '\\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
+  };
+  var input = document.getElementById('typein');
+  if (input) {
+    input.focus();
+    input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.__typeCheck(); } });
+  }
+  var btn = document.getElementById('checkBtn');
+  if (btn) { btn.addEventListener('click', function(e){ e.preventDefault(); window.__typeCheck(); }); }
+})();
+"""
+LATIHAN_FRONT_INNER = """<div class="chip">{{Lesson}} · {{Kind}}</div>
+{{#Meta}}<div class="pattern small">{{Meta}}</div>{{/Meta}}
+<div class="prompt-block">{{Front}}</div>
+<div class="typebox">
+<input id="typein" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban…">
+<button type="button" id="checkBtn">Periksa</button>
+</div>
+<div id="feedback" class="feedback"></div>
+<div class="typehint">Bisa ditulis dalam hiragana, katakana, atau romaji.</div>
+<div id="accepted" style="display:none">{{Accepted}}</div>
+<script>
+""" + TYPEIN_JS + LATIHAN_JS_SETUP + """</script>"""
+LATIHAN_Q = '<div class="mn cat-latihan">\n' + LATIHAN_FRONT_INNER + '\n</div>'
+LATIHAN_A = """<div class="mn cat-latihan">
+<div class="chip">{{Lesson}} · {{Kind}}</div>
+{{#Meta}}<div class="pattern small">{{Meta}}</div>{{/Meta}}
+<div class="prompt-block">{{Front}}</div>
+<hr id=answer>
+<div class="answer-block">{{Back}}</div>
+</div>"""
+MODEL_LATIHAN = genanki.Model(did("model:latihan-typein"), "Minna Latihan (Type-in)", fields=[{'name': f} for f in LATIHAN_FIELDS], templates=[
+    {"name": "Type-in", "qfmt": LATIHAN_Q, "afmt": LATIHAN_A}], css=CSS)
+
+MODELS = {"kosakata": (MODEL_VOCAB, VOCAB_FIELDS), "kosakata1": (MODEL_VOCAB1, VOCAB_FIELDS), "pola": (MODEL_POLA, POLA_FIELDS),
+          "jlpt": (MODEL_JLPT, JLPT_FIELDS), "latihan": (MODEL_LATIHAN, LATIHAN_FIELDS)}
 
 
 def render_lines_html(lines):
@@ -167,9 +322,9 @@ def render_lines_html(lines):
 
 def render_table_html(tbl):
     out = ["<table>"]
-    out.append("<tr>" + "".join(f"<th>{to_ruby_html(c)}</th>" for c in tbl["header"]) + "</tr>")
+    out.append("<tr>" + "".join(f"<th>{to_ruby_html(bracket_terms_md(c))}</th>" for c in tbl["header"]) + "</tr>")
     for r in tbl["rows"]:
-        out.append("<tr>" + "".join(f"<td>{to_ruby_html(c)}</td>" for c in r) + "</tr>")
+        out.append("<tr>" + "".join(f"<td>{to_ruby_html(bracket_terms_md(c))}</td>" for c in r) + "</tr>")
     out.append("</table>")
     return "".join(out)
 
@@ -183,6 +338,7 @@ def render_rule_html(g):
         t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
         # render-time furigana for the single bare kanji in grammar prose (Pel. 4 §1: 分 read ふん)
         t = t.replace("di depan 分,", "di depan 分(ふん),")
+        t = bracket_terms_md(t)
         parts.append(f"<p>{to_ruby_html(t)}</p>")
     return "".join(parts)
 
@@ -194,7 +350,6 @@ def example_lines(ex):
 def render_examples_html(g, limit=2):
     out = []
     for ex in g["examples"][:limit]:
-        lines = example_lines(ex)
         jp = f'<div class="jp">{to_ruby_html(ex["no"])} {to_ruby_html(ex["jp_md"])}</div>'
         rest = "".join(f'<div class="id">{to_ruby_html(l)}</div>' for l in ex["rest"])
         out.append(f'<div class="ex">{jp}{rest}</div>')
@@ -205,7 +360,6 @@ def build_cloze_fields(lesson, g, spec):
     ex = g["examples"][spec["ex"]]
     lines = example_lines(ex)
     blank = spec["blank"]
-    # locate the line containing the blank
     hit = None
     for idx, l in enumerate(lines):
         pos = l.find(blank)
@@ -224,10 +378,13 @@ def build_cloze_fields(lesson, g, spec):
             return f'<div class="line">{to_ruby_html(before_raw)}{span}{to_ruby_html(after_raw)}</div>'
         return f'<div class="line">{to_ruby_html(lines[i])}</div>'
 
-    # Front: lines up to and including the blank line (no later lines that might reveal the answer)
     front = "".join(line_variant(i, blank_span) for i in range(0, idx + 1))
     back = "".join(line_variant(i, ans_span) for i in range(len(lines)))
     return front, back
+
+
+def bracket_title(g):
+    return to_ruby_html(bracket_terms_md(g["title_md"], title=True))
 
 
 def main():
@@ -237,7 +394,7 @@ def main():
         d = json.load(open(path, encoding="utf-8"))
         lessons[d["lesson"]] = d
 
-    notes = []          # dicts: guid, model key, fields list, tags, deck path, kind, lesson
+    notes = []
     problems = []
 
     for n in range(1, 11):
@@ -248,7 +405,6 @@ def main():
 
         # ---- vocab notes ----
         for v, en in zip(vocab, EN[n]):
-            is_ref = v["section"] == "referensi"
             tags = [f"pelajaran-{n:02d}", v["section"], "derived-en"]
             if v["table"] and v["table"] not in ("I-main", "練習 C", "会話"):
                 tags.append("referensi")
@@ -263,39 +419,60 @@ def main():
                 "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Kosakata", "kind": "vocab", "lesson": n, "key": f"vocab-{v['id']}",
                 "cards": 2 if model_key == "kosakata" else 1, "direction": v["direction"], "src_term": v["src_term"], "src_line": v["src_line"],
             })
+            # ---- Latihan Kosakata (type-in, only two-way notes with a clean kana reading) ----
+            if v["direction"] == "both":
+                acc = norm_kana(v["reading"].split(" (")[0])
+                if acc and KANA_ONLY_RE.match(acc):
+                    hint_html = f' <span class="hint">({v["hint"]})</span>' if v.get("hint") else ""
+                    lat_front = f'<div class="meaning big">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
+                    lat_back = f'<div class="term">{v["term"]}</div><div class="reading">{v["reading"]}</div><div class="meaning">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
+                    if v["note"]:
+                        lat_back += f'<div class="note">{v["note"]}</div>'
+                    notes.append({
+                        "guid": guid_for(f"latihan-vocab-{v['id']}"), "model": "latihan",
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Kosakata", "", lat_front, lat_back, json.dumps([acc], ensure_ascii=False)],
+                        "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-kosakata", "derived-en"],
+                        "deck": f"{ROOT_DECK_NAME}::Latihan::Kosakata::Pelajaran {n:02d}", "kind": "latihan_kosakata", "lesson": n,
+                        "key": f"latihan-vocab-{v['id']}", "cards": 1, "accepted": [acc],
+                    })
 
         # ---- grammar ----
         cloze_specs = {c["sec"]: c for c in CLOZE.get(n, [])}
         for g in d["grammar"]:
             sec = g["num"]
-            # Pola note (1 per section)
+            t_html = bracket_title(g)
             pola_fields = [
-                f"Pelajaran {n:02d}", f"Pola {sec}", g["title_html"], render_rule_html(g),
+                f"Pelajaran {n:02d}", f"Pola {sec}", t_html, render_rule_html(g),
                 "".join(render_table_html(t) for t in g["tables"]),
                 render_examples_html(g, limit=2),
-                "".join(f"<p>{to_ruby_html(x['text'])}</p>" for x in g["notes"]),
+                "".join(f"<p>{to_ruby_html(bracket_terms_md(x['text']))}</p>" for x in g["notes"]),
             ]
             notes.append({
                 "guid": guid_for(f"pola-L{n:02d}-{sec}"), "model": "pola", "fields": pola_fields,
                 "tags": [f"pelajaran-{n:02d}", "grammar", "pola"],
                 "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Grammar", "kind": "pola", "lesson": n, "key": f"pola-L{n:02d}-{sec}", "cards": 1,
             })
-            # Rumpang note
             if g["examples"]:
                 if sec not in cloze_specs:
                     problems.append(f"L{n} §{sec}: has examples but no cloze spec")
                     continue
                 spec = cloze_specs[sec]
                 front, back = build_cloze_fields(n, g, spec)
-                cloze_fields = [f"Pelajaran {n:02d}", f"Pola {sec}", g["title_html"], front, back, spec["exp"]]
-                notes.append({
-                    "guid": guid_for(f"rumpang-L{n:02d}-{sec}"), "model": "rumpang", "fields": cloze_fields,
-                    "tags": [f"pelajaran-{n:02d}", "grammar", "rumpang"],
-                    "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Grammar", "kind": "rumpang", "lesson": n, "key": f"rumpang-L{n:02d}-{sec}", "cards": 1,
-                })
+                # ---- Latihan Grammar (type-in isian rumpang; deck Grammar sendiri hanya teori/Pola) ----
+                acc_list = latihan_accepted_for_blank(spec["blank"])
+                if not acc_list or any(not KANA_ONLY_RE.match(a) for a in acc_list):
+                    problems.append(f"L{n} §{sec}: invalid latihan accepted answers {acc_list!r}")
+                else:
+                    lat_back = back + f'<div class="explain">{spec["exp"]}</div>'
+                    notes.append({
+                        "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Grammar", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False)],
+                        "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-grammar", "grammar"],
+                        "deck": f"{ROOT_DECK_NAME}::Latihan::Grammar::Pelajaran {n:02d}", "kind": "latihan_grammar", "lesson": n,
+                        "key": f"latihan-grammar-L{n:02d}-{sec}", "cards": 1, "accepted": acc_list,
+                    })
             elif (n, sec) not in NO_CLOZE_SECTIONS:
                 problems.append(f"L{n} §{sec}: no examples and not in NO_CLOZE_SECTIONS")
-        # cloze specs pointing to missing sections
         for sec in cloze_specs:
             if not any(g["num"] == sec for g in d["grammar"]):
                 problems.append(f"L{n}: cloze spec for missing section {sec}")
@@ -308,7 +485,9 @@ def main():
             if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or not (0 <= it["ans"] < 4):
                 problems.append(f"L{n} JLPT {k}: invalid options/answer")
             letters = "ABCD"
-            opts_html = "".join(f'<div class="opt">{letters[j]}. {to_ruby_html(o)}</div>' for j, o in enumerate(it["opts"]))
+            opts_html = "".join(
+                f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
+                for j, o in enumerate(it["opts"]))
             ans_text = to_ruby_html(it["opts"][it["ans"]])
             full = to_ruby_html(it["q"]).replace("＿＿", f'<span class="ans">{ans_text}</span>')
             fields = [f"Pelajaran {n:02d}", f"Pola {it['ref']}", to_ruby_html(it["q"]), opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
@@ -324,7 +503,6 @@ def main():
             print(" -", p)
         raise SystemExit(1)
 
-    # ---------------- write notes.json ----------------
     for nt in notes:
         nt["tags"] = list(dict.fromkeys(nt["tags"]))
     with open(os.path.join(DATA, "notes.json"), "w", encoding="utf-8") as fh:
@@ -332,10 +510,12 @@ def main():
 
     # ---------------- CSV exports ----------------
     csv_manifest = []
-    groups = {"kosakata": [], "pola": [], "rumpang": [], "jlpt": []}
+    groups = {"kosakata": [], "pola": [], "jlpt": [], "latihan_kosakata": [], "latihan_grammar": []}
     for nt in notes:
         if nt["model"] in ("kosakata", "kosakata1"):
             groups["kosakata"].append(nt)
+        elif nt["model"] == "latihan":
+            groups["latihan_kosakata" if nt["kind"] == "latihan_kosakata" else "latihan_grammar"].append(nt)
         else:
             groups[nt["model"]].append(nt)
 
@@ -348,14 +528,15 @@ def main():
                 w.writerow(r["fields"] + [" ".join(r["tags"])])
         csv_manifest.append({"file": os.path.relpath(path, EXPORT), "rows": len(rows)})
 
-    for gname, mk in (("kosakata", "kosakata"), ("pola", "pola"), ("rumpang", "rumpang"), ("jlpt", "jlpt")):
+    for gname, mk in (("kosakata", "kosakata"), ("pola", "pola"), ("jlpt", "jlpt"),
+                      ("latihan_kosakata", "latihan"), ("latihan_grammar", "latihan")):
         write_csv(os.path.join(CSVDIR, f"{gname}_all.csv"), mk, groups[gname])
         for n in range(1, 11):
             rows = [r for r in groups[gname] if r["lesson"] == n]
             write_csv(os.path.join(CSVDIR, f"{gname}_L{n:02d}.csv"), mk, rows)
 
     # ---------------- genanki package ----------------
-    root_deck = genanki.Deck(did(ROOT_DECK_NAME), ROOT_DECK_NAME, description="Minna no Nihongo I Lessons 1–10 · Kosakata + Bunpou (Indonesian, furigana, derived English gloss, derived JLPT simulation).")
+    root_deck = genanki.Deck(did(ROOT_DECK_NAME), ROOT_DECK_NAME, description="Minna no Nihongo I Lessons 1–10 · Kosakata + Bunpou + Latihan (Indonesian, furigana, derived English gloss, derived JLPT simulation).")
     deck_objs = {ROOT_DECK_NAME: root_deck}
     all_decks = [root_deck]
     for n in range(1, 11):
@@ -364,12 +545,24 @@ def main():
         all_decks.append(d_pel)
         deck_objs[pel] = d_pel
         for sub, desc in (("Kosakata", "Kosakata & ungkapan & tabel referensi (dua arah, JP↔ID, + English)."),
-                          ("Grammar", "Pola tata bahasa (penjelasan) + isian rumpang dari contoh buku."),
-                          ("Simulasi JLPT", "Soal pilihan ganda gaya JLPT N5 (turunan, bukan soal asli).")):
+                          ("Grammar", "Penjelasan/teori pola tata bahasa (Pola) — kartu isian ada di deck Latihan."),
+                          ("Simulasi JLPT", "Soal pilihan ganda gaya JLPT N5; opsi A–D bisa diklik (turunan, bukan soal asli).")):
             name = f"{pel}::{sub}"
-            d_sub = genanki.Deck(did(name), name, description=desc)
-            deck_objs[name] = d_sub
-            all_decks.append(d_sub)
+            deck_objs[name] = genanki.Deck(did(name), name, description=desc)
+            all_decks.append(deck_objs[name])
+    lat_root = f"{ROOT_DECK_NAME}::Latihan"
+    lat_k = f"{lat_root}::Kosakata"
+    lat_g = f"{lat_root}::Grammar"
+    for name, desc in ((lat_root, "Latihan type-in: ketik jawaban dalam hiragana, katakana, atau romaji."),
+                       (lat_k, "Latihan mengetik kosakata (arti → kata Jepang)."),
+                       (lat_g, "Latihan mengetik grammar: isi bagian rumpang (hiragana/katakana/romaji).")):
+        deck_objs[name] = genanki.Deck(did(name), name, description=desc)
+        all_decks.append(deck_objs[name])
+    for n in range(1, 11):
+        for base, desc in ((lat_k, f"Latihan mengetik kosakata Pelajaran {n:02d}."), (lat_g, f"Latihan mengetik grammar Pelajaran {n:02d}.")):
+            name = f"{base}::Pelajaran {n:02d}"
+            deck_objs[name] = genanki.Deck(did(name), name, description=desc)
+            all_decks.append(deck_objs[name])
 
     model_objs = {k: v[0] for k, v in MODELS.items()}
     for nt in notes:
@@ -404,8 +597,9 @@ def main():
             "vocab_two_way": sum(1 for x in lnotes if x["kind"] == "vocab" and x["cards"] == 2),
             "vocab_one_way": sum(1 for x in lnotes if x["kind"] == "vocab" and x["cards"] == 1),
             "pola": sum(1 for x in lnotes if x["kind"] == "pola"),
-            "rumpang": sum(1 for x in lnotes if x["kind"] == "rumpang"),
             "jlpt": sum(1 for x in lnotes if x["kind"] == "jlpt"),
+            "latihan_kosakata": sum(1 for x in lnotes if x["kind"] == "latihan_kosakata"),
+            "latihan_grammar": sum(1 for x in lnotes if x["kind"] == "latihan_grammar"),
             "cards": sum(x["cards"] for x in lnotes),
             "source_vocab_rows": len(lessons[n]["vocab"]),
             "source_grammar_sections": len(lessons[n]["grammar"]),
@@ -419,7 +613,7 @@ def main():
     print(" notes:", len(notes), "cards:", cards_total, "by kind:", counts)
     for n in range(1, 11):
         L = manifest["lessons"][n]
-        print(f" L{n:02d}: vocab {L['vocab']} (2way {L['vocab_two_way']}, 1way {L['vocab_one_way']}), pola {L['pola']}, rumpang {L['rumpang']}, jlpt {L['jlpt']}, cards {L['cards']}")
+        print(f" L{n:02d}: vocab {L['vocab']} (2way {L['vocab_two_way']}, 1way {L['vocab_one_way']}), pola {L['pola']}, jlpt {L['jlpt']}, latihanK {L['latihan_kosakata']}, latihanG {L['latihan_grammar']}, cards {L['cards']}")
     print(" apkg:", apkg_path, os.path.getsize(apkg_path), "bytes")
 
 

@@ -12,6 +12,15 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (CR-3/CR-4: deck purposes, theme, type-in)
+- **Deck purposes clarified (CR-3):** `Grammar` = Pola theory only (66); the 61 cloze cards (`rumpang` model) removed from Grammar and delivered as type-in `Latihan::Grammar::Pelajaran 01..10` (61). New `Latihan::Kosakata::Pelajaran 01..10` (746 type-in vocab). New model `Minna Latihan (Type-in)` with `src/typein.js` normalization accepting hiragana, katakana, romaji; Periksa/Enter feedback.
+- **Simulasi JLPT:** options A–D are now clickable buttons (`__jlptPick`), instant green/red feedback, disabled after pick; Show Answer still reveals explanation. All kanji carry ruby.
+- **Light & dark mode** variables + selectors (`.nightMode`, `.night_mode`, `body.nightMode`, etc.).
+- **Category accents:** Kosakata terracotta, Grammar teal, JLPT indigo, Latihan plum; centered `.mn` panel with top accent bar and per-category dark variants.
+- **Furigana:** size 0.55em → 0.45em, lifted `top:-.25em` for a gap above kanji (all decks).
+- **Grammar brackets:** role labels in Pola titles/rules/tables now `[Kata Benda₁]`, `[Kata Benda₂]`, `[Kata Kerja]`, `[Kata Sifat]`, `[tempat]`, etc.
+- **Totals:** 1.692 notes / 2.449 cards; 65 deck rows; 55 CSV files (rumpang CSVs removed; latihan_kosakata & latihan_grammar CSVs added). Checks expanded to C11 → 11/11 PASS.
+
 ### Changed — 2026-12-26 (JLPT furigana + cloze fixes)
 - All 40 Simulasi JLPT items: inline furigana added to every kanji in `src/content_jlpt.py` (question, options, answer text, full sentence); `check.py` C9 now enforces kanji-in-ruby for JLPT, rumpang and pola fields.
 - Fixed 3 Rumpang blanks that split furigana (`L04-1` 何時(なんじ), `L05-3` switched to タクシーで 来ました, `L06-3` 何(なに)); fixed bare 分 in Pola L04-1 rule (render-time furigana ふん). Checks 10/10 PASS.
