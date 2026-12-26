@@ -181,6 +181,8 @@ def render_rule_html(g):
         if not t:
             continue
         t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+        # render-time furigana for the single bare kanji in grammar prose (Pel. 4 §1: 分 read ふん)
+        t = t.replace("di depan 分,", "di depan 分(ふん),")
         parts.append(f"<p>{to_ruby_html(t)}</p>")
     return "".join(parts)
 

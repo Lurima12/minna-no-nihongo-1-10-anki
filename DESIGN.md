@@ -54,7 +54,7 @@ Fields per vocabulary note: `Term` (JP display: kanji with furigana, or kana), `
 | **Ungkapan JP→ID / ID→JP** (R4) | same shape as Kosakata, tagged `ungkapan` | same |
 | **Grammar — Pola** (R5) | "Pelajaran X · Pola N" + prompt "Jelaskan pola …" with pattern name | Pattern rule summary (from section IV), form table, 1–2 source examples |
 | **Grammar — Rumpang** (R5) | Source example sentence with one grammar target blanked (`[...]`) + Indonesian prompt | Full sentence with answer highlighted, reading/furigana, source translation, rule line |
-| **JLPT Simulasi** (R6) | Lesson chip, "Simulasi JLPT" label, MC question with 4 options (A–D) | Correct answer letter, full completed sentence, short explanation citing the lesson rule |
+| **JLPT Simulasi** (R6) | Lesson chip, "Simulasi JLPT" label, MC question with 4 options (A–D); **every kanji carries furigana (ruby)** in question, options, answer text and full sentence | Correct answer letter, full completed sentence, short explanation citing the lesson rule |
 | **Kosakata Satu Arah** (R2 exception) | Same as Kosakata JP→ID only (no ID→JP card) | Used for 20 surnames (Pelajaran 2, shared clue "marga Jepang") and 2 reference items whose Indonesian clue is shared: `たまご` (telur, duplicate of `卵`) and `毎日屋` (pasar swalayan fiksi, duplicate of `フランス屋`) — 22 notes total |
 
 Notes:

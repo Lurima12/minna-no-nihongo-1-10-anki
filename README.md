@@ -33,7 +33,7 @@ Rincian per pelajaran ada di `data/coverage.json` dan tabel di `PROGRESS.md`.
 
 ### Catatan penting
 
-- **Furigana** setiap kanji memakai ruby HTML (`<ruby>漢字<rt>かんじ</rt></ruby>`); tanpa romaji.
+- **Furigana** setiap kanji memakai ruby HTML (`<ruby>漢字<rt>かんじ</rt></ruby>`), termasuk seluruh soal & opsi **Simulasi JLPT**; tanpa romaji.
 - **English gloss** adalah terjemahan turunan (tag `derived-en`), karena sumber hanya berbahasa Indonesia.
 - **Simulasi JLPT** adalah soal turunan (tag `derived`), disusun hanya dari kosakata/grammar sampai pelajaran terkait.
 - **5 bagian grammar tanpa kartu Rumpang (CR-1):** Pelajaran 2 §7 `お～`, Pelajaran 3 §1 `ここ／そこ／あそこ…`, Pelajaran 3 §5 `Daftar こ／そ／あ／ど`, Pelajaran 6 §2 `Kata Benda を します`, Pelajaran 8 §1 `Kata Sifat` — buku tidak memberi contoh bernomor untuk bagian-bagian ini; penjelasan + tabelnya tetap ada di kartu `Grammar — Pola`.

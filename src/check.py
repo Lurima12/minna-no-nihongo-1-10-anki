@@ -201,12 +201,30 @@ def main():
                         plain = plain.replace(a, "")
                     if re.search(r"[A-Za-z]{2,}", plain):
                         bad9.append(f"{x['key']}: latin letters in sentence {plain[:40]!r}")
+        if x["kind"] == "rumpang":
+            for f in (x["fields"][3], x["fields"][4]):
+                for seg in re.findall(r'<div class="line">(.*?)</div>', f):
+                    if not re.search(r"[\u3041-\u30ff\u4e00-\u9fff]", re.sub(r"<[^>]+>", "", seg)):
+                        continue
+                    rest = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
+                    if re.search(f"[{KANJI}]", rest):
+                        bad9.append(f"{x['key']}: bare kanji in rumpang sentence")
+        if x["kind"] == "pola":
+            for fi in (2, 3, 4, 5, 6):
+                rest = re.sub(r"<ruby>.*?</ruby>", "", x["fields"][fi], flags=re.S)
+                rest = re.sub(r"<[^>]+>", "", rest)
+                if re.search(f"[{KANJI}]", rest):
+                    bad9.append(f"{x['key']}: bare kanji in pola field {fi}: {rest[:24]!r}")
         if x["kind"] == "jlpt":
             plain = re.sub(r"<[^>]+>", "", x["fields"][2])
             for a in ALLOWED_LATIN:
                 plain = plain.replace(a, "")
             if re.search(r"[A-Za-z]{2,}", plain):
                 bad9.append(f"{x['key']}: latin letters in JLPT question")
+            for fi, fname in ((2, "Question"), (3, "Options"), (5, "AnswerText"), (6, "Full")):
+                seg = re.sub(r"<ruby>.*?</ruby>", "", x["fields"][fi], flags=re.S)
+                if re.search(f"[{KANJI}]", seg):
+                    bad9.append(f"{x['key']}: bare kanji in JLPT {fname}")
     add("C9", "Language rules (no romaji in Japanese fields; all kanji in ruby; kana-only reading)", not bad9, f"bad={len(bad9)} " + "; ".join(bad9[:8]))
 
     # C10 docs present

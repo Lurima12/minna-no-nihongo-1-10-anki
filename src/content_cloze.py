@@ -33,7 +33,7 @@ CLOZE = {
  dict(sec=6, ex=0, blank="[お]", exp="Prefiks お pada hal yang berkaitan dengan lawan bicara/orang ketiga menyatakan rasa hormat."),
 ],
 4: [
- dict(sec=1, ex=0, blank="何時", exp="なんじ menanyakan pukul; ～時 dan ～分 adalah kata bantu bilangan waktu."),
+ dict(sec=1, ex=0, blank="何時(なんじ)", exp="なんじ menanyakan pukul; ～時 dan ～分 adalah kata bantu bilangan waktu."),
  dict(sec=2, ex=0, blank="します", exp="Bentuk ます = positif non-lampau (kebiasaan sekarang/masa depan). Bentuk lain: ません, ました, ませんでした."),
  dict(sec=3, ex=0, blank="に", exp="Partikel に dibubuhkan setelah kata benda waktu (6時半に) untuk menunjuk waktu aksi."),
  dict(sec=4, ex=0, blank="から", exp="から = titik awal, まで = titik akhir (waktu atau tempat)."),
@@ -43,7 +43,7 @@ CLOZE = {
 5: [
  dict(sec=1, ex=0, blank="へ", exp="Partikel へ (dibaca え) menunjukkan arah perpindahan dengan 行きます/来ます/帰ります."),
  dict(sec=2, ex=0, blank="も", exp="Kata tanya + も + kata kerja negatif = penyangkalan total (どこへも 行きません = tidak pergi ke mana-mana)."),
- dict(sec=3, ex=0, blank="で", exp="Partikel で menunjukkan sarana/kendaraan; あるいて tidak memakai で."),
+ dict(sec=3, ex=1, blank="で", exp="Partikel で menunjukkan sarana/kendaraan; あるいて tidak memakai で."),
  dict(sec=4, ex=0, blank="と", exp="Partikel と menunjukkan melakukan sesuatu bersama orang lain; untuk sendirian dipakai ひとりで."),
  dict(sec=5, ex=0, blank="いつ", exp="いつ menanyakan waktu dan tidak dapat dibubuhi partikel に."),
  dict(sec=6, ex=2, blank="よ", exp="よ memberitahukan hal yang belum diketahui lawan bicara atau menyampaikan pendapat pembicara."),
@@ -51,7 +51,7 @@ CLOZE = {
 ],
 6: [
  dict(sec=1, ex=0, blank="を", exp="Partikel を menandai objek kata kerja transitif."),
- dict(sec=3, ex=0, blank="何", exp="何を しますか menanyakan hal yang dilakukan; bentuk lampau: 何を しましたか."),
+ dict(sec=3, ex=0, blank="何(なに)", exp="何を しますか menanyakan hal yang dilakukan; bentuk lampau: 何を しましたか."),
  dict(sec=4, ex=0, blank="何(なん)", exp="なん dipakai sebelum kata berawalan baris た/だ/な dan sebelum kata bantu bilangan; selain itu なに."),
  dict(sec=5, ex=0, blank="で", exp="Partikel で menunjuk tempat terjadinya aksi."),
  dict(sec=6, ex=0, blank="ませんか", exp="Kata kerja ませんか = ajakan ('bagaimana kalau kita ...?'); lebih menghormati keinginan lawan bicara daripada ましょう."),

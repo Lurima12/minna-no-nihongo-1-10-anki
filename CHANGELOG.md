@@ -12,6 +12,10 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (JLPT furigana + cloze fixes)
+- All 40 Simulasi JLPT items: inline furigana added to every kanji in `src/content_jlpt.py` (question, options, answer text, full sentence); `check.py` C9 now enforces kanji-in-ruby for JLPT, rumpang and pola fields.
+- Fixed 3 Rumpang blanks that split furigana (`L04-1` 何時(なんじ), `L05-3` switched to タクシーで 来ました, `L06-3` 何(なに)); fixed bare 分 in Pola L04-1 rule (render-time furigana ふん). Checks 10/10 PASS.
+
 ### Changed — 2026-12-26 (UI polish)
 - Card CSS redesigned in `src/build.py` (applies to all 5 models): fully centered layout, warm paper palette, pill chips, rounded answer panels, dashed blank pill, option cards, gradient answer divider, compact tables/examples; light + dark (`.nightMode`/`.night_mode`) variable themes. Templates unchanged; apkg rebuilt, checks 10/10 PASS.
 

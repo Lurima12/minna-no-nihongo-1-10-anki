@@ -5,6 +5,7 @@ STATE
 milestone:      M4 — Handoff (M0–M3 done)       updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck (26 findings fixed, 10/10 lessons signed off); M1 parse (779 vocab, 66 sections); M2 content (779 EN, 61 cloze, 40 JLPT); M3 build + check (946 notes / 1,703 cards, 10/10 PASS)
 in flight:      none
+last_change:    JLPT furigana on all kanji + 3 rumpang furigana-blank fixes + pola bare-kanji fix; C9 expanded; checks 10/10 PASS
 done_ui:        centered + beautified CSS applied to all 5 models; rebuilt (946 notes / 1,703 cards), checks 10/10 PASS
 next:           user reviews the deck; optional: sync corrected md back to Downloads (D9) or merge Simulasi JLPT into Grammar
 blocked by:     none; GUI import test not run (no display) — structural SQLite check passed
@@ -62,6 +63,8 @@ Notes on the numbers: `Rumpang` = grammar sections with ≥1 numbered source exa
 - Scratch (gitignored): `work/pdf/pages/p-032..091.jpg`, `work/crops/`, `work/crosscheck/`, `.venv/`
 
 - 2026-12-26 — UI polish: CSS replaced in `src/build.py` (centered layout, warm palette, pills/panels, dark-mode variables); rebuilt apkg; `src/check.py` 10/10 PASS; verified all 5 models embed the new CSS in `collection.anki2`. Not run: visual screenshot (no browser/Qt renderer available in shell).
+
+- 2026-12-26 — JLPT furigana: `src/content_jlpt.py` rewritten so every kanji in the 40 items is 漢字(かな) → ruby; `src/check.py` C9 extended to require ruby-wrapped kanji in JLPT (Question/Options/AnswerText/Full), Rumpang lines and Pola fields. Also fixed: L4-1/L6-3 cloze blank now includes furigana; L5-3 cloze uses タクシーで 来ました (previous blank hit で inside でんしゃ); Pola L4-1 rule renders 分(ふん). Rebuild + check: 10/10 PASS, notes 946 / cards 1.703.
 
 ## Verification log
 
