@@ -1,0 +1,1490 @@
+{
+ "lesson": 4,
+ "header": "<p align=\"right\"><sub>Hal. cetak 28-33 · Hal. PDF 50-55</sub></p>",
+ "vocab": [
+  {
+   "id": "L04-001",
+   "term": "<ruby>起<rt>お</rt></ruby>きます",
+   "reading": "おきます",
+   "kanji": "起きます",
+   "meaning_id": "bangun",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "起きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-002",
+   "term": "<ruby>寝<rt>ね</rt></ruby>ます",
+   "reading": "ねます",
+   "kanji": "寝ます",
+   "meaning_id": "tidur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "寝ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-003",
+   "term": "<ruby>働<rt>はたら</rt></ruby>きます",
+   "reading": "はたらきます",
+   "kanji": "働きます",
+   "meaning_id": "bekerja",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "働きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-004",
+   "term": "<ruby>休<rt>やす</rt></ruby>みます",
+   "reading": "やすみます",
+   "kanji": "休みます",
+   "meaning_id": "beristirahat, libur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "休みます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-005",
+   "term": "<ruby>勉強<rt>べんきょう</rt></ruby>します",
+   "reading": "べんきょうします",
+   "kanji": "勉強します",
+   "meaning_id": "belajar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "勉強します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-006",
+   "term": "<ruby>終<rt>お</rt></ruby>わります",
+   "reading": "おわります",
+   "kanji": "終わります",
+   "meaning_id": "selesai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "終わります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-007",
+   "term": "デパート",
+   "reading": "デパート",
+   "kanji": "",
+   "meaning_id": "toserba",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "デパート",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-008",
+   "term": "<ruby>銀行<rt>ぎんこう</rt></ruby>",
+   "reading": "ぎんこう",
+   "kanji": "銀行",
+   "meaning_id": "bank",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "銀行",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-009",
+   "term": "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>",
+   "reading": "ゆうびんきょく",
+   "kanji": "郵便局",
+   "meaning_id": "kantor pos",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "郵便局",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-010",
+   "term": "<ruby>図書館<rt>としょかん</rt></ruby>",
+   "reading": "としょかん",
+   "kanji": "図書館",
+   "meaning_id": "perpustakaan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "図書館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-011",
+   "term": "<ruby>美術館<rt>びじゅつかん</rt></ruby>",
+   "reading": "びじゅつかん",
+   "kanji": "美術館",
+   "meaning_id": "gedung kesenian",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "美術館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-012",
+   "term": "<ruby>今<rt>いま</rt></ruby>",
+   "reading": "いま",
+   "kanji": "今",
+   "meaning_id": "sekarang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "今",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-013",
+   "term": "―<ruby>時<rt>じ</rt></ruby>",
+   "reading": "―じ",
+   "kanji": "―時",
+   "meaning_id": "jam ―, pukul ―",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "―時",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-014",
+   "term": "―<ruby>分<rt>ふん</rt></ruby>",
+   "reading": "―ふん (―ぷん)",
+   "kanji": "―分",
+   "meaning_id": "― menit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "―分",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-015",
+   "term": "<ruby>半<rt>はん</rt></ruby>",
+   "reading": "はん",
+   "kanji": "半",
+   "meaning_id": "setengah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "半",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-016",
+   "term": "<ruby>何時<rt>なんじ</rt></ruby>",
+   "reading": "なんじ",
+   "kanji": "何時",
+   "meaning_id": "jam berapa, pukul berapa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "何時",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-017",
+   "term": "<ruby>何分<rt>なんぷん</rt></ruby>",
+   "reading": "なんぷん",
+   "kanji": "何分",
+   "meaning_id": "berapa menit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "何分",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-018",
+   "term": "<ruby>午前<rt>ごぜん</rt></ruby>",
+   "reading": "ごぜん",
+   "kanji": "午前",
+   "meaning_id": "a.m. (waktu sebelum jam 12 siang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "午前",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-019",
+   "term": "<ruby>午後<rt>ごご</rt></ruby>",
+   "reading": "ごご",
+   "kanji": "午後",
+   "meaning_id": "p.m. (waktu setelah jam 12 siang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "午後",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-020",
+   "term": "<ruby>朝<rt>あさ</rt></ruby>",
+   "reading": "あさ",
+   "kanji": "朝",
+   "meaning_id": "pagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "朝",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-021",
+   "term": "<ruby>昼<rt>ひる</rt></ruby>",
+   "reading": "ひる",
+   "kanji": "昼",
+   "meaning_id": "siang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "昼",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-022",
+   "term": "<ruby>晩<rt>ばん</rt></ruby> (<ruby>夜<rt>よる</rt></ruby>)",
+   "reading": "ばん (よる)",
+   "kanji": "晩 (夜)",
+   "meaning_id": "malam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "晩 (夜)",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-023",
+   "term": "おととい",
+   "reading": "おととい",
+   "kanji": "",
+   "meaning_id": "dua hari yang lalu, kemarin lusa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "おととい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-024",
+   "term": "きのう",
+   "reading": "きのう",
+   "kanji": "",
+   "meaning_id": "kemarin",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "きのう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-025",
+   "term": "きょう",
+   "reading": "きょう",
+   "kanji": "",
+   "meaning_id": "hari ini",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "きょう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-026",
+   "term": "あした",
+   "reading": "あした",
+   "kanji": "",
+   "meaning_id": "besok",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "あした",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-027",
+   "term": "あさって",
+   "reading": "あさって",
+   "kanji": "",
+   "meaning_id": "lusa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "あさって",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-028",
+   "term": "けさ",
+   "reading": "けさ",
+   "kanji": "",
+   "meaning_id": "pagi ini, tadi pagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "けさ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-029",
+   "term": "<ruby>今晩<rt>こんばん</rt></ruby>",
+   "reading": "こんばん",
+   "kanji": "今晩",
+   "meaning_id": "malam ini, nanti malam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "今晩",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-030",
+   "term": "<ruby>休<rt>やす</rt></ruby>み",
+   "reading": "やすみ",
+   "kanji": "休み",
+   "meaning_id": "istirahat, cuti, libur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "休み",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-031",
+   "term": "<ruby>昼休<rt>ひるやす</rt></ruby>み",
+   "reading": "ひるやすみ",
+   "kanji": "昼休み",
+   "meaning_id": "istirahat siang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "昼休み",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-032",
+   "term": "<ruby>試験<rt>しけん</rt></ruby>",
+   "reading": "しけん",
+   "kanji": "試験",
+   "meaning_id": "ujian",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "試験",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-033",
+   "term": "<ruby>会議<rt>かいぎ</rt></ruby>",
+   "reading": "かいぎ",
+   "kanji": "会議",
+   "meaning_id": "rapat, (～を します: mengadakan rapat)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "会議",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-034",
+   "term": "<ruby>映画<rt>えいが</rt></ruby>",
+   "reading": "えいが",
+   "kanji": "映画",
+   "meaning_id": "film",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "映画",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-035",
+   "term": "<ruby>毎朝<rt>まいあさ</rt></ruby>",
+   "reading": "まいあさ",
+   "kanji": "毎朝",
+   "meaning_id": "setiap pagi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "毎朝",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-036",
+   "term": "<ruby>毎晩<rt>まいばん</rt></ruby>",
+   "reading": "まいばん",
+   "kanji": "毎晩",
+   "meaning_id": "setiap malam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "毎晩",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-037",
+   "term": "<ruby>毎日<rt>まいにち</rt></ruby>",
+   "reading": "まいにち",
+   "kanji": "毎日",
+   "meaning_id": "setiap hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "毎日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-038",
+   "term": "<ruby>月曜日<rt>げつようび</rt></ruby>",
+   "reading": "げつようび",
+   "kanji": "月曜日",
+   "meaning_id": "hari Senin",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "月曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-039",
+   "term": "<ruby>火曜日<rt>かようび</rt></ruby>",
+   "reading": "かようび",
+   "kanji": "火曜日",
+   "meaning_id": "hari Selasa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "火曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-040",
+   "term": "<ruby>水曜日<rt>すいようび</rt></ruby>",
+   "reading": "すいようび",
+   "kanji": "水曜日",
+   "meaning_id": "hari Rabu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "水曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-041",
+   "term": "<ruby>木曜日<rt>もくようび</rt></ruby>",
+   "reading": "もくようび",
+   "kanji": "木曜日",
+   "meaning_id": "hari Kamis",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "木曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-042",
+   "term": "<ruby>金曜日<rt>きんようび</rt></ruby>",
+   "reading": "きんようび",
+   "kanji": "金曜日",
+   "meaning_id": "hari Jumat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "金曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-043",
+   "term": "<ruby>土曜日<rt>どようび</rt></ruby>",
+   "reading": "どようび",
+   "kanji": "土曜日",
+   "meaning_id": "hari Sabtu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "土曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-044",
+   "term": "<ruby>日曜日<rt>にちようび</rt></ruby>",
+   "reading": "にちようび",
+   "kanji": "日曜日",
+   "meaning_id": "hari Minggu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "日曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-045",
+   "term": "<ruby>何曜日<rt>なんようび</rt></ruby>",
+   "reading": "なんようび",
+   "kanji": "何曜日",
+   "meaning_id": "hari apa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 55,
+   "src_term": "何曜日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-046",
+   "term": "～から",
+   "reading": "～から",
+   "kanji": "",
+   "meaning_id": "dari ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 56,
+   "src_term": "～から",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-047",
+   "term": "～まで",
+   "reading": "～まで",
+   "kanji": "",
+   "meaning_id": "sampai ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 57,
+   "src_term": "～まで",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-048",
+   "term": "～と ～",
+   "reading": "～と ～",
+   "kanji": "",
+   "meaning_id": "～ dan ～ (digunakan jika menyambung kata benda)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 58,
+   "src_term": "～と ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-049",
+   "term": "<ruby>大変<rt>たいへん</rt></ruby>ですね。",
+   "reading": "たいへんですね。",
+   "kanji": "",
+   "meaning_id": "O, berat ya. (ungkapan untuk menyatakan rasa simpati dari lawan bicara terhadap si pembicara yang mengalami suatu hal yang dianggap susah)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 64,
+   "src_term": "大変ですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-050",
+   "term": "<ruby>番号<rt>ばんごう</rt></ruby>",
+   "reading": "ばんごう",
+   "kanji": "",
+   "meaning_id": "nomor",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 70,
+   "src_term": "番号",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-051",
+   "term": "<ruby>何番<rt>なんばん</rt></ruby>",
+   "reading": "なんばん",
+   "kanji": "",
+   "meaning_id": "nomor berapa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "何番",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-052",
+   "term": "そちら",
+   "reading": "そちら",
+   "kanji": "",
+   "meaning_id": "di situ",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 72,
+   "src_term": "そちら",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-053",
+   "term": "ニューヨーク",
+   "reading": "ニューヨーク",
+   "kanji": "",
+   "meaning_id": "New York",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 78,
+   "src_term": "ニューヨーク",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-054",
+   "term": "ペキン",
+   "reading": "ペキン",
+   "kanji": "",
+   "meaning_id": "Beijing (北京)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 79,
+   "src_term": "ペキン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-055",
+   "term": "ロサンゼルス",
+   "reading": "ロサンゼルス",
+   "kanji": "",
+   "meaning_id": "Los Angeles",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 80,
+   "src_term": "ロサンゼルス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-056",
+   "term": "ロンドン",
+   "reading": "ロンドン",
+   "kanji": "",
+   "meaning_id": "London",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 81,
+   "src_term": "ロンドン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-057",
+   "term": "あすか",
+   "reading": "あすか",
+   "kanji": "",
+   "meaning_id": "restoran masakan Jepang fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 82,
+   "src_term": "あすか",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-058",
+   "term": "アップル<ruby>銀行<rt>ぎんこう</rt></ruby>",
+   "reading": "アップルぎんこう",
+   "kanji": "",
+   "meaning_id": "bank fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 83,
+   "src_term": "アップル銀行",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-059",
+   "term": "みどり<ruby>図書館<rt>としょかん</rt></ruby>",
+   "reading": "みどりとしょかん",
+   "kanji": "",
+   "meaning_id": "perpustakaan fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 84,
+   "src_term": "みどり図書館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-060",
+   "term": "やまと<ruby>美術館<rt>びじゅつかん</rt></ruby>",
+   "reading": "やまとびじゅつかん",
+   "kanji": "",
+   "meaning_id": "gedung kesenian fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 85,
+   "src_term": "やまと美術館",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-061",
+   "term": "<ruby>警察署<rt>けいさつしょ</rt></ruby>",
+   "reading": "けいさつしょ",
+   "kanji": "警察署",
+   "meaning_id": "Kantor polisi",
+   "hint": "",
+   "note": "Nomor telepon: 110",
+   "section": "referensi",
+   "table": "nomor-darurat",
+   "src_line": 157,
+   "src_term": "警察署",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-062",
+   "term": "<ruby>消防署<rt>しょうぼうしょ</rt></ruby>",
+   "reading": "しょうぼうしょ",
+   "kanji": "消防署",
+   "meaning_id": "pemadam kebakaran",
+   "hint": "",
+   "note": "Nomor telepon: 119",
+   "section": "referensi",
+   "table": "nomor-darurat",
+   "src_line": 158,
+   "src_term": "消防署",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-063",
+   "term": "<ruby>時報<rt>じほう</rt></ruby>",
+   "reading": "じほう",
+   "kanji": "時報",
+   "meaning_id": "pemberitahuan waktu",
+   "hint": "",
+   "note": "Nomor telepon: 117",
+   "section": "referensi",
+   "table": "nomor-darurat",
+   "src_line": 159,
+   "src_term": "時報",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-064",
+   "term": "<ruby>天気予報<rt>てんきよほう</rt></ruby>",
+   "reading": "てんきよほう",
+   "kanji": "天気予報",
+   "meaning_id": "ramalan cuaca",
+   "hint": "",
+   "note": "Nomor telepon: 177",
+   "section": "referensi",
+   "table": "nomor-darurat",
+   "src_line": 160,
+   "src_term": "天気予報",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-065",
+   "term": "<ruby>電話番号案内<rt>でんわばんごうあんない</rt></ruby>",
+   "reading": "でんわばんごうあんない",
+   "kanji": "電話番号案内",
+   "meaning_id": "petunjuk nomor telepon",
+   "hint": "",
+   "note": "Nomor telepon: 104",
+   "section": "referensi",
+   "table": "nomor-darurat",
+   "src_line": 161,
+   "src_term": "電話番号案内",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-066",
+   "term": "〒658-0063",
+   "reading": "658-0063",
+   "kanji": "〒658-0063",
+   "meaning_id": "kode pos",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 177,
+   "src_term": "〒658-0063",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-067",
+   "term": "<ruby>兵庫県<rt>ひょうごけん</rt></ruby>",
+   "reading": "ひょうごけん",
+   "kanji": "兵庫県",
+   "meaning_id": "prefektur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 178,
+   "src_term": "兵庫県",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-068",
+   "term": "<ruby>神戸市<rt>こうべし</rt></ruby>",
+   "reading": "こうべし",
+   "kanji": "神戸市",
+   "meaning_id": "kota",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 179,
+   "src_term": "神戸市",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-069",
+   "term": "<ruby>中央区<rt>ちゅうおうく</rt></ruby> <ruby>三宮<rt>さんのみや</rt></ruby>",
+   "reading": "ちゅうおうくさんのみや",
+   "kanji": "中央区 三宮",
+   "meaning_id": "daerah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 180,
+   "src_term": "中央区 三宮",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-070",
+   "term": "コウベハイツ",
+   "reading": "コウベハイツ",
+   "kanji": "コウベハイツ",
+   "meaning_id": "nama gedung",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 181,
+   "src_term": "コウベハイツ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L04-071",
+   "term": "405<ruby>号<rt>ごう</rt></ruby>",
+   "reading": "405ごう",
+   "kanji": "405号",
+   "meaning_id": "nomor bangunan (rumah/apartemen)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "alamat",
+   "src_line": 182,
+   "src_term": "405号",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 4,
+   "num": 1,
+   "title_md": "今(いま) ―時(じ)―分(ふん)です",
+   "title_html": "<ruby>今<rt>いま</rt></ruby> ―<ruby>時<rt>じ</rt></ruby>―<ruby>分<rt>ふん</rt></ruby>です",
+   "title_reading": "いま ―じ―ふんです",
+   "title_plain": "今 ―時―分です",
+   "src_line": 189,
+   "body": [
+    {
+     "text": "Untuk menyatakan waktu, dibubuhkan Kata Bantu Bilangan 時(じ), dan 分(ふん) di belakang angka. Jika angka 2,5,7, dan 9 di depan 分, dibacanya ふん, dan 1,3,4,6,8, dan 10 di depannya maka dibacanya ぷん. Jika angka 1,6,8 dan 10 di depan 分, masing-masing angka dibacanya いっ, ろっ, はっ, dan じゅっ(じっ) (Lihat Lampiran Buku Induk). Jika menanyakan waktu, なん dibubuhkan di depan じ atau ぷん.",
+     "line": 190
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "今(いま) 何時(なんじ)ですか。",
+     "lines": [
+      "今(いま) 何時(なんじ)ですか。",
+      "Sekarang pukul berapa?",
+      "……7時(じ)10分(ぷん)です。",
+      "……Pukul tujuh lewat sepuluh menit."
+     ],
+     "line": 192,
+     "rest": [
+      "Sekarang pukul berapa?",
+      "……7時(じ)10分(ぷん)です。",
+      "……Pukul tujuh lewat sepuluh menit."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 4,
+   "num": 2,
+   "title_md": "Kata Kerja ます／Kata Kerja ません／Kata Kerja ました／Kata Kerja ませんでした",
+   "title_html": "Kata Kerja ます／Kata Kerja ません／Kata Kerja ました／Kata Kerja ませんでした",
+   "title_reading": "Kata Kerja ます／Kata Kerja ません／Kata Kerja ました／Kata Kerja ませんでした",
+   "title_plain": "Kata Kerja ます／Kata Kerja ません／Kata Kerja ました／Kata Kerja ませんでした",
+   "src_line": 198,
+   "body": [
+    {
+     "text": "1) Kata Kerja ます berfungsi sebagai predikat pada kalimat. ます menyatakan sikap halus terhadap lawan bicara.",
+     "line": 199
+    },
+    {
+     "text": "2) Kata Kerja ます digunakan untuk menjelaskan kebiasaan dan kebenaran saat ini, dan aksi serta peristiwa yang akan terjadi masa depan. Kalimat negatif dan bentuk lampau berubah menjadi seperti berikut:",
+     "line": 204
+    },
+    {
+     "text": "3) Kalimat Tanya tidak mengubah susunan kata, tetapi dibubuhkan か pada akhir kalimat. Kata Tanya diletakkan di bagian yang ingin tanyakan. Untuk jawabannya, menjawab dengan mengulang Kata Kerja yang terdapat di dalam kalimat tanya. そうです, ちがいます (Lihat Pel.2) tidak dapat digunakan sebagai jawaban untuk kalimat tanya dari kalimat verbal.",
+     "line": 220
+    }
+   ],
+   "examples": [
+    {
+     "no": "②",
+     "jp_md": "わたしは 毎日(まいにち) 勉強(べんきょう)します。",
+     "lines": [
+      "わたしは 毎日(まいにち) 勉強(べんきょう)します。",
+      "Saya belajar setiap hari."
+     ],
+     "line": 201,
+     "rest": [
+      "Saya belajar setiap hari."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "毎朝(まいあさ) 6時(じ)に 起(お)きます。",
+     "lines": [
+      "毎朝(まいあさ) 6時(じ)に 起(お)きます。",
+      "Setiap pagi saya bangun pukul enam."
+     ],
+     "line": 211,
+     "rest": [
+      "Setiap pagi saya bangun pukul enam."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "あした 6時(じ)に 起(お)きます。",
+     "lines": [
+      "あした 6時(じ)に 起(お)きます。",
+      "Besok saya bangun pukul enam."
+     ],
+     "line": 214,
+     "rest": [
+      "Besok saya bangun pukul enam."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "けさ 6時(じ)に 起(お)きました。",
+     "lines": [
+      "けさ 6時(じ)に 起(お)きました。",
+      "Tadi pagi saya bangun pukul enam."
+     ],
+     "line": 217,
+     "rest": [
+      "Tadi pagi saya bangun pukul enam."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "きのう 勉強(べんきょう)しましたか。",
+     "lines": [
+      "きのう 勉強(べんきょう)しましたか。",
+      "Kemarin belajar?",
+      "……はい、勉強(べんきょう)しました。",
+      "……Ya, belajar.",
+      "……いいえ、勉強(べんきょう)しませんでした。",
+      "……Tidak, tidak belajar."
+     ],
+     "line": 223,
+     "rest": [
+      "Kemarin belajar?",
+      "……はい、勉強(べんきょう)しました。",
+      "……Ya, belajar.",
+      "……いいえ、勉強(べんきょう)しませんでした。",
+      "……Tidak, tidak belajar."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "毎朝(まいあさ) 何時(なんじ)に 起(お)きますか。",
+     "lines": [
+      "毎朝(まいあさ) 何時(なんじ)に 起(お)きますか。",
+      "Setiap pagi bangun pukul berapa?",
+      "……6時(じ)に 起(お)きます。",
+      "……Bangun pukul enam."
+     ],
+     "line": 230,
+     "rest": [
+      "Setiap pagi bangun pukul berapa?",
+      "……6時(じ)に 起(お)きます。",
+      "……Bangun pukul enam."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "",
+      "Waktu non lampau (Sekarang dan masa depan)",
+      "Waktu lampau"
+     ],
+     "rows": [
+      [
+       "Positif",
+       "おきます",
+       "おきました"
+      ],
+      [
+       "Negatif",
+       "おきません",
+       "おきませんでした"
+      ]
+     ],
+     "line": 206
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "num": 3,
+   "title_md": "Kata Benda (waktu) に Kata Kerja",
+   "title_html": "Kata Benda (waktu) に Kata Kerja",
+   "title_reading": "Kata Benda (waktu) に Kata Kerja",
+   "title_plain": "Kata Benda (waktu) に Kata Kerja",
+   "src_line": 236,
+   "body": [
+    {
+     "text": "Setelah Kata Benda yang menunjukkan waktu, dibubuhkan partikel に untuk menunjukkan waktu ketika melakukan sesuatu.",
+     "line": 237
+    },
+    {
+     "text": "きょう, あした, あさって, きのう, おととい, けさ, こんばん, いま, まいあさ, まいばん, まいにち, せんしゅう (Pel.5), こんしゅう (Pel.5), らいしゅう (Pel.5), いつ (Pel.5), せんげつ (Pel.5), こんげつ (Pel.5), らいげつ (Pel.5), ことし (Pel.5), らいねん (Pel.5), きょねん (Pel.5), dan lain-lain.",
+     "line": 247
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑧",
+     "jp_md": "6時半(じはん)に 起(お)きます。",
+     "lines": [
+      "6時半(じはん)に 起(お)きます。",
+      "Bangun pukul setengah tujuh."
+     ],
+     "line": 239,
+     "rest": [
+      "Bangun pukul setengah tujuh."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "7月(がつ)2日(ふつか)に 日本(にほん)へ 来(き)ました。",
+     "lines": [
+      "7月(がつ)2日(ふつか)に 日本(にほん)へ 来(き)ました。",
+      "Datang ke Jepang pada tanggal 2 Juli yang lalu. (Pel.5)"
+     ],
+     "line": 242,
+     "rest": [
+      "Datang ke Jepang pada tanggal 2 Juli yang lalu. (Pel.5)"
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "きのう 勉強(べんきょう)しました。",
+     "lines": [
+      "きのう 勉強(べんきょう)しました。",
+      "Kemarin belajar."
+     ],
+     "line": 249,
+     "rest": [
+      "Kemarin belajar."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "日曜日(にちようび)[に] 奈良(なら)へ 行(い)きます。",
+     "lines": [
+      "日曜日(にちようび)[に] 奈良(なら)へ 行(い)きます。",
+      "Pada hari Minggu, pergi ke Nara. (Pel.5)"
+     ],
+     "line": 254,
+     "rest": [
+      "Pada hari Minggu, pergi ke Nara. (Pel.5)"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian 1] Kata Benda yang menunjukkan waktu seperti di bawah ini, tidak dibubuhkan に.",
+     "line": 245
+    },
+    {
+     "text": "[Perhatian 2] Untuk Kata Benda berikut, に boleh dibubuhkan dan juga boleh tidak dibubuhkan. ～ようび, あさ, ひる, ばん, よる",
+     "line": 252
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 4,
+   "num": 4,
+   "title_md": "Kata Benda₁ から Kata Benda₂ まで",
+   "title_html": "Kata Benda₁ から Kata Benda₂ まで",
+   "title_reading": "Kata Benda₁ から Kata Benda₂ まで",
+   "title_plain": "Kata Benda₁ から Kata Benda₂ まで",
+   "src_line": 258,
+   "body": [
+    {
+     "text": "1) から menunjukkan titik permulaan waktu atau tempat, sedangkan まで menunjukkan titik akhir waktu atau tempat.",
+     "line": 259
+    },
+    {
+     "text": "2) から dan まで tidak selalu dipakai secara bersamaan, tetapi juga dipakai sendiri.",
+     "line": 267
+    },
+    {
+     "text": "3) Untuk menyatakan waktu atau tanggal mulai dan selesainya Kata Benda yang diangkat pada topik, dapat digunakan dengan です di belakang ～から, ～まで, ～から～まで.",
+     "line": 272
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "9時(じ)から 5時(じ)まで 勉強(べんきょう)します。",
+     "lines": [
+      "9時(じ)から 5時(じ)まで 勉強(べんきょう)します。",
+      "Belajar dari pukul sembilan sampai dengan pukul lima."
+     ],
+     "line": 261,
+     "rest": [
+      "Belajar dari pukul sembilan sampai dengan pukul lima."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "大阪(おおさか)から 東京(とうきょう)まで 3時間(じかん) かかります。",
+     "lines": [
+      "大阪(おおさか)から 東京(とうきょう)まで 3時間(じかん) かかります。",
+      "Menghabiskan waktu tiga jam dari Osaka sampai di Tokyo. (Pel.11)"
+     ],
+     "line": 264,
+     "rest": [
+      "Menghabiskan waktu tiga jam dari Osaka sampai di Tokyo. (Pel.11)"
+     ]
+    },
+    {
+     "no": "⑭",
+     "jp_md": "9時(じ)から 働(はたら)きます。",
+     "lines": [
+      "9時(じ)から 働(はたら)きます。",
+      "Bekerja dari pukul sembilan."
+     ],
+     "line": 269,
+     "rest": [
+      "Bekerja dari pukul sembilan."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "銀行(ぎんこう)は 9時(じ)から 3時(じ)までです。",
+     "lines": [
+      "銀行(ぎんこう)は 9時(じ)から 3時(じ)までです。",
+      "Bank dibuka dari pukul sembilan sampai dengan pukul tiga."
+     ],
+     "line": 274,
+     "rest": [
+      "Bank dibuka dari pukul sembilan sampai dengan pukul tiga."
+     ]
+    },
+    {
+     "no": "⑯",
+     "jp_md": "昼休(ひるやす)みは 12時(じ)からです。",
+     "lines": [
+      "昼休(ひるやす)みは 12時(じ)からです。",
+      "Waktu istirahat siang dari pukul dua belas."
+     ],
+     "line": 277,
+     "rest": [
+      "Waktu istirahat siang dari pukul dua belas."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 4,
+   "num": 5,
+   "title_md": "Kata Benda₁ と Kata Benda₂",
+   "title_html": "Kata Benda₁ と Kata Benda₂",
+   "title_reading": "Kata Benda₁ と Kata Benda₂",
+   "title_plain": "Kata Benda₁ と Kata Benda₂",
+   "src_line": 281,
+   "body": [
+    {
+     "text": "Jika menyambung Kata Benda secara setaraf, Kata Benda dan Kata Benda disambung dengan と.",
+     "line": 282
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑰",
+     "jp_md": "銀行(ぎんこう)の 休(やす)みは 土曜日(どようび)と 日曜日(にちようび)です。",
+     "lines": [
+      "銀行(ぎんこう)の 休(やす)みは 土曜日(どようび)と 日曜日(にちようび)です。",
+      "Hari libur bank adalah hari Sabtu dan hari Minggu."
+     ],
+     "line": 284,
+     "rest": [
+      "Hari libur bank adalah hari Sabtu dan hari Minggu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 4,
+   "num": 6,
+   "title_md": "～ね",
+   "title_html": "～ね",
+   "title_reading": "～ね",
+   "title_plain": "～ね",
+   "src_line": 288,
+   "body": [
+    {
+     "text": "Kata Bantu ね dibubuhkan di akhir kalimat, dan digunakan ketika mengharapkan persetujuan dari lawan bicara, menegaskan, atau menekankan.",
+     "line": 289
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑱",
+     "jp_md": "毎日(まいにち) 10時(じ)まで 勉強(べんきょう)します。",
+     "lines": [
+      "毎日(まいにち) 10時(じ)まで 勉強(べんきょう)します。",
+      "Setiap hari belajar sampai pukul sepuluh.",
+      "……大変(たいへん)ですね。",
+      "……O, berat ya."
+     ],
+     "line": 291,
+     "rest": [
+      "Setiap hari belajar sampai pukul sepuluh.",
+      "……大変(たいへん)ですね。",
+      "……O, berat ya."
+     ]
+    },
+    {
+     "no": "⑲",
+     "jp_md": "山田(やまだ)さんの 電話番号(でんわばんごう)は 871の 6813です。",
+     "lines": [
+      "山田(やまだ)さんの 電話番号(でんわばんごう)は 871の 6813です。",
+      "Nomor telepon Sdr. Yamada 871-6813.",
+      "……871の 6813ですね。",
+      "……871-6813, ya."
+     ],
+     "line": 296,
+     "rest": [
+      "Nomor telepon Sdr. Yamada 871-6813.",
+      "……871の 6813ですね。",
+      "……871-6813, ya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

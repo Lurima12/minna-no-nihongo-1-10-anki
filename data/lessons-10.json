@@ -1,0 +1,1319 @@
+{
+ "lesson": 10,
+ "header": "<p align=\"right\"><sub>Hal. cetak 64-69 · Hal. PDF 86-91</sub></p>",
+ "vocab": [
+  {
+   "id": "L10-001",
+   "term": "あります",
+   "reading": "あります",
+   "kanji": "",
+   "meaning_id": "ada (digunakan untuk benda mati)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "あります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-002",
+   "term": "います",
+   "reading": "います",
+   "kanji": "",
+   "meaning_id": "ada (digunakan untuk makhluk hidup)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-003",
+   "term": "いろいろ[な]",
+   "reading": "いろいろ[な]",
+   "kanji": "",
+   "meaning_id": "berbagai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "いろいろ[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-004",
+   "term": "<ruby>男<rt>おとこ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>",
+   "reading": "おとこの ひと",
+   "kanji": "男の 人",
+   "meaning_id": "orang laki-laki",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "男の 人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-005",
+   "term": "<ruby>女<rt>おんな</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>",
+   "reading": "おんなの ひと",
+   "kanji": "女の 人",
+   "meaning_id": "orang perempuan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "女の 人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-006",
+   "term": "<ruby>男<rt>おとこ</rt></ruby>の <ruby>子<rt>こ</rt></ruby>",
+   "reading": "おとこの こ",
+   "kanji": "男の 子",
+   "meaning_id": "anak laki-laki",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "男の 子",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-007",
+   "term": "<ruby>女<rt>おんな</rt></ruby>の <ruby>子<rt>こ</rt></ruby>",
+   "reading": "おんなの こ",
+   "kanji": "女の 子",
+   "meaning_id": "anak perempuan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "女の 子",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-008",
+   "term": "<ruby>犬<rt>いぬ</rt></ruby>",
+   "reading": "いぬ",
+   "kanji": "犬",
+   "meaning_id": "anjing",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "犬",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-009",
+   "term": "<ruby>猫<rt>ねこ</rt></ruby>",
+   "reading": "ねこ",
+   "kanji": "猫",
+   "meaning_id": "kucing",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "猫",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-010",
+   "term": "パンダ",
+   "reading": "パンダ",
+   "kanji": "",
+   "meaning_id": "panda",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "パンダ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-011",
+   "term": "<ruby>象<rt>ぞう</rt></ruby>",
+   "reading": "ぞう",
+   "kanji": "象",
+   "meaning_id": "gajah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "象",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-012",
+   "term": "<ruby>木<rt>き</rt></ruby>",
+   "reading": "き",
+   "kanji": "木",
+   "meaning_id": "pohon",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "木",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-013",
+   "term": "<ruby>物<rt>もの</rt></ruby>",
+   "reading": "もの",
+   "kanji": "物",
+   "meaning_id": "barang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-014",
+   "term": "<ruby>電池<rt>でんち</rt></ruby>",
+   "reading": "でんち",
+   "kanji": "電池",
+   "meaning_id": "baterai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "電池",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-015",
+   "term": "<ruby>箱<rt>はこ</rt></ruby>",
+   "reading": "はこ",
+   "kanji": "箱",
+   "meaning_id": "kotak",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "箱",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-016",
+   "term": "スイッチ",
+   "reading": "スイッチ",
+   "kanji": "",
+   "meaning_id": "tombol, sakelar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "スイッチ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-017",
+   "term": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>",
+   "reading": "れいぞうこ",
+   "kanji": "冷蔵庫",
+   "meaning_id": "kulkas, lemari es",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "冷蔵庫",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-018",
+   "term": "テーブル",
+   "reading": "テーブル",
+   "kanji": "",
+   "meaning_id": "meja makan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "テーブル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-019",
+   "term": "ベッド",
+   "reading": "ベッド",
+   "kanji": "",
+   "meaning_id": "tempat tidur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "ベッド",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-020",
+   "term": "<ruby>棚<rt>たな</rt></ruby>",
+   "reading": "たな",
+   "kanji": "棚",
+   "meaning_id": "lemari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "棚",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-021",
+   "term": "ドア",
+   "reading": "ドア",
+   "kanji": "",
+   "meaning_id": "pintu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "ドア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-022",
+   "term": "<ruby>窓<rt>まど</rt></ruby>",
+   "reading": "まど",
+   "kanji": "窓",
+   "meaning_id": "jendela",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "窓",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-023",
+   "term": "ポスト",
+   "reading": "ポスト",
+   "kanji": "",
+   "meaning_id": "kotak surat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "ポスト",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-024",
+   "term": "ビル",
+   "reading": "ビル",
+   "kanji": "",
+   "meaning_id": "gedung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "ビル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-025",
+   "term": "ATM",
+   "reading": "ATM",
+   "kanji": "",
+   "meaning_id": "ATM, Anjungan Tunai Mandiri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "ATM",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-026",
+   "term": "コンビニ",
+   "reading": "コンビニ",
+   "kanji": "",
+   "meaning_id": "toko 24 jam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "コンビニ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-027",
+   "term": "<ruby>公園<rt>こうえん</rt></ruby>",
+   "reading": "こうえん",
+   "kanji": "公園",
+   "meaning_id": "taman",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "公園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-028",
+   "term": "<ruby>喫茶店<rt>きっさてん</rt></ruby>",
+   "reading": "きっさてん",
+   "kanji": "喫茶店",
+   "meaning_id": "*coffee shop*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "喫茶店",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-029",
+   "term": "～<ruby>屋<rt>や</rt></ruby>",
+   "reading": "～や",
+   "kanji": "～屋",
+   "meaning_id": "toko ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "～屋",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-030",
+   "term": "<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>",
+   "reading": "のりば",
+   "kanji": "乗り場",
+   "meaning_id": "tempat naik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "乗り場",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-031",
+   "term": "<ruby>県<rt>けん</rt></ruby>",
+   "reading": "けん",
+   "kanji": "県",
+   "meaning_id": "prefektur",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "県",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-032",
+   "term": "<ruby>上<rt>うえ</rt></ruby>",
+   "reading": "うえ",
+   "kanji": "上",
+   "meaning_id": "atas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "上",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-033",
+   "term": "<ruby>下<rt>した</rt></ruby>",
+   "reading": "した",
+   "kanji": "下",
+   "meaning_id": "bawah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "下",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-034",
+   "term": "<ruby>前<rt>まえ</rt></ruby>",
+   "reading": "まえ",
+   "kanji": "前",
+   "meaning_id": "depan, muka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "前",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-035",
+   "term": "うしろ",
+   "reading": "うしろ",
+   "kanji": "",
+   "meaning_id": "belakang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "うしろ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-036",
+   "term": "<ruby>右<rt>みぎ</rt></ruby>",
+   "reading": "みぎ",
+   "kanji": "右",
+   "meaning_id": "kanan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "右",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-037",
+   "term": "<ruby>左<rt>ひだり</rt></ruby>",
+   "reading": "ひだり",
+   "kanji": "左",
+   "meaning_id": "kiri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "左",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-038",
+   "term": "<ruby>中<rt>なか</rt></ruby>",
+   "reading": "なか",
+   "kanji": "中",
+   "meaning_id": "dalam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "中",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-039",
+   "term": "<ruby>外<rt>そと</rt></ruby>",
+   "reading": "そと",
+   "kanji": "外",
+   "meaning_id": "luar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "外",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-040",
+   "term": "<ruby>隣<rt>となり</rt></ruby>",
+   "reading": "となり",
+   "kanji": "隣",
+   "meaning_id": "sebelah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "隣",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-041",
+   "term": "<ruby>近<rt>ちか</rt></ruby>く",
+   "reading": "ちかく",
+   "kanji": "近く",
+   "meaning_id": "dekat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "近く",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-042",
+   "term": "<ruby>間<rt>あいだ</rt></ruby>",
+   "reading": "あいだ",
+   "kanji": "間",
+   "meaning_id": "antara",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "間",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-043",
+   "term": "～や ～[など]",
+   "reading": "～や ～[など]",
+   "kanji": "",
+   "meaning_id": "～ dan ～ [dan lain-lain]",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "～や ～[など]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-044",
+   "term": "[どうも] すみません。",
+   "reading": "[どうも] すみません。",
+   "kanji": "",
+   "meaning_id": "Terima kasih [banyak].",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 59,
+   "src_term": "[どうも] すみません。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-045",
+   "term": "ナンプラー",
+   "reading": "ナンプラー",
+   "kanji": "",
+   "meaning_id": "kecap ikan",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 60,
+   "src_term": "ナンプラー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-046",
+   "term": "コーナー",
+   "reading": "コーナー",
+   "kanji": "",
+   "meaning_id": "tempat/bagian penjualan",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 61,
+   "src_term": "コーナー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-047",
+   "term": "いちばん <ruby>下<rt>した</rt></ruby>",
+   "reading": "いちばん した",
+   "kanji": "",
+   "meaning_id": "paling bawah",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 62,
+   "src_term": "いちばん 下",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-048",
+   "term": "<ruby>東京<rt>とうきょう</rt></ruby>ディズニーランド",
+   "reading": "とうきょうディズニーランド",
+   "kanji": "",
+   "meaning_id": "Tokyo Disneyland",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 68,
+   "src_term": "東京ディズニーランド",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-049",
+   "term": "アジアストア",
+   "reading": "アジアストア",
+   "kanji": "",
+   "meaning_id": "pasar swalayan fiksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 69,
+   "src_term": "アジアストア",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-050",
+   "term": "<ruby>玄関<rt>げんかん</rt></ruby>",
+   "reading": "げんかん",
+   "kanji": "玄関",
+   "meaning_id": "pintu masuk",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 126,
+   "src_term": "玄関",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-051",
+   "term": "トイレ",
+   "reading": "トイレ",
+   "kanji": "トイレ",
+   "meaning_id": "toilet",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 127,
+   "src_term": "トイレ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-052",
+   "term": "ふろ<ruby>場<rt>ば</rt></ruby>",
+   "reading": "ふろば",
+   "kanji": "ふろ場",
+   "meaning_id": "kamar mandi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 128,
+   "src_term": "ふろ場",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-053",
+   "term": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>",
+   "reading": "せんめんじょ",
+   "kanji": "洗面所",
+   "meaning_id": "tempat cuci tangan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 129,
+   "src_term": "洗面所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-054",
+   "term": "<ruby>台所<rt>だいどころ</rt></ruby>",
+   "reading": "だいどころ",
+   "kanji": "台所",
+   "meaning_id": "dapur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 130,
+   "src_term": "台所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-055",
+   "term": "<ruby>食堂<rt>しょくどう</rt></ruby>",
+   "reading": "しょくどう",
+   "kanji": "食堂",
+   "meaning_id": "ruang makan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 131,
+   "src_term": "食堂",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-056",
+   "term": "<ruby>居間<rt>いま</rt></ruby>",
+   "reading": "いま",
+   "kanji": "居間",
+   "meaning_id": "ruang tamu",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 132,
+   "src_term": "居間",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-057",
+   "term": "<ruby>寝室<rt>しんしつ</rt></ruby>",
+   "reading": "しんしつ",
+   "kanji": "寝室",
+   "meaning_id": "kamar tidur",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 133,
+   "src_term": "寝室",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-058",
+   "term": "<ruby>廊下<rt>ろうか</rt></ruby>",
+   "reading": "ろうか",
+   "kanji": "廊下",
+   "meaning_id": "koridor",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 134,
+   "src_term": "廊下",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L10-059",
+   "term": "ベランダ",
+   "reading": "ベランダ",
+   "kanji": "ベランダ",
+   "meaning_id": "teras",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "ruangan",
+   "src_line": 135,
+   "src_term": "ベランダ",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 10,
+   "num": 1,
+   "title_md": "Kata Benda が あります／います",
+   "title_html": "Kata Benda が あります／います",
+   "title_reading": "Kata Benda が あります／います",
+   "title_plain": "Kata Benda が あります／います",
+   "src_line": 152,
+   "body": [
+    {
+     "text": "あります dan います menyatakan keberadaan benda atau orang. Kalimat ini adalah kalimat yang menggambarkan secara langsung untuk menyampaikan keberadaan benda atau orang, maka digunakan untuk menyatakan Kata Benda dengan membubuhkan partikel が.",
+     "line": 153
+    },
+    {
+     "text": "1) あります digunakan untuk menyatakan keberadaan benda atau tumbuhan dan lain-lainnya yang tidak bergerak dengan sendirinya.",
+     "line": 155
+    },
+    {
+     "text": "2) います digunakan untuk benda atau orang yang bergerak dengan sendirinya.",
+     "line": 166
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "コンピューターが あります。",
+     "lines": [
+      "コンピューターが あります。",
+      "Ada komputer."
+     ],
+     "line": 157,
+     "rest": [
+      "Ada komputer."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "桜(さくら)が あります。",
+     "lines": [
+      "桜(さくら)が あります。",
+      "Ada *Sakura*."
+     ],
+     "line": 160,
+     "rest": [
+      "Ada *Sakura*."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "公園(こうえん)が あります。",
+     "lines": [
+      "公園(こうえん)が あります。",
+      "Ada taman."
+     ],
+     "line": 163,
+     "rest": [
+      "Ada taman."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "男(おとこ)の 人(ひと)が います。",
+     "lines": [
+      "男(おとこ)の 人(ひと)が います。",
+      "Ada orang laki-laki."
+     ],
+     "line": 168,
+     "rest": [
+      "Ada orang laki-laki."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "犬(いぬ)が います。",
+     "lines": [
+      "犬(いぬ)が います。",
+      "Ada anjing."
+     ],
+     "line": 171,
+     "rest": [
+      "Ada anjing."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 10,
+   "num": 2,
+   "title_md": "Tempat に Kata Benda が あります／います",
+   "title_html": "Tempat に Kata Benda が あります／います",
+   "title_reading": "Tempat に Kata Benda が あります／います",
+   "title_plain": "Tempat に Kata Benda が あります／います",
+   "src_line": 175,
+   "body": [
+    {
+     "text": "Dengan menggunakan pola kalimat ini menyatakan keberadaan benda atau orang di suatu tempat.",
+     "line": 176
+    },
+    {
+     "text": "1) Tempat untuk keberadaan benda atau orang dinyatakan dengan partikel に.",
+     "line": 178
+    },
+    {
+     "text": "2) Kata Tanya なに digunakan untuk menanyakan benda atau orang yang berada, dan Kata Tanya だれ digunakan untuk menanyakan keberadaan orang.",
+     "line": 186
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑥",
+     "jp_md": "わたしの 部屋(へや)に 机(つくえ)が あります。",
+     "lines": [
+      "わたしの 部屋(へや)に 机(つくえ)が あります。",
+      "Di kamar saya ada meja."
+     ],
+     "line": 180,
+     "rest": [
+      "Di kamar saya ada meja."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "事務所(じむしょ)に ミラーさんが います。",
+     "lines": [
+      "事務所(じむしょ)に ミラーさんが います。",
+      "Di kantor ada Sdr. Miller."
+     ],
+     "line": 183,
+     "rest": [
+      "Di kantor ada Sdr. Miller."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "地下(ちか)に 何(なに)が ありますか。",
+     "lines": [
+      "地下(ちか)に 何(なに)が ありますか。",
+      "Di lantai *basement* ada apa?",
+      "……レストランが あります。",
+      "……Ada restoran."
+     ],
+     "line": 188,
+     "rest": [
+      "Di lantai *basement* ada apa?",
+      "……レストランが あります。",
+      "……Ada restoran."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "受付(うけつけ)に だれが いますか。",
+     "lines": [
+      "受付(うけつけ)に だれが いますか。",
+      "Di resepsionis ada siapa?",
+      "……木村(きむら)さんが います。",
+      "……Ada Sdr. Kimura."
+     ],
+     "line": 193,
+     "rest": [
+      "Di resepsionis ada siapa?",
+      "……木村(きむら)さんが います。",
+      "……Ada Sdr. Kimura."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Tidak terbatas contoh di atas ini, perlu hati-hati bahwa partikel di belakang Kata Tanya adalah が. (× なには × だれは).",
+     "line": 198
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 10,
+   "num": 3,
+   "title_md": "Kata Benda は tempat に あります／います",
+   "title_html": "Kata Benda は tempat に あります／います",
+   "title_reading": "Kata Benda は tempat に あります／います",
+   "title_plain": "Kata Benda は tempat に あります／います",
+   "src_line": 201,
+   "body": [
+    {
+     "text": "Ini adalah kalimat yang menyatakan keberadaan suatu benda dari 2.tempat に Kata Benda が あります／います yang dijadikan topik. Di belakang Kata Benda digunakan は yang diletakkan di paling depan dalam kalimat. Kata Benda adalah hal yang telah diakui oleh kedua belah pihak yaitu si pembicara dan lawan bicara.",
+     "line": 202
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑩",
+     "jp_md": "東京(とうきょう)ディズニーランドは 千葉県(ちばけん)に あります。",
+     "lines": [
+      "東京(とうきょう)ディズニーランドは 千葉県(ちばけん)に あります。",
+      "Tokyo Disneyland terletak di prefektur Chiba."
+     ],
+     "line": 204,
+     "rest": [
+      "Tokyo Disneyland terletak di prefektur Chiba."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "ミラーさんは 事務所(じむしょ)に います。",
+     "lines": [
+      "ミラーさんは 事務所(じむしょ)に います。",
+      "Sdr. Miller ada di kantor."
+     ],
+     "line": 207,
+     "rest": [
+      "Sdr. Miller ada di kantor."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "東京(とうきょう)ディズニーランドは どこに ありますか。",
+     "lines": [
+      "東京(とうきょう)ディズニーランドは どこに ありますか。",
+      "Tokyo Disneyland terletak di mana?",
+      "……千葉県(ちばけん)に あります。",
+      "……Terletak di prefektur Chiba."
+     ],
+     "line": 210,
+     "rest": [
+      "Tokyo Disneyland terletak di mana?",
+      "……千葉県(ちばけん)に あります。",
+      "……Terletak di prefektur Chiba."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "ミラーさんは どこに いますか。",
+     "lines": [
+      "ミラーさんは どこに いますか。",
+      "Sdr. Miller ada di mana?",
+      "……事務所(じむしょ)に います。",
+      "……Ada di kantor."
+     ],
+     "line": 215,
+     "rest": [
+      "Sdr. Miller ada di mana?",
+      "……事務所(じむしょ)に います。",
+      "……Ada di kantor."
+     ]
+    },
+    {
+     "no": "⑭",
+     "jp_md": "東京(とうきょう)ディズニーランドは どこですか。",
+     "lines": [
+      "東京(とうきょう)ディズニーランドは どこですか。",
+      "Di mana Tokyo Disneyland?",
+      "……千葉県(ちばけん)です。",
+      "……Di prefektur Chiba."
+     ],
+     "line": 222,
+     "rest": [
+      "Di mana Tokyo Disneyland?",
+      "……千葉県(ちばけん)です。",
+      "……Di prefektur Chiba."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Pola kalimat ini dapat diganti dengan Kata Benda は tempat です (Pel.3). Untuk ini, perlu hati-hati bahwa di belakang Kata Tanya yang menunjukkan tempat (どこ) dan Kata Benda (ちばけん) tidak dibubuhkan に.",
+     "line": 220
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 10,
+   "num": 4,
+   "title_md": "Kata Benda₁ (benda/orang/tempat) の Kata Benda₂ (posisi)",
+   "title_html": "Kata Benda₁ (benda/orang/tempat) の Kata Benda₂ (posisi)",
+   "title_reading": "Kata Benda₁ (benda/orang/tempat) の Kata Benda₂ (posisi)",
+   "title_plain": "Kata Benda₁ (benda/orang/tempat) の Kata Benda₂ (posisi)",
+   "src_line": 228,
+   "body": [
+    {
+     "text": "うえ, した, まえ, うしろ, みぎ, ひだり, なか, そと, となり, ちかく, あいだ dan lain-lainnya menunjukkan hubungan posisi antara Kata Benda₁ dan Kata Benda₂.",
+     "line": 229
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑮",
+     "jp_md": "机(つくえ)の 上(うえ)に 写真(しゃしん)が あります。",
+     "lines": [
+      "机(つくえ)の 上(うえ)に 写真(しゃしん)が あります。",
+      "Di atas meja ada foto."
+     ],
+     "line": 231,
+     "rest": [
+      "Di atas meja ada foto."
+     ]
+    },
+    {
+     "no": "⑯",
+     "jp_md": "郵便局(ゆうびんきょく)は 銀行(ぎんこう)の 隣(となり)に あります。",
+     "lines": [
+      "郵便局(ゆうびんきょく)は 銀行(ぎんこう)の 隣(となり)に あります。",
+      "Kantor pos ada di sebelah bank."
+     ],
+     "line": 234,
+     "rest": [
+      "Kantor pos ada di sebelah bank."
+     ]
+    },
+    {
+     "no": "⑰",
+     "jp_md": "本屋(ほんや)は 花屋(はなや)と スーパーの 間(あいだ)に あります。",
+     "lines": [
+      "本屋(ほんや)は 花屋(はなや)と スーパーの 間(あいだ)に あります。",
+      "Toko buku ada di antara toko bunga dan pasar swalayan."
+     ],
+     "line": 237,
+     "rest": [
+      "Toko buku ada di antara toko bunga dan pasar swalayan."
+     ]
+    },
+    {
+     "no": "⑱",
+     "jp_md": "駅(えき)の 近(ちか)くで 友達(ともだち)に 会(あ)いました。",
+     "lines": [
+      "駅(えき)の 近(ちか)くで 友達(ともだち)に 会(あ)いました。",
+      "Di dekat stasiun, bertemu dengan teman."
+     ],
+     "line": 242,
+     "rest": [
+      "Di dekat stasiun, bertemu dengan teman."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Yang disebut di atas, sama halnya seperti Kata Benda yang menunjukkan tempat, dapat menunjukkan tempat aksi dengan dibubuhkan partikel で.",
+     "line": 240
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 10,
+   "num": 5,
+   "title_md": "Kata Benda₁ や Kata Benda₂",
+   "title_html": "Kata Benda₁ や Kata Benda₂",
+   "title_reading": "Kata Benda₁ や Kata Benda₂",
+   "title_plain": "Kata Benda₁ や Kata Benda₂",
+   "src_line": 246,
+   "body": [
+    {
+     "text": "Partikel と yang telah dipelajari di Pelajaran 4 digunakan untuk menyebutkan semua Kata Benda secara setara, sedangkan partikel や mengambil beberapa hal saja yang mewakili (lebih dari dua) untuk menyebutkannya secara setara. Adakalanya untuk menyatakan bahwa masih ada Kata Benda yang tidak disebutkan secara jelas, dengan membubuhkan など di belakang Kata Benda yang disebut terakhir.",
+     "line": 247
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑲",
+     "jp_md": "箱(はこ)の 中(なか)に 手紙(てがみ)や 写真(しゃしん)が あります。",
+     "lines": [
+      "箱(はこ)の 中(なか)に 手紙(てがみ)や 写真(しゃしん)が あります。",
+      "Di dalam kotak ada surat dan foto."
+     ],
+     "line": 249,
+     "rest": [
+      "Di dalam kotak ada surat dan foto."
+     ]
+    },
+    {
+     "no": "⑳",
+     "jp_md": "箱(はこ)の 中(なか)に 手紙(てがみ)や 写真(しゃしん)などが あります。",
+     "lines": [
+      "箱(はこ)の 中(なか)に 手紙(てがみ)や 写真(しゃしん)などが あります。",
+      "Di dalam kotak ada surat, foto dan lain-lainnya."
+     ],
+     "line": 252,
+     "rest": [
+      "Di dalam kotak ada surat, foto dan lain-lainnya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 10,
+   "num": 6,
+   "title_md": "アジアストアですか",
+   "title_html": "アジアストアですか",
+   "title_reading": "アジアストアですか",
+   "title_plain": "アジアストアですか",
+   "src_line": 256,
+   "body": [
+    {
+     "text": "Pada bagian awal percakapan di pelajaran ini terdapat percakapan sebagai berikut:",
+     "line": 257
+    },
+    {
+     "text": "Dalam percakapan praktek sering kali lawan bicara tidak langsung menjawab terhadap pertanyaan, tetapi menjawab setelah menegaskan inti pertanyaan si pembicara.",
+     "line": 264
+    }
+   ],
+   "examples": [
+    {
+     "no": "㉑",
+     "jp_md": "すみません。アジアストアは どこですか。",
+     "lines": [
+      "すみません。アジアストアは どこですか。",
+      "……アジアストアですか。(中略(ちゅうりゃく)) あの ビルの 中(なか)です。",
+      "Maaf. Di mana Asia Store?",
+      "……Asia Store? (disingkat) Di dalam gedung itu."
+     ],
+     "line": 259,
+     "rest": [
+      "……アジアストアですか。(中略(ちゅうりゃく)) あの ビルの 中(なか)です。",
+      "Maaf. Di mana Asia Store?",
+      "……Asia Store? (disingkat) Di dalam gedung itu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

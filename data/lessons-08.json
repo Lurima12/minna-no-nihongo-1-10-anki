@@ -1,0 +1,1697 @@
+{
+ "lesson": 8,
+ "header": "<p align=\"right\"><sub>Hal. cetak 52-57 · Hal. PDF 74-79</sub></p>",
+ "vocab": [
+  {
+   "id": "L08-001",
+   "term": "ハンサム[な]",
+   "reading": "ハンサム[な]",
+   "kanji": "",
+   "meaning_id": "tampan, gagah, ganteng",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "ハンサム[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-002",
+   "term": "きれい[な]",
+   "reading": "きれい[な]",
+   "kanji": "",
+   "meaning_id": "cantik, bersih",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "きれい[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-003",
+   "term": "<ruby>静<rt>しず</rt></ruby>か[な]",
+   "reading": "しずか[な]",
+   "kanji": "静か[な]",
+   "meaning_id": "sunyi, tenang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "静か[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-004",
+   "term": "にぎやか[な]",
+   "reading": "にぎやか[な]",
+   "kanji": "",
+   "meaning_id": "ramai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "にぎやか[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-005",
+   "term": "<ruby>有名<rt>ゆうめい</rt></ruby>[な]",
+   "reading": "ゆうめい[な]",
+   "kanji": "有名[な]",
+   "meaning_id": "terkenal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "有名[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-006",
+   "term": "<ruby>親切<rt>しんせつ</rt></ruby>[な]",
+   "reading": "しんせつ[な]",
+   "kanji": "親切[な]",
+   "meaning_id": "baik hati (tidak digunakan untuk keluarga sendiri)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "親切[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-007",
+   "term": "<ruby>元気<rt>げんき</rt></ruby>[な]",
+   "reading": "げんき[な]",
+   "kanji": "元気[な]",
+   "meaning_id": "sehat walafiat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "元気[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-008",
+   "term": "<ruby>暇<rt>ひま</rt></ruby>[な]",
+   "reading": "ひま[な]",
+   "kanji": "暇[な]",
+   "meaning_id": "senggang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "暇[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-009",
+   "term": "<ruby>便利<rt>べんり</rt></ruby>[な]",
+   "reading": "べんり[な]",
+   "kanji": "便利[な]",
+   "meaning_id": "praktis",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "便利[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-010",
+   "term": "すてき[な]",
+   "reading": "すてき[な]",
+   "kanji": "",
+   "meaning_id": "bagus",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "すてき[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-011",
+   "term": "<ruby>大<rt>おお</rt></ruby>きい",
+   "reading": "おおきい",
+   "kanji": "大きい",
+   "meaning_id": "besar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "大きい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-012",
+   "term": "<ruby>小<rt>ちい</rt></ruby>さい",
+   "reading": "ちいさい",
+   "kanji": "小さい",
+   "meaning_id": "kecil",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "小さい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-013",
+   "term": "<ruby>新<rt>あたら</rt></ruby>しい",
+   "reading": "あたらしい",
+   "kanji": "新しい",
+   "meaning_id": "baru",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "新しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-014",
+   "term": "<ruby>古<rt>ふる</rt></ruby>い",
+   "reading": "ふるい",
+   "kanji": "古い",
+   "meaning_id": "lama, tua",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "古い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-015",
+   "term": "いい (よい)",
+   "reading": "いい (よい)",
+   "kanji": "",
+   "meaning_id": "baik, bagus",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "いい (よい)",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-016",
+   "term": "<ruby>悪<rt>わる</rt></ruby>い",
+   "reading": "わるい",
+   "kanji": "悪い",
+   "meaning_id": "buruk, jelek",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "悪い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-017",
+   "term": "<ruby>暑<rt>あつ</rt></ruby>い、<ruby>熱<rt>あつ</rt></ruby>い",
+   "reading": "あつい",
+   "kanji": "暑い、熱い",
+   "meaning_id": "panas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "暑い、熱い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-018",
+   "term": "<ruby>寒<rt>さむ</rt></ruby>い",
+   "reading": "さむい",
+   "kanji": "寒い",
+   "meaning_id": "dingin (mengungkapkan tentang suhu udara)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "寒い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-019",
+   "term": "<ruby>冷<rt>つめ</rt></ruby>たい",
+   "reading": "つめたい",
+   "kanji": "冷たい",
+   "meaning_id": "dingin (mengungkapkan tentang rasa benda)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "冷たい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-020",
+   "term": "<ruby>難<rt>むずか</rt></ruby>しい",
+   "reading": "むずかしい",
+   "kanji": "難しい",
+   "meaning_id": "sulit, susah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "難しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-021",
+   "term": "<ruby>易<rt>やさ</rt></ruby>しい",
+   "reading": "やさしい",
+   "kanji": "易しい",
+   "meaning_id": "mudah, gampang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "易しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-022",
+   "term": "<ruby>高<rt>たか</rt></ruby>い",
+   "reading": "たかい",
+   "kanji": "高い",
+   "meaning_id": "mahal, tinggi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "高い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-023",
+   "term": "<ruby>安<rt>やす</rt></ruby>い",
+   "reading": "やすい",
+   "kanji": "安い",
+   "meaning_id": "murah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "安い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-024",
+   "term": "<ruby>低<rt>ひく</rt></ruby>い",
+   "reading": "ひくい",
+   "kanji": "低い",
+   "meaning_id": "rendah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "低い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-025",
+   "term": "おもしろい",
+   "reading": "おもしろい",
+   "kanji": "",
+   "meaning_id": "menarik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "おもしろい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-026",
+   "term": "おいしい",
+   "reading": "おいしい",
+   "kanji": "",
+   "meaning_id": "enak",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "おいしい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-027",
+   "term": "<ruby>忙<rt>いそが</rt></ruby>しい",
+   "reading": "いそがしい",
+   "kanji": "忙しい",
+   "meaning_id": "sibuk",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "忙しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-028",
+   "term": "<ruby>楽<rt>たの</rt></ruby>しい",
+   "reading": "たのしい",
+   "kanji": "楽しい",
+   "meaning_id": "senang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "楽しい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-029",
+   "term": "<ruby>白<rt>しろ</rt></ruby>い",
+   "reading": "しろい",
+   "kanji": "白い",
+   "meaning_id": "putih",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "白い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-030",
+   "term": "<ruby>黒<rt>くろ</rt></ruby>い",
+   "reading": "くろい",
+   "kanji": "黒い",
+   "meaning_id": "hitam",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "黒い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-031",
+   "term": "<ruby>赤<rt>あか</rt></ruby>い",
+   "reading": "あかい",
+   "kanji": "赤い",
+   "meaning_id": "merah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "赤い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-032",
+   "term": "<ruby>青<rt>あお</rt></ruby>い",
+   "reading": "あおい",
+   "kanji": "青い",
+   "meaning_id": "biru",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "青い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-033",
+   "term": "<ruby>桜<rt>さくら</rt></ruby>",
+   "reading": "さくら",
+   "kanji": "桜",
+   "meaning_id": "*Sakura*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "桜",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-034",
+   "term": "<ruby>山<rt>やま</rt></ruby>",
+   "reading": "やま",
+   "kanji": "山",
+   "meaning_id": "gunung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "山",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-035",
+   "term": "<ruby>町<rt>まち</rt></ruby>",
+   "reading": "まち",
+   "kanji": "町",
+   "meaning_id": "kota",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "町",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-036",
+   "term": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>",
+   "reading": "たべもの",
+   "kanji": "食べ物",
+   "meaning_id": "makanan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "食べ物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-037",
+   "term": "<ruby>所<rt>ところ</rt></ruby>",
+   "reading": "ところ",
+   "kanji": "所",
+   "meaning_id": "tempat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "所",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-038",
+   "term": "<ruby>寮<rt>りょう</rt></ruby>",
+   "reading": "りょう",
+   "kanji": "寮",
+   "meaning_id": "asrama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "寮",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-039",
+   "term": "レストラン",
+   "reading": "レストラン",
+   "kanji": "",
+   "meaning_id": "restoran",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "レストラン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-040",
+   "term": "<ruby>生活<rt>せいかつ</rt></ruby>",
+   "reading": "せいかつ",
+   "kanji": "生活",
+   "meaning_id": "kehidupan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "生活",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-041",
+   "term": "[お]<ruby>仕事<rt>しごと</rt></ruby>",
+   "reading": "[お]しごと",
+   "kanji": "[お]仕事",
+   "meaning_id": "pekerjaan (～を します: bekerja)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "[お]仕事",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-042",
+   "term": "どう",
+   "reading": "どう",
+   "kanji": "",
+   "meaning_id": "bagaimana",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "どう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-043",
+   "term": "どんな ～",
+   "reading": "どんな ～",
+   "kanji": "",
+   "meaning_id": "yang bagaimana ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "どんな ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-044",
+   "term": "とても",
+   "reading": "とても",
+   "kanji": "",
+   "meaning_id": "sangat, ～ sekali",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "とても",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-045",
+   "term": "あまり",
+   "reading": "あまり",
+   "kanji": "",
+   "meaning_id": "kurang begitu ～, tidak begitu ～ (diikuti dengan kalimat negatif)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 55,
+   "src_term": "あまり",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-046",
+   "term": "そして",
+   "reading": "そして",
+   "kanji": "",
+   "meaning_id": "kemudian, dan (digunakan untuk menyambung kalimat)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 56,
+   "src_term": "そして",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-047",
+   "term": "～が、～",
+   "reading": "～が、～",
+   "kanji": "",
+   "meaning_id": "～, tetapi ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 57,
+   "src_term": "～が、～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-048",
+   "term": "お<ruby>元気<rt>げんき</rt></ruby>ですか。",
+   "reading": "おげんきですか。",
+   "kanji": "",
+   "meaning_id": "Apa kabar?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 63,
+   "src_term": "お元気ですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-049",
+   "term": "そうですね。",
+   "reading": "そうですね。",
+   "kanji": "",
+   "meaning_id": "Bagaimana ya?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 64,
+   "src_term": "そうですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-050",
+   "term": "[～、] もう <ruby>一杯<rt>いっぱい</rt></ruby> いかがですか。",
+   "reading": "[～、] もう いっぱい いかがですか。",
+   "kanji": "",
+   "meaning_id": "Mau tambah [～] secangkir lagi?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 70,
+   "src_term": "[～、] もう 一杯 いかがですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-051",
+   "term": "[いいえ、] けっこうです。",
+   "reading": "[いいえ、] けっこうです。",
+   "kanji": "",
+   "meaning_id": "[Tidak,] terima kasih, saya sudah cukup.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "[いいえ、] けっこうです。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-052",
+   "term": "もう ～です[ね]。",
+   "reading": "もう ～です[ね]。",
+   "kanji": "",
+   "meaning_id": "Sudah ～ [ya].",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 72,
+   "src_term": "もう ～です[ね]。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-053",
+   "term": "そろそろ <ruby>失礼<rt>しつれい</rt></ruby>します。",
+   "reading": "そろそろ しつれいします。",
+   "kanji": "",
+   "meaning_id": "Maaf, saya mau pamit dulu.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "そろそろ 失礼します。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-054",
+   "term": "いいえ。",
+   "reading": "いいえ。",
+   "kanji": "",
+   "meaning_id": "Sama-sama.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 74,
+   "src_term": "いいえ。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-055",
+   "term": "また いらっしゃって ください。",
+   "reading": "また いらっしゃって ください。",
+   "kanji": "",
+   "meaning_id": "Silakan datang lagi.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 75,
+   "src_term": "また いらっしゃって ください。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-056",
+   "term": "シャンハイ",
+   "reading": "シャンハイ",
+   "kanji": "",
+   "meaning_id": "Shanghai (上海)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 81,
+   "src_term": "シャンハイ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-057",
+   "term": "<ruby>金閣寺<rt>きんかくじ</rt></ruby>",
+   "reading": "きんかくじ",
+   "kanji": "",
+   "meaning_id": "kuil Kinkakuji",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 82,
+   "src_term": "金閣寺",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-058",
+   "term": "<ruby>奈良公園<rt>ならこうえん</rt></ruby>",
+   "reading": "ならこうえん",
+   "kanji": "",
+   "meaning_id": "taman Nara",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 83,
+   "src_term": "奈良公園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-059",
+   "term": "<ruby>富士山<rt>ふじさん</rt></ruby>",
+   "reading": "ふじさん",
+   "kanji": "",
+   "meaning_id": "gunung Fuji (gunung yang tertinggi di Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 84,
+   "src_term": "富士山",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-060",
+   "term": "「<ruby>七人<rt>しちにん</rt></ruby>の <ruby>侍<rt>さむらい</rt></ruby>」",
+   "reading": "「しちにんの さむらい」",
+   "kanji": "",
+   "meaning_id": "Tujuh orang *Samurai* (film lama oleh Akira Kurosawa)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 85,
+   "src_term": "「七人の 侍」",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-061",
+   "term": "<ruby>白<rt>しろ</rt></ruby>",
+   "reading": "しろ",
+   "kanji": "白(しろ)",
+   "meaning_id": "putih",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 148,
+   "src_term": "白",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-062",
+   "term": "<ruby>白<rt>しろ</rt></ruby>い",
+   "reading": "しろい",
+   "kanji": "白い",
+   "meaning_id": "putih",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 148,
+   "src_term": "白い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-063",
+   "term": "<ruby>黄色<rt>きいろ</rt></ruby>",
+   "reading": "きいろ",
+   "kanji": "黄色(きいろ)",
+   "meaning_id": "kuning",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 148,
+   "src_term": "黄色",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-064",
+   "term": "<ruby>黄色<rt>きいろ</rt></ruby>い",
+   "reading": "きいろい",
+   "kanji": "黄色い",
+   "meaning_id": "kuning",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 148,
+   "src_term": "黄色い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-065",
+   "term": "<ruby>黒<rt>くろ</rt></ruby>",
+   "reading": "くろ",
+   "kanji": "黒(くろ)",
+   "meaning_id": "hitam",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 149,
+   "src_term": "黒",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-066",
+   "term": "<ruby>黒<rt>くろ</rt></ruby>い",
+   "reading": "くろい",
+   "kanji": "黒い",
+   "meaning_id": "hitam",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 149,
+   "src_term": "黒い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-067",
+   "term": "<ruby>茶色<rt>ちゃいろ</rt></ruby>",
+   "reading": "ちゃいろ",
+   "kanji": "茶色(ちゃいろ)",
+   "meaning_id": "coklat",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 149,
+   "src_term": "茶色",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-068",
+   "term": "<ruby>茶色<rt>ちゃいろ</rt></ruby>い",
+   "reading": "ちゃいろい",
+   "kanji": "茶色い",
+   "meaning_id": "coklat",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 149,
+   "src_term": "茶色い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-069",
+   "term": "<ruby>赤<rt>あか</rt></ruby>",
+   "reading": "あか",
+   "kanji": "赤(あか)",
+   "meaning_id": "merah",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 150,
+   "src_term": "赤",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-070",
+   "term": "<ruby>赤<rt>あか</rt></ruby>い",
+   "reading": "あかい",
+   "kanji": "赤い",
+   "meaning_id": "merah",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 150,
+   "src_term": "赤い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-071",
+   "term": "",
+   "reading": "ピンク",
+   "kanji": "ピンク",
+   "meaning_id": "merah muda",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 150,
+   "src_term": "ピンク",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-072",
+   "term": "<ruby>青<rt>あお</rt></ruby>",
+   "reading": "あお",
+   "kanji": "青(あお)",
+   "meaning_id": "biru",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 151,
+   "src_term": "青",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-073",
+   "term": "<ruby>青<rt>あお</rt></ruby>い",
+   "reading": "あおい",
+   "kanji": "青い",
+   "meaning_id": "biru",
+   "hint": "kata sifat",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 151,
+   "src_term": "青い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-074",
+   "term": "",
+   "reading": "オレンジ",
+   "kanji": "オレンジ",
+   "meaning_id": "oranye",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 151,
+   "src_term": "オレンジ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-075",
+   "term": "<ruby>緑<rt>みどり</rt></ruby>",
+   "reading": "みどり",
+   "kanji": "緑(みどり)",
+   "meaning_id": "hijau",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 152,
+   "src_term": "緑",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-076",
+   "term": "",
+   "reading": "グレー",
+   "kanji": "グレー",
+   "meaning_id": "abu-abu",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 152,
+   "src_term": "グレー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-077",
+   "term": "<ruby>紫<rt>むらさき</rt></ruby>",
+   "reading": "むらさき",
+   "kanji": "紫(むらさき)",
+   "meaning_id": "ungu",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 153,
+   "src_term": "紫",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-078",
+   "term": "",
+   "reading": "ベージュ",
+   "kanji": "ベージュ",
+   "meaning_id": "krem",
+   "hint": "kata benda",
+   "note": "",
+   "section": "referensi",
+   "table": "warna",
+   "src_line": 153,
+   "src_term": "ベージュ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-079",
+   "term": "<ruby>甘<rt>あま</rt></ruby>い",
+   "reading": "あまい",
+   "kanji": "",
+   "meaning_id": "manis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 159,
+   "src_term": "甘い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-080",
+   "term": "<ruby>辛<rt>から</rt></ruby>い",
+   "reading": "からい",
+   "kanji": "",
+   "meaning_id": "pedas",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 160,
+   "src_term": "辛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-081",
+   "term": "<ruby>苦<rt>にが</rt></ruby>い",
+   "reading": "にがい",
+   "kanji": "",
+   "meaning_id": "pahit",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 161,
+   "src_term": "苦い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-082",
+   "term": "<ruby>塩辛<rt>しおから</rt></ruby>い",
+   "reading": "しおからい",
+   "kanji": "",
+   "meaning_id": "asin",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 162,
+   "src_term": "塩辛い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-083",
+   "term": "<ruby>酸<rt>す</rt></ruby>っぱい",
+   "reading": "すっぱい",
+   "kanji": "",
+   "meaning_id": "asam",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 163,
+   "src_term": "酸っぱい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-084",
+   "term": "<ruby>濃<rt>こ</rt></ruby>い",
+   "reading": "こい",
+   "kanji": "",
+   "meaning_id": "kental",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 164,
+   "src_term": "濃い",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L08-085",
+   "term": "<ruby>薄<rt>うす</rt></ruby>い",
+   "reading": "うすい",
+   "kanji": "",
+   "meaning_id": "tawar",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "色・味 — Warna, Rasa",
+   "src_line": 165,
+   "src_term": "薄い",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 8,
+   "num": 1,
+   "title_md": "Kata Sifat",
+   "title_html": "Kata Sifat",
+   "title_reading": "Kata Sifat",
+   "title_plain": "Kata Sifat",
+   "src_line": 184,
+   "body": [
+    {
+     "text": "Kata Sifat berfungsi sebagai predikat dan menunjukkan kondisi Kata Benda dalam kalimat Kata Benda は Kata Sifat です atau digunakan sebagai kata yang menerangkan Kata Benda. Dalam bahasa Jepang terdapat dua jenis Kata Sifat yaitu Kata Sifat い dan Kata Sifat な, lalu perubahan bentuknya berbeda.",
+     "line": 185
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 2,
+   "title_md": "Kata Benda は Kata Sifat な[な]です／Kata Benda は Kata Sifat い(～い)です",
+   "title_html": "Kata Benda は Kata Sifat な[な]です／Kata Benda は Kata Sifat い(～い)です",
+   "title_reading": "Kata Benda は Kata Sifat な[な]です／Kata Benda は Kata Sifat い(～い)です",
+   "title_plain": "Kata Benda は Kata Sifat な[な]です／Kata Benda は Kata Sifat い(～い)です",
+   "src_line": 188,
+   "body": [
+    {
+     "text": "Kalimat adjektival positif waktu non lampau diakhiri です. です menunjukkan sikap yang hormat terhadap pendengar. Kata Sifat な disambung dengan です tanpa な, sedangkan Kata Sifat い disambung dengan です dalam bentuk yang sama.",
+     "line": 189
+    },
+    {
+     "text": "1) Kata Sifat な[な] じゃ(では) ありません",
+     "line": 197
+    },
+    {
+     "text": "Negatif waktu non lampau dari Kata Sifat な dibuat dengan dibubuhkan じゃ(では) ありません pada bentuk tanpa な dari Kata Sifat な.",
+     "line": 199
+    },
+    {
+     "text": "2) Kata Sifat い(～い)です → ～くないです",
+     "line": 204
+    },
+    {
+     "text": "Negatif waktu non lampau dari Kata Sifat い dibuat dengan dibubuhkan くないです pada bentuk yang dihilangkan い di bagian akhir dari Kata Sifat い.",
+     "line": 206
+    },
+    {
+     "text": "3) Rangkuman Perubahan Bentuk",
+     "line": 213
+    },
+    {
+     "text": "4) Cara membuat kalimat tanya dari kalimat adjektival sama seperti kalimat nominal (Lihat Pel.1) dan kalimat verbal (Lihat Pel.4). Untuk jawabannya digunakan Kata Sifat, dan tidak dapat menjawab dengan menggunakan そうです atau ちがいます.",
+     "line": 220
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "ワット先生(せんせい)は 親切(しんせつ)です。",
+     "lines": [
+      "ワット先生(せんせい)は 親切(しんせつ)です。",
+      "Bapak Watt baik hati."
+     ],
+     "line": 191,
+     "rest": [
+      "Bapak Watt baik hati."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "富士山(ふじさん)は 高(たか)いです。",
+     "lines": [
+      "富士山(ふじさん)は 高(たか)いです。",
+      "Gunung Fuji tinggi."
+     ],
+     "line": 194,
+     "rest": [
+      "Gunung Fuji tinggi."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "あそこは 静(しず)かじゃ(では) ありません。",
+     "lines": [
+      "あそこは 静(しず)かじゃ(では) ありません。",
+      "Di sana tidak sunyi."
+     ],
+     "line": 201,
+     "rest": [
+      "Di sana tidak sunyi."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "この 本(ほん)は おもしろくないです。",
+     "lines": [
+      "この 本(ほん)は おもしろくないです。",
+      "Buku ini tidak menarik."
+     ],
+     "line": 208,
+     "rest": [
+      "Buku ini tidak menarik."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "ペキンは 寒(さむ)いですか。",
+     "lines": [
+      "ペキンは 寒(さむ)いですか。",
+      "Apakah Beijing dingin?",
+      "……はい、寒(さむ)いです。",
+      "……Ya, dingin."
+     ],
+     "line": 222,
+     "rest": [
+      "Apakah Beijing dingin?",
+      "……はい、寒(さむ)いです。",
+      "……Ya, dingin."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "奈良公園(ならこうえん)は にぎやかですか。",
+     "lines": [
+      "奈良公園(ならこうえん)は にぎやかですか。",
+      "Apakah Taman Nara ramai?",
+      "……いいえ、にぎやかじゃ ありません。",
+      "……Tidak, tidak ramai."
+     ],
+     "line": 227,
+     "rest": [
+      "Apakah Taman Nara ramai?",
+      "……いいえ、にぎやかじゃ ありません。",
+      "……Tidak, tidak ramai."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Negatif untuk いいです adalah よくないです.",
+     "line": 211
+    }
+   ],
+   "tables": [
+    {
+     "header": [
+      "",
+      "Kata Sifat な",
+      "Kata Sifat い"
+     ],
+     "rows": [
+      [
+       "Positif waktu non lampau",
+       "しんせつです",
+       "たかいです"
+      ],
+      [
+       "Negatif waktu non lampau",
+       "しんせつじゃ(では) ありません",
+       "たかくないです"
+      ]
+     ],
+     "line": 215
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "num": 3,
+   "title_md": "Kata Sifat な[な] Kata Benda／Kata Sifat い(～い) Kata Benda",
+   "title_html": "Kata Sifat な[な] Kata Benda／Kata Sifat い(～い) Kata Benda",
+   "title_reading": "Kata Sifat な[な] Kata Benda／Kata Sifat い(～い) Kata Benda",
+   "title_plain": "Kata Sifat な[な] Kata Benda／Kata Sifat い(～い) Kata Benda",
+   "src_line": 233,
+   "body": [
+    {
+     "text": "Jika Kata Sifat menerangkan Kata Benda, Kata Sifat diletakan di depan Kata Benda. Kata Sifat な menerangkan Kata Benda dengan bentuk diikuti な.",
+     "line": 234
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑦",
+     "jp_md": "ワット先生(せんせい)は 親切(しんせつ)な 先生(せんせい)です。",
+     "lines": [
+      "ワット先生(せんせい)は 親切(しんせつ)な 先生(せんせい)です。",
+      "Bapak Watt adalah guru yang baik hati."
+     ],
+     "line": 236,
+     "rest": [
+      "Bapak Watt adalah guru yang baik hati."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "富士山(ふじさん)は 高(たか)い 山(やま)です。",
+     "lines": [
+      "富士山(ふじさん)は 高(たか)い 山(やま)です。",
+      "Gunung Fuji adalah gunung yang tinggi."
+     ],
+     "line": 239,
+     "rest": [
+      "Gunung Fuji adalah gunung yang tinggi."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 4,
+   "title_md": "～が、～",
+   "title_html": "～が、～",
+   "title_reading": "～が、～",
+   "title_plain": "～が、～",
+   "src_line": 243,
+   "body": [
+    {
+     "text": "が menyambungkan kalimat yang menyatakan sebelum dan sesudah secara paradoksal. Dalam kalimat adjektival yang subjeknya sama, hal yang bernilai positif oleh si pembicara diletakkan di bagian depan, maka hal yang negatif di bagian belakangnya. Sebaliknya, jika hal yang bernilai negatif oleh si pembicara diletakkan di bagian depan, maka hal yang positif di bagian belakangnya.",
+     "line": 244
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑨",
+     "jp_md": "日本(にほん)の 食(た)べ物(もの)は おいしいですが、高(たか)いです。",
+     "lines": [
+      "日本(にほん)の 食(た)べ物(もの)は おいしいですが、高(たか)いです。",
+      "Makanan Jepang enak, tetapi mahal."
+     ],
+     "line": 246,
+     "rest": [
+      "Makanan Jepang enak, tetapi mahal."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 5,
+   "title_md": "とても／あまり",
+   "title_html": "とても／あまり",
+   "title_reading": "とても／あまり",
+   "title_plain": "とても／あまり",
+   "src_line": 250,
+   "body": [
+    {
+     "text": "とても dan あまり adalah Kata keterangan yang menyatakan tingkat, dan jika menerangkan Kata Sifat kata tersebut diletakkan di depan Kata Sifat. とても mempunyai arti sangat dan digunakan pada kalimat positif. あまり digunakan bersamaan dengan kalimat negatif yang mempunyai arti tidak begitu.",
+     "line": 251
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑩",
+     "jp_md": "ペキンは とても 寒(さむ)いです。",
+     "lines": [
+      "ペキンは とても 寒(さむ)いです。",
+      "Beijing sangat dingin."
+     ],
+     "line": 253,
+     "rest": [
+      "Beijing sangat dingin."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "これは とても 有名(ゆうめい)な 映画(えいが)です。",
+     "lines": [
+      "これは とても 有名(ゆうめい)な 映画(えいが)です。",
+      "Ini film yang sangat terkenal."
+     ],
+     "line": 256,
+     "rest": [
+      "Ini film yang sangat terkenal."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "シャンハイは あまり 寒(さむ)くないです。",
+     "lines": [
+      "シャンハイは あまり 寒(さむ)くないです。",
+      "Shanghai tidak begitu dingin."
+     ],
+     "line": 259,
+     "rest": [
+      "Shanghai tidak begitu dingin."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "さくら大学(だいがく)は あまり 有名(ゆうめい)な 大学(だいがく)じゃ ありません。",
+     "lines": [
+      "さくら大学(だいがく)は あまり 有名(ゆうめい)な 大学(だいがく)じゃ ありません。",
+      "Universitas Sakura adalah universitas yang tidak begitu terkenal."
+     ],
+     "line": 262,
+     "rest": [
+      "Universitas Sakura adalah universitas yang tidak begitu terkenal."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 6,
+   "title_md": "Kata Benda は どうですか",
+   "title_html": "Kata Benda は どうですか",
+   "title_reading": "Kata Benda は どうですか",
+   "title_plain": "Kata Benda は どうですか",
+   "src_line": 266,
+   "body": [
+    {
+     "text": "Kata Benda は どうですか menanyakan citra, pendapat, dan kesan mengenai hal yang dialami tentang tempat yang telah dikunjungi atau orang yang pernah dijumpai dan lain-lainnya oleh lawan bicara.",
+     "line": 267
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "日本(にほん)の 生活(せいかつ)は どうですか。",
+     "lines": [
+      "日本(にほん)の 生活(せいかつ)は どうですか。",
+      "Bagaimana kehidupan di Jepang?",
+      "……楽(たの)しいです。",
+      "……Senang."
+     ],
+     "line": 269,
+     "rest": [
+      "Bagaimana kehidupan di Jepang?",
+      "……楽(たの)しいです。",
+      "……Senang."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 7,
+   "title_md": "Kata Benda₁ は どんな Kata Benda₂ ですか",
+   "title_html": "Kata Benda₁ は どんな Kata Benda₂ ですか",
+   "title_reading": "Kata Benda₁ は どんな Kata Benda₂ ですか",
+   "title_plain": "Kata Benda₁ は どんな Kata Benda₂ ですか",
+   "src_line": 275,
+   "body": [
+    {
+     "text": "どんな adalah Kata Tanya untuk menanyakan keadaan atau sifat orang dan benda, kemudian digunakan untuk menerangkan Kata Benda.",
+     "line": 276
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑮",
+     "jp_md": "奈良(なら)は どんな 町(まち)ですか。",
+     "lines": [
+      "奈良(なら)は どんな 町(まち)ですか。",
+      "Nara kota bagaimana?",
+      "……古(ふる)い 町(まち)です。",
+      "……Kota yang lama."
+     ],
+     "line": 278,
+     "rest": [
+      "Nara kota bagaimana?",
+      "……古(ふる)い 町(まち)です。",
+      "……Kota yang lama."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 8,
+   "num": 8,
+   "title_md": "そうですね",
+   "title_html": "そうですね",
+   "title_reading": "そうですね",
+   "title_plain": "そうですね",
+   "src_line": 284,
+   "body": [
+    {
+     "text": "Pada Pelajaran 5 telah dipelajari そうですね yang menyatakan persetujuan atau perasaan yang sama. Pada pelajaran ini terdapat そうですね menunjukkan sikap dari lawan bicaranya yang sedang berpikir seperti pada percakapan ⑯.",
+     "line": 285
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑯",
+     "jp_md": "お仕事(しごと)は どうですか。",
+     "lines": [
+      "お仕事(しごと)は どうですか。",
+      "Bagaimana pekerjaannya?",
+      "……そうですね。忙(いそが)しいですが、おもしろいです。",
+      "……Ya... Sibuk, tetapi menyenangkan."
+     ],
+     "line": 287,
+     "rest": [
+      "Bagaimana pekerjaannya?",
+      "……そうですね。忙(いそが)しいですが、おもしろいです。",
+      "……Ya... Sibuk, tetapi menyenangkan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

@@ -1,0 +1,1388 @@
+{
+ "lesson": 2,
+ "header": "<p align=\"right\"><sub>Hal. cetak 16-21 · Hal. PDF 38-43</sub></p>",
+ "vocab": [
+  {
+   "id": "L02-001",
+   "term": "これ",
+   "reading": "これ",
+   "kanji": "",
+   "meaning_id": "ini (benda yang ada di dekat si pembicara)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "これ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-002",
+   "term": "それ",
+   "reading": "それ",
+   "kanji": "",
+   "meaning_id": "itu (benda yang ada di dekat lawan bicara)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "それ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-003",
+   "term": "あれ",
+   "reading": "あれ",
+   "kanji": "",
+   "meaning_id": "itu (benda yang ada jauh dari si pembicara dan lawan bicara)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "あれ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-004",
+   "term": "この ～",
+   "reading": "この ～",
+   "kanji": "",
+   "meaning_id": "～ ini (menerangkan benda atau orang yang ada di dekat si pembicara.)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "この ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-005",
+   "term": "その ～",
+   "reading": "その ～",
+   "kanji": "",
+   "meaning_id": "～ itu (menerangkan benda atau orang yang ada di dekat lawan bicara.)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "その ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-006",
+   "term": "あの ～",
+   "reading": "あの ～",
+   "kanji": "",
+   "meaning_id": "～ itu (menerangkan benda atau orang yang ada jauh dari si pembicara dan lawan bicara.)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "あの ～",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-007",
+   "term": "<ruby>本<rt>ほん</rt></ruby>",
+   "reading": "ほん",
+   "kanji": "本",
+   "meaning_id": "buku",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "本",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-008",
+   "term": "<ruby>辞書<rt>じしょ</rt></ruby>",
+   "reading": "じしょ",
+   "kanji": "辞書",
+   "meaning_id": "kamus",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "辞書",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-009",
+   "term": "<ruby>雑誌<rt>ざっし</rt></ruby>",
+   "reading": "ざっし",
+   "kanji": "雑誌",
+   "meaning_id": "majalah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "雑誌",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-010",
+   "term": "<ruby>新聞<rt>しんぶん</rt></ruby>",
+   "reading": "しんぶん",
+   "kanji": "新聞",
+   "meaning_id": "koran, surat kabar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "新聞",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-011",
+   "term": "ノート",
+   "reading": "ノート",
+   "kanji": "",
+   "meaning_id": "buku tulis, buku catatan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "ノート",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-012",
+   "term": "<ruby>手帳<rt>てちょう</rt></ruby>",
+   "reading": "てちょう",
+   "kanji": "手帳",
+   "meaning_id": "buku agenda",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "手帳",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-013",
+   "term": "<ruby>名刺<rt>めいし</rt></ruby>",
+   "reading": "めいし",
+   "kanji": "名刺",
+   "meaning_id": "kartu nama",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "名刺",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-014",
+   "term": "カード",
+   "reading": "カード",
+   "kanji": "",
+   "meaning_id": "kartu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "カード",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-015",
+   "term": "<ruby>鉛筆<rt>えんぴつ</rt></ruby>",
+   "reading": "えんぴつ",
+   "kanji": "鉛筆",
+   "meaning_id": "pensil",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "鉛筆",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-016",
+   "term": "ボールペン",
+   "reading": "ボールペン",
+   "kanji": "",
+   "meaning_id": "bolpoin",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "ボールペン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-017",
+   "term": "シャープペンシル",
+   "reading": "シャープペンシル",
+   "kanji": "",
+   "meaning_id": "pensil mekanik, pensil isi ulang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "シャープペンシル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-018",
+   "term": "かぎ",
+   "reading": "かぎ",
+   "kanji": "",
+   "meaning_id": "kunci",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "かぎ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-019",
+   "term": "<ruby>時計<rt>とけい</rt></ruby>",
+   "reading": "とけい",
+   "kanji": "時計",
+   "meaning_id": "jam, arloji",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "時計",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-020",
+   "term": "<ruby>傘<rt>かさ</rt></ruby>",
+   "reading": "かさ",
+   "kanji": "傘",
+   "meaning_id": "payung",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "傘",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-021",
+   "term": "かばん",
+   "reading": "かばん",
+   "kanji": "",
+   "meaning_id": "tas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "かばん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-022",
+   "term": "CD",
+   "reading": "CD",
+   "kanji": "",
+   "meaning_id": "CD",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "CD",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-023",
+   "term": "テレビ",
+   "reading": "テレビ",
+   "kanji": "",
+   "meaning_id": "televisi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "テレビ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-024",
+   "term": "ラジオ",
+   "reading": "ラジオ",
+   "kanji": "",
+   "meaning_id": "radio",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "ラジオ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-025",
+   "term": "カメラ",
+   "reading": "カメラ",
+   "kanji": "",
+   "meaning_id": "kamera",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "カメラ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-026",
+   "term": "コンピューター",
+   "reading": "コンピューター",
+   "kanji": "",
+   "meaning_id": "komputer, PC",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "コンピューター",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-027",
+   "term": "<ruby>車<rt>くるま</rt></ruby>",
+   "reading": "くるま",
+   "kanji": "車",
+   "meaning_id": "mobil",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "車",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-028",
+   "term": "<ruby>机<rt>つくえ</rt></ruby>",
+   "reading": "つくえ",
+   "kanji": "机",
+   "meaning_id": "meja, meja tulis",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "机",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-029",
+   "term": "いす",
+   "reading": "いす",
+   "kanji": "",
+   "meaning_id": "kursi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "いす",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-030",
+   "term": "チョコレート",
+   "reading": "チョコレート",
+   "kanji": "",
+   "meaning_id": "coklat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "チョコレート",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-031",
+   "term": "コーヒー",
+   "reading": "コーヒー",
+   "kanji": "",
+   "meaning_id": "kopi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "コーヒー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-032",
+   "term": "[お]<ruby>土産<rt>みやげ</rt></ruby>",
+   "reading": "[お]みやげ",
+   "kanji": "[お]土産",
+   "meaning_id": "oleh-oleh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "[お]土産",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-033",
+   "term": "<ruby>英語<rt>えいご</rt></ruby>",
+   "reading": "えいご",
+   "kanji": "英語",
+   "meaning_id": "bahasa Inggris",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "英語",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-034",
+   "term": "<ruby>日本語<rt>にほんご</rt></ruby>",
+   "reading": "にほんご",
+   "kanji": "日本語",
+   "meaning_id": "bahasa Jepang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "日本語",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-035",
+   "term": "～<ruby>語<rt>ご</rt></ruby>",
+   "reading": "～ご",
+   "kanji": "～語",
+   "meaning_id": "bahasa ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "～語",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-036",
+   "term": "<ruby>何<rt>なん</rt></ruby>",
+   "reading": "なん",
+   "kanji": "何",
+   "meaning_id": "apa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "何",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-037",
+   "term": "そう",
+   "reading": "そう",
+   "kanji": "",
+   "meaning_id": "begitu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "そう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-038",
+   "term": "あのう",
+   "reading": "あのう",
+   "kanji": "",
+   "meaning_id": "Eee… (ungkapan yang digunakan kepada lawan bicara dalam perasaan ragu-ragu)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 56,
+   "src_term": "あのう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-039",
+   "term": "えっ",
+   "reading": "えっ",
+   "kanji": "",
+   "meaning_id": "Eh (dipakai ketika mendengar sesuatu yang di luar dugaan)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 57,
+   "src_term": "えっ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-040",
+   "term": "どうぞ。",
+   "reading": "どうぞ。",
+   "kanji": "",
+   "meaning_id": "Silakan. (digunakan ketika menawarkan sesuatu (barang))",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 58,
+   "src_term": "どうぞ。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-041",
+   "term": "[どうも] ありがとう [ございます]。",
+   "reading": "[どうも] ありがとう [ございます]。",
+   "kanji": "",
+   "meaning_id": "Terima kasih (banyak).",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 59,
+   "src_term": "[どうも] ありがとう [ございます]。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-042",
+   "term": "そうですか。",
+   "reading": "そうですか。",
+   "kanji": "",
+   "meaning_id": "O, begitu./O, ya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 60,
+   "src_term": "そうですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-043",
+   "term": "<ruby>違<rt>ちが</rt></ruby>います。",
+   "reading": "ちがいます。",
+   "kanji": "",
+   "meaning_id": "Bukan./Tidak./Salah.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 61,
+   "src_term": "違います。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-044",
+   "term": "あ",
+   "reading": "あ",
+   "kanji": "",
+   "meaning_id": "O, Eh, (dipakai ketika sadar)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 62,
+   "src_term": "あ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-045",
+   "term": "これから お<ruby>世話<rt>せわ</rt></ruby>に なります。",
+   "reading": "これから おせわに なります。",
+   "kanji": "",
+   "meaning_id": "Mulai sekarang, saya akan meminta bantuannya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 68,
+   "src_term": "これから お世話に なります。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-046",
+   "term": "こちらこそ [どうぞ] よろしく [お<ruby>願<rt>ねが</rt></ruby>いします]。",
+   "reading": "こちらこそ [どうぞ] よろしく [おねがいします]。",
+   "kanji": "",
+   "meaning_id": "Ya, sama-sama. (jawaban terhadap [どうぞ] よろしく [おねがいします]。)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 69,
+   "src_term": "こちらこそ [どうぞ] よろしく [お願いします]。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L02-047",
+   "term": "<ruby>佐藤<rt>さとう</rt></ruby>",
+   "reading": "さとう",
+   "kanji": "佐藤",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 126,
+   "src_term": "佐藤",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-048",
+   "term": "<ruby>鈴木<rt>すずき</rt></ruby>",
+   "reading": "すずき",
+   "kanji": "鈴木",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 126,
+   "src_term": "鈴木",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-049",
+   "term": "<ruby>高橋<rt>たかはし</rt></ruby>",
+   "reading": "たかはし",
+   "kanji": "高橋",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 126,
+   "src_term": "高橋",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-050",
+   "term": "<ruby>田中<rt>たなか</rt></ruby>",
+   "reading": "たなか",
+   "kanji": "田中",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 126,
+   "src_term": "田中",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-051",
+   "term": "<ruby>渡辺<rt>わたなべ</rt></ruby>",
+   "reading": "わたなべ",
+   "kanji": "渡辺",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 127,
+   "src_term": "渡辺",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-052",
+   "term": "<ruby>伊藤<rt>いとう</rt></ruby>",
+   "reading": "いとう",
+   "kanji": "伊藤",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 127,
+   "src_term": "伊藤",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-053",
+   "term": "<ruby>山本<rt>やまもと</rt></ruby>",
+   "reading": "やまもと",
+   "kanji": "山本",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 127,
+   "src_term": "山本",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-054",
+   "term": "<ruby>中村<rt>なかむら</rt></ruby>",
+   "reading": "なかむら",
+   "kanji": "中村",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 127,
+   "src_term": "中村",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-055",
+   "term": "<ruby>小林<rt>こばやし</rt></ruby>",
+   "reading": "こばやし",
+   "kanji": "小林",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 128,
+   "src_term": "小林",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-056",
+   "term": "<ruby>加藤<rt>かとう</rt></ruby>",
+   "reading": "かとう",
+   "kanji": "加藤",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 128,
+   "src_term": "加藤",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-057",
+   "term": "<ruby>吉田<rt>よしだ</rt></ruby>",
+   "reading": "よしだ",
+   "kanji": "吉田",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 128,
+   "src_term": "吉田",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-058",
+   "term": "<ruby>山田<rt>やまだ</rt></ruby>",
+   "reading": "やまだ",
+   "kanji": "山田",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 128,
+   "src_term": "山田",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-059",
+   "term": "<ruby>佐々木<rt>ささき</rt></ruby>",
+   "reading": "ささき",
+   "kanji": "佐々木",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 129,
+   "src_term": "佐々木",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-060",
+   "term": "<ruby>斎藤<rt>さいとう</rt></ruby>",
+   "reading": "さいとう",
+   "kanji": "斎藤",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 129,
+   "src_term": "斎藤",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-061",
+   "term": "<ruby>山口<rt>やまぐち</rt></ruby>",
+   "reading": "やまぐち",
+   "kanji": "山口",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 129,
+   "src_term": "山口",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-062",
+   "term": "<ruby>松本<rt>まつもと</rt></ruby>",
+   "reading": "まつもと",
+   "kanji": "松本",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 129,
+   "src_term": "松本",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-063",
+   "term": "<ruby>井上<rt>いのうえ</rt></ruby>",
+   "reading": "いのうえ",
+   "kanji": "井上",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 130,
+   "src_term": "井上",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-064",
+   "term": "<ruby>木村<rt>きむら</rt></ruby>",
+   "reading": "きむら",
+   "kanji": "木村",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 130,
+   "src_term": "木村",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-065",
+   "term": "<ruby>林<rt>はやし</rt></ruby>",
+   "reading": "はやし",
+   "kanji": "林",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 130,
+   "src_term": "林",
+   "direction": "jp_only",
+   "derived_note": false
+  },
+  {
+   "id": "L02-066",
+   "term": "<ruby>清水<rt>しみず</rt></ruby>",
+   "reading": "しみず",
+   "kanji": "清水",
+   "meaning_id": "marga Jepang (nama keluarga)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "nama-keluarga",
+   "src_line": 130,
+   "src_term": "清水",
+   "direction": "jp_only",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 2,
+   "num": 1,
+   "title_md": "これ／それ／あれ",
+   "title_html": "これ／それ／あれ",
+   "title_reading": "これ／それ／あれ",
+   "title_plain": "これ／それ／あれ",
+   "src_line": 154,
+   "body": [
+    {
+     "text": "これ, それ, あれ menunjukkan benda dan berfungsi sebagai Kata Benda. これ menunjukkan benda yang ada di dekat si pembicara. それ menunjukkan benda yang ada di dekat lawan bicara. あれ menunjukkan benda yang ada jauh dari pembicara dan lawan bicara.",
+     "line": 155
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "それは 辞書(じしょ)ですか。",
+     "lines": [
+      "それは 辞書(じしょ)ですか。",
+      "Apakah itu kamus?"
+     ],
+     "line": 160,
+     "rest": [
+      "Apakah itu kamus?"
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "これは だれの 傘(かさ)ですか。",
+     "lines": [
+      "これは だれの 傘(かさ)ですか。",
+      "Ini payung siapa?"
+     ],
+     "line": 163,
+     "rest": [
+      "Ini payung siapa?"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 2,
+   "title_md": "この Kata Benda／その Kata Benda／あの Kata Benda",
+   "title_html": "この Kata Benda／その Kata Benda／あの Kata Benda",
+   "title_reading": "この Kata Benda／その Kata Benda／あの Kata Benda",
+   "title_plain": "この Kata Benda／その Kata Benda／あの Kata Benda",
+   "src_line": 167,
+   "body": [
+    {
+     "text": "Jika menerangkan Kata Benda, dipakai この, その dan あの.",
+     "line": 168
+    },
+    {
+     "text": "*(Ilustrasi tiga panel tentang jarak benda terhadap pembicara dan lawan bicara:)*",
+     "line": 176
+    }
+   ],
+   "examples": [
+    {
+     "no": "③",
+     "jp_md": "この 本(ほん)は わたしのです。",
+     "lines": [
+      "この 本(ほん)は わたしのです。",
+      "Buku ini kepunyaan saya."
+     ],
+     "line": 170,
+     "rest": [
+      "Buku ini kepunyaan saya."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "あの 方(かた)は どなたですか。",
+     "lines": [
+      "あの 方(かた)は どなたですか。",
+      "Siapakah beliau?"
+     ],
+     "line": 173,
+     "rest": [
+      "Siapakah beliau?"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": [
+    {
+     "header": [
+      "Panel 1",
+      "Panel 2",
+      "Panel 3"
+     ],
+     "rows": [
+      [
+       "これ／この かばん",
+       "それ／その かばん",
+       "あれ／あの かばん"
+      ]
+     ],
+     "line": 178
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "num": 3,
+   "title_md": "そうです",
+   "title_html": "そうです",
+   "title_reading": "そうです",
+   "title_plain": "そうです",
+   "src_line": 183,
+   "body": [
+    {
+     "text": "Dalam kalimat nominal yang menanyakan positif atau negatif, sering digunakan そう terhadap jawaban positif, dan dapat menjawab dengan kalimat はい、そうです.",
+     "line": 184
+    },
+    {
+     "text": "Untuk bentuk negatif, tidak lazim menjawab dengan そう, tetapi sebagai gantinya digunakan ちがいます (bukan), atau menyatakan jawaban yang sebenarnya.",
+     "line": 191
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "それは 辞書(じしょ)ですか。",
+     "lines": [
+      "それは 辞書(じしょ)ですか。",
+      "Apakah itu kamus?",
+      "……はい、そうです。",
+      "……Ya, betul."
+     ],
+     "line": 186,
+     "rest": [
+      "Apakah itu kamus?",
+      "……はい、そうです。",
+      "……Ya, betul."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "それは ミラーさんのですか。",
+     "lines": [
+      "それは ミラーさんのですか。",
+      "Apakah itu punya Sdr. Miller?",
+      "……いいえ、違(ちが)います。",
+      "……Bukan."
+     ],
+     "line": 193,
+     "rest": [
+      "Apakah itu punya Sdr. Miller?",
+      "……いいえ、違(ちが)います。",
+      "……Bukan."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "それは シャープペンシルですか。",
+     "lines": [
+      "それは シャープペンシルですか。",
+      "Apakah itu pensil isi ulang?",
+      "……いいえ、ボールペンです。",
+      "……Bukan, bolpoin."
+     ],
+     "line": 198,
+     "rest": [
+      "Apakah itu pensil isi ulang?",
+      "……いいえ、ボールペンです。",
+      "……Bukan, bolpoin."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 4,
+   "title_md": "～か、～か",
+   "title_html": "～か、～か",
+   "title_reading": "～か、～か",
+   "title_plain": "～か、～か",
+   "src_line": 204,
+   "body": [
+    {
+     "text": "Dengan kalimat tanya ini memberi pilihan yang lebih dari dua, kemudian lawan bicara memilih yang benar. Untuk jawaban, tidak dibubuhi はい、いいえ, tetapi menyatakan langsung kalimat yang dipilih.",
+     "line": 205
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑧",
+     "jp_md": "これは「9」ですか、「7」ですか。",
+     "lines": [
+      "これは「9」ですか、「7」ですか。",
+      "Apakah ini \"9\" atau \"7\"?",
+      "……「9」です。",
+      "……\"9\"."
+     ],
+     "line": 207,
+     "rest": [
+      "Apakah ini \"9\" atau \"7\"?",
+      "……「9」です。",
+      "……\"9\"."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 5,
+   "title_md": "Kata Benda₁ の Kata Benda₂",
+   "title_html": "Kata Benda₁ の Kata Benda₂",
+   "title_reading": "Kata Benda₁ の Kata Benda₂",
+   "title_plain": "Kata Benda₁ の Kata Benda₂",
+   "src_line": 213,
+   "body": [
+    {
+     "text": "Pada Pelajaran 1 telah dipelajari bahwa jika Kata Benda₁ menerangkan Kata Benda₂, maka digunakan の di antara Kata Benda₁ dan Kata Benda₂. Pada pelajaran ini belajar cara penggunaan の sebagai berikut di bawah ini:",
+     "line": 214
+    },
+    {
+     "text": "1) Kata Benda₁ menerangkan sesuatu dari Kata Benda₂.",
+     "line": 216
+    },
+    {
+     "text": "2) Kata Benda₁ menyatakan pemilik Kata Benda₂.",
+     "line": 221
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑨",
+     "jp_md": "これは コンピューターの 本(ほん)です。",
+     "lines": [
+      "これは コンピューターの 本(ほん)です。",
+      "Ini buku komputer."
+     ],
+     "line": 218,
+     "rest": [
+      "Ini buku komputer."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "これは わたしの 本(ほん)です。",
+     "lines": [
+      "これは わたしの 本(ほん)です。",
+      "Ini buku saya."
+     ],
+     "line": 223,
+     "rest": [
+      "Ini buku saya."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 6,
+   "title_md": "の yang berfungsi sebagai pengganti Kata Benda",
+   "title_html": "の yang berfungsi sebagai pengganti Kata Benda",
+   "title_reading": "の yang berfungsi sebagai pengganti Kata Benda",
+   "title_plain": "の yang berfungsi sebagai pengganti Kata Benda",
+   "src_line": 227,
+   "body": [
+    {
+     "text": "の ini digunakan untuk mengganti Kata Benda yang terdapat sebelumnya (かばん pada contoh ⑪). Seperti contoh ⑪, jika diletakkan di belakang Kata Benda (さとうさん), maka bentuk kalimat menjadi sama maknanya dengan dihilangkannya Kata Benda₂ dari kalimat Kata Benda₁ の Kata Benda₂ (さとうさんの かばん). の digunakan sebagai pengganti kata benda, tetapi tidak digunakan sebagai pengganti orang.",
+     "line": 228
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑪",
+     "jp_md": "あれは だれの かばんですか。",
+     "lines": [
+      "あれは だれの かばんですか。",
+      "Itu tas siapa?",
+      "……佐藤(さとう)さんのです。",
+      "……Kepunyaan Sdr. Sato."
+     ],
+     "line": 230,
+     "rest": [
+      "Itu tas siapa?",
+      "……佐藤(さとう)さんのです。",
+      "……Kepunyaan Sdr. Sato."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "この かばんは あなたのですか。",
+     "lines": [
+      "この かばんは あなたのですか。",
+      "Apakah tas ini tas Anda?",
+      "……いいえ、わたしのじゃ ありません。",
+      "……Bukan, bukan kepunyaan saya."
+     ],
+     "line": 235,
+     "rest": [
+      "Apakah tas ini tas Anda?",
+      "……いいえ、わたしのじゃ ありません。",
+      "……Bukan, bukan kepunyaan saya."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "ミラーさんは IMC の 社員(しゃいん)ですか。",
+     "lines": [
+      "ミラーさんは IMC の 社員(しゃいん)ですか。",
+      "Apakah Sdr. Miller pegawai perusahaan IMC?",
+      "……はい、IMC の 社員(しゃいん)です。",
+      "……Ya, pegawai perusahaan IMC.",
+      "× はい、IMC のです。"
+     ],
+     "line": 240,
+     "rest": [
+      "Apakah Sdr. Miller pegawai perusahaan IMC?",
+      "……はい、IMC の 社員(しゃいん)です。",
+      "……Ya, pegawai perusahaan IMC.",
+      "× はい、IMC のです。"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 7,
+   "title_md": "お～",
+   "title_html": "お～",
+   "title_reading": "お～",
+   "title_plain": "お～",
+   "src_line": 247,
+   "body": [
+    {
+     "text": "お dibubuhkan pada Kata Benda dan berfungsi untuk menyatakan kesopanan. (Contoh: [お]みやげ, [お]さけ)",
+     "line": 248
+    }
+   ],
+   "examples": [],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 2,
+   "num": 8,
+   "title_md": "そうですか",
+   "title_html": "そうですか",
+   "title_reading": "そうですか",
+   "title_plain": "そうですか",
+   "src_line": 252,
+   "body": [
+    {
+     "text": "Ketika mendapatkan informasi baru, ekspresi ini digunakan untuk menyatakan telah mengerti. Diucapkan dengan intonasi menurun.",
+     "line": 253
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "この 傘(かさ)は あなたのですか。",
+     "lines": [
+      "この 傘(かさ)は あなたのですか。",
+      "Apakah payung ini punya Anda?",
+      "……いいえ、違(ちが)います。シュミットさんのです。",
+      "……Bukan, salah. Punya Sdr. Schmidt.",
+      "そうですか。",
+      "O, begitu."
+     ],
+     "line": 255,
+     "rest": [
+      "Apakah payung ini punya Anda?",
+      "……いいえ、違(ちが)います。シュミットさんのです。",
+      "……Bukan, salah. Punya Sdr. Schmidt.",
+      "そうですか。",
+      "O, begitu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

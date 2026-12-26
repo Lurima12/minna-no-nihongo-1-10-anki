@@ -1,0 +1,1547 @@
+{
+ "lesson": 7,
+ "header": "<p align=\"right\"><sub>Hal. cetak 46-51 · Hal. PDF 68-73</sub></p>",
+ "vocab": [
+  {
+   "id": "L07-001",
+   "term": "<ruby>切<rt>き</rt></ruby>ります",
+   "reading": "きります",
+   "kanji": "切ります",
+   "meaning_id": "memotong, menggunting",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "切ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-002",
+   "term": "<ruby>送<rt>おく</rt></ruby>ります",
+   "reading": "おくります",
+   "kanji": "送ります",
+   "meaning_id": "mengirim",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "送ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-003",
+   "term": "あげます",
+   "reading": "あげます",
+   "kanji": "",
+   "meaning_id": "memberikan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "あげます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-004",
+   "term": "もらいます",
+   "reading": "もらいます",
+   "kanji": "",
+   "meaning_id": "mendapatkan, menerima",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "もらいます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-005",
+   "term": "<ruby>貸<rt>か</rt></ruby>します",
+   "reading": "かします",
+   "kanji": "貸します",
+   "meaning_id": "meminjamkan, menyewakan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "貸します",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-006",
+   "term": "<ruby>借<rt>か</rt></ruby>ります",
+   "reading": "かります",
+   "kanji": "借ります",
+   "meaning_id": "meminjam, menyewa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "借ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-007",
+   "term": "<ruby>教<rt>おし</rt></ruby>えます",
+   "reading": "おしえます",
+   "kanji": "教えます",
+   "meaning_id": "mengajar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "教えます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-008",
+   "term": "<ruby>習<rt>なら</rt></ruby>います",
+   "reading": "ならいます",
+   "kanji": "習います",
+   "meaning_id": "belajar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "習います",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-009",
+   "term": "[<ruby>電話<rt>でんわ</rt></ruby>を～]",
+   "reading": "かけます [でんわを～]",
+   "kanji": "[電話を～]",
+   "meaning_id": "menelepon",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "[電話を～]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-010",
+   "term": "<ruby>手<rt>て</rt></ruby>",
+   "reading": "て",
+   "kanji": "手",
+   "meaning_id": "tangan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "手",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-011",
+   "term": "はし",
+   "reading": "はし",
+   "kanji": "",
+   "meaning_id": "sumpit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "はし",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-012",
+   "term": "スプーン",
+   "reading": "スプーン",
+   "kanji": "",
+   "meaning_id": "sendok",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "スプーン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-013",
+   "term": "ナイフ",
+   "reading": "ナイフ",
+   "kanji": "",
+   "meaning_id": "pisau",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "ナイフ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-014",
+   "term": "フォーク",
+   "reading": "フォーク",
+   "kanji": "",
+   "meaning_id": "garpu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "フォーク",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-015",
+   "term": "はさみ",
+   "reading": "はさみ",
+   "kanji": "",
+   "meaning_id": "gunting",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "はさみ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-016",
+   "term": "パソコン",
+   "reading": "パソコン",
+   "kanji": "",
+   "meaning_id": "komputer, PC",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "パソコン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-017",
+   "term": "ケータイ",
+   "reading": "ケータイ",
+   "kanji": "",
+   "meaning_id": "HP",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "ケータイ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-018",
+   "term": "メール",
+   "reading": "メール",
+   "kanji": "",
+   "meaning_id": "*e-mail*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "メール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-019",
+   "term": "<ruby>年賀状<rt>ねんがじょう</rt></ruby>",
+   "reading": "ねんがじょう",
+   "kanji": "年賀状",
+   "meaning_id": "kartu tahun baru",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "年賀状",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-020",
+   "term": "パンチ",
+   "reading": "パンチ",
+   "kanji": "",
+   "meaning_id": "pelubang kertas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "パンチ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-021",
+   "term": "ホッチキス",
+   "reading": "ホッチキス",
+   "kanji": "",
+   "meaning_id": "stapler",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "ホッチキス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-022",
+   "term": "セロテープ",
+   "reading": "セロテープ",
+   "kanji": "",
+   "meaning_id": "selotip",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "セロテープ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-023",
+   "term": "<ruby>消<rt>け</rt></ruby>しゴム",
+   "reading": "けしゴム",
+   "kanji": "消しゴム",
+   "meaning_id": "penghapus karet",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "消しゴム",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-024",
+   "term": "<ruby>紙<rt>かみ</rt></ruby>",
+   "reading": "かみ",
+   "kanji": "紙",
+   "meaning_id": "kertas",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "紙",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-025",
+   "term": "<ruby>花<rt>はな</rt></ruby>",
+   "reading": "はな",
+   "kanji": "花",
+   "meaning_id": "bunga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "花",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-026",
+   "term": "シャツ",
+   "reading": "シャツ",
+   "kanji": "",
+   "meaning_id": "kemeja",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "シャツ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-027",
+   "term": "プレゼント",
+   "reading": "プレゼント",
+   "kanji": "",
+   "meaning_id": "kado, hadiah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "プレゼント",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-028",
+   "term": "<ruby>荷物<rt>にもつ</rt></ruby>",
+   "reading": "にもつ",
+   "kanji": "荷物",
+   "meaning_id": "barang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "荷物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-029",
+   "term": "お<ruby>金<rt>かね</rt></ruby>",
+   "reading": "おかね",
+   "kanji": "お金",
+   "meaning_id": "uang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "お金",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-030",
+   "term": "<ruby>切符<rt>きっぷ</rt></ruby>",
+   "reading": "きっぷ",
+   "kanji": "切符",
+   "meaning_id": "karcis",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "切符",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-031",
+   "term": "クリスマス",
+   "reading": "クリスマス",
+   "kanji": "",
+   "meaning_id": "Natal",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "クリスマス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-032",
+   "term": "<ruby>父<rt>ちち</rt></ruby>",
+   "reading": "ちち",
+   "kanji": "父",
+   "meaning_id": "bapak, ayah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "父",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-033",
+   "term": "<ruby>母<rt>はは</rt></ruby>",
+   "reading": "はは",
+   "kanji": "母",
+   "meaning_id": "ibu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "母",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-034",
+   "term": "お<ruby>父<rt>とう</rt></ruby>さん",
+   "reading": "おとうさん",
+   "kanji": "お父さん",
+   "meaning_id": "bapak, ayah (ayah orang lain, dan digunakan untuk bapak kandung sendiri juga ketika memanggilnya)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "お父さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-035",
+   "term": "お<ruby>母<rt>かあ</rt></ruby>さん",
+   "reading": "おかあさん",
+   "kanji": "お母さん",
+   "meaning_id": "ibu (ibu orang lain, dan digunakan untuk ibu kandung sendiri juga ketika memanggilnya)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "お母さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-036",
+   "term": "もう",
+   "reading": "もう",
+   "kanji": "",
+   "meaning_id": "sudah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "もう",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-037",
+   "term": "まだ",
+   "reading": "まだ",
+   "kanji": "",
+   "meaning_id": "belum",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "まだ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-038",
+   "term": "これから",
+   "reading": "これから",
+   "kanji": "",
+   "meaning_id": "mulai dari sekarang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "これから",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-039",
+   "term": "[～、] すてきですね。",
+   "reading": "[～、] すてきですね。",
+   "kanji": "",
+   "meaning_id": "[～] bagus ya./[～] indah ya.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 54,
+   "src_term": "[～、] すてきですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-040",
+   "term": "いらっしゃい。",
+   "reading": "いらっしゃい。",
+   "kanji": "",
+   "meaning_id": "Selamat datang.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 60,
+   "src_term": "いらっしゃい。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-041",
+   "term": "どうぞ お<ruby>上<rt>あ</rt></ruby>がり ください。",
+   "reading": "どうぞ おあがり ください。",
+   "kanji": "",
+   "meaning_id": "Silakan masuk.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 61,
+   "src_term": "どうぞ お上がり ください。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-042",
+   "term": "<ruby>失礼<rt>しつれい</rt></ruby>します。",
+   "reading": "しつれいします。",
+   "kanji": "",
+   "meaning_id": "Permisi.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 62,
+   "src_term": "失礼します。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-043",
+   "term": "[～は] いかがですか。",
+   "reading": "[～は] いかがですか。",
+   "kanji": "",
+   "meaning_id": "Bagaimana [～]? (digunakan saat menawarkan sesuatu kepada orang)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 63,
+   "src_term": "[～は] いかがですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-044",
+   "term": "いただきます。",
+   "reading": "いただきます。",
+   "kanji": "",
+   "meaning_id": "Selamat makan! (diucapkan sebelum minum dan makan makanan)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 64,
+   "src_term": "いただきます。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-045",
+   "term": "ごちそうさま[でした]。",
+   "reading": "ごちそうさま[でした]。",
+   "kanji": "",
+   "meaning_id": "Terima kasih atas hidangannya. (diucapkan setelah minum dan makan makanan)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 65,
+   "src_term": "ごちそうさま[でした]*。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-046",
+   "term": "スペイン",
+   "reading": "スペイン",
+   "kanji": "",
+   "meaning_id": "Spanyol",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "スペイン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-047",
+   "term": "<ruby>祖母<rt>そぼ</rt></ruby>",
+   "reading": "そぼ",
+   "kanji": "祖母",
+   "meaning_id": "nenek",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 136,
+   "src_term": "祖母",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-048",
+   "term": "<ruby>祖父<rt>そふ</rt></ruby>",
+   "reading": "そふ",
+   "kanji": "祖父",
+   "meaning_id": "kakek",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 137,
+   "src_term": "祖父",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-049",
+   "term": "<ruby>祖父母<rt>そふぼ</rt></ruby>",
+   "reading": "そふぼ",
+   "kanji": "祖父母",
+   "meaning_id": "kakek nenek",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 138,
+   "src_term": "祖父母",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-050",
+   "term": "<ruby>母<rt>はは</rt></ruby>",
+   "reading": "はは",
+   "kanji": "母",
+   "meaning_id": "ibu",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 139,
+   "src_term": "母",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-051",
+   "term": "<ruby>父<rt>ちち</rt></ruby>",
+   "reading": "ちち",
+   "kanji": "父",
+   "meaning_id": "ayah",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 140,
+   "src_term": "父",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-052",
+   "term": "<ruby>両親<rt>りょうしん</rt></ruby>",
+   "reading": "りょうしん",
+   "kanji": "両親",
+   "meaning_id": "orang tua",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 141,
+   "src_term": "両親",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-053",
+   "term": "<ruby>妹<rt>いもうと</rt></ruby>",
+   "reading": "いもうと",
+   "kanji": "妹",
+   "meaning_id": "adik perempuan",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 142,
+   "src_term": "妹",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-054",
+   "term": "<ruby>弟<rt>おとうと</rt></ruby>",
+   "reading": "おとうと",
+   "kanji": "弟",
+   "meaning_id": "adik laki-laki",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 143,
+   "src_term": "弟",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-055",
+   "term": "<ruby>姉<rt>あね</rt></ruby>",
+   "reading": "あね",
+   "kanji": "姉",
+   "meaning_id": "kakak perempuan",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 144,
+   "src_term": "姉",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-056",
+   "term": "<ruby>兄<rt>あに</rt></ruby>",
+   "reading": "あに",
+   "kanji": "兄",
+   "meaning_id": "kakak laki-laki",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 145,
+   "src_term": "兄",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-057",
+   "term": "<ruby>兄弟<rt>きょうだい</rt></ruby>",
+   "reading": "きょうだい",
+   "kanji": "兄弟",
+   "meaning_id": "saudara",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 146,
+   "src_term": "兄弟",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-058",
+   "term": "<ruby>妻<rt>つま</rt></ruby>",
+   "reading": "つま",
+   "kanji": "妻",
+   "meaning_id": "istri",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 147,
+   "src_term": "妻",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-059",
+   "term": "<ruby>夫<rt>おっと</rt></ruby>",
+   "reading": "おっと",
+   "kanji": "夫",
+   "meaning_id": "suami",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 148,
+   "src_term": "夫",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-060",
+   "term": "わたし",
+   "reading": "わたし",
+   "kanji": "わたし",
+   "meaning_id": "saya",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 149,
+   "src_term": "わたし",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-061",
+   "term": "<ruby>夫婦<rt>ふうふ</rt></ruby>",
+   "reading": "ふうふ",
+   "kanji": "夫婦",
+   "meaning_id": "pasangan suami istri",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 150,
+   "src_term": "夫婦",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-062",
+   "term": "<ruby>娘<rt>むすめ</rt></ruby>",
+   "reading": "むすめ",
+   "kanji": "娘",
+   "meaning_id": "anak perempuan",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 151,
+   "src_term": "娘",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-063",
+   "term": "<ruby>息子<rt>むすこ</rt></ruby>",
+   "reading": "むすこ",
+   "kanji": "息子",
+   "meaning_id": "anak laki-laki",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 152,
+   "src_term": "息子",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-064",
+   "term": "<ruby>子<rt>こ</rt></ruby>ども",
+   "reading": "こども",
+   "kanji": "子ども",
+   "meaning_id": "anak",
+   "hint": "keluarga sendiri",
+   "note": "",
+   "section": "referensi",
+   "table": "わたしの 家族 — Keluarga Saya",
+   "src_line": 153,
+   "src_term": "子ども",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-065",
+   "term": "おばあさん",
+   "reading": "おばあさん",
+   "kanji": "おばあさん",
+   "meaning_id": "nenek",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 159,
+   "src_term": "おばあさん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-066",
+   "term": "おじいさん",
+   "reading": "おじいさん",
+   "kanji": "おじいさん",
+   "meaning_id": "kakek",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 160,
+   "src_term": "おじいさん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-067",
+   "term": "お<ruby>母<rt>かあ</rt></ruby>さん",
+   "reading": "おかあさん",
+   "kanji": "お母さん",
+   "meaning_id": "ibu",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 161,
+   "src_term": "お母さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-068",
+   "term": "お<ruby>父<rt>とう</rt></ruby>さん",
+   "reading": "おとうさん",
+   "kanji": "お父さん",
+   "meaning_id": "ayah",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 162,
+   "src_term": "お父さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-069",
+   "term": "ご<ruby>両親<rt>りょうしん</rt></ruby>",
+   "reading": "ごりょうしん",
+   "kanji": "ご両親",
+   "meaning_id": "orang tua",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 163,
+   "src_term": "ご両親",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-070",
+   "term": "<ruby>妹<rt>いもうと</rt></ruby>さん",
+   "reading": "いもうとさん",
+   "kanji": "妹さん",
+   "meaning_id": "adik perempuan",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 164,
+   "src_term": "妹さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-071",
+   "term": "<ruby>弟<rt>おとうと</rt></ruby>さん",
+   "reading": "おとうとさん",
+   "kanji": "弟さん",
+   "meaning_id": "adik laki-laki",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 165,
+   "src_term": "弟さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-072",
+   "term": "お<ruby>姉<rt>ねえ</rt></ruby>さん",
+   "reading": "おねえさん",
+   "kanji": "お姉さん",
+   "meaning_id": "kakak perempuan",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 166,
+   "src_term": "お姉さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-073",
+   "term": "お<ruby>兄<rt>にい</rt></ruby>さん",
+   "reading": "おにいさん",
+   "kanji": "お兄さん",
+   "meaning_id": "kakak laki-laki",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 167,
+   "src_term": "お兄さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-074",
+   "term": "ご<ruby>兄弟<rt>きょうだい</rt></ruby>",
+   "reading": "ごきょうだい",
+   "kanji": "ご兄弟",
+   "meaning_id": "saudara",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 168,
+   "src_term": "ご兄弟",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-075",
+   "term": "<ruby>奥<rt>おく</rt></ruby>さん",
+   "reading": "おくさん",
+   "kanji": "奥さん",
+   "meaning_id": "istri",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 169,
+   "src_term": "奥さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-076",
+   "term": "(ご<ruby>主人<rt>しゅじん</rt></ruby>)",
+   "reading": "(ごしゅじん)",
+   "kanji": "(ご主人)",
+   "meaning_id": "suami",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 170,
+   "src_term": "(ご主人)",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-077",
+   "term": "<ruby>田中<rt>たなか</rt></ruby>さん",
+   "reading": "たなかさん",
+   "kanji": "田中さん",
+   "meaning_id": "Saudara Tanaka",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 171,
+   "src_term": "田中さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-078",
+   "term": "ご<ruby>夫婦<rt>ふうふ</rt></ruby>",
+   "reading": "ごふうふ",
+   "kanji": "ご夫婦",
+   "meaning_id": "pasangan suami istri",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 172,
+   "src_term": "ご夫婦",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-079",
+   "term": "<ruby>娘<rt>むすめ</rt></ruby>さん",
+   "reading": "むすめさん",
+   "kanji": "娘さん",
+   "meaning_id": "anak perempuan",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 173,
+   "src_term": "娘さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-080",
+   "term": "<ruby>息子<rt>むすこ</rt></ruby>さん",
+   "reading": "むすこさん",
+   "kanji": "息子さん",
+   "meaning_id": "anak laki-laki",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 174,
+   "src_term": "息子さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L07-081",
+   "term": "お<ruby>子<rt>こ</rt></ruby>さん",
+   "reading": "おこさん",
+   "kanji": "お子さん",
+   "meaning_id": "anak",
+   "hint": "keluarga orang lain",
+   "note": "",
+   "section": "referensi",
+   "table": "田中さんの 家族 — Keluarga Saudara Tanaka",
+   "src_line": 175,
+   "src_term": "お子さん",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 7,
+   "num": 1,
+   "title_md": "Kata Benda (alat/sarana) で Kata Kerja",
+   "title_html": "Kata Benda (alat/sarana) で Kata Kerja",
+   "title_reading": "Kata Benda (alat/sarana) で Kata Kerja",
+   "title_plain": "Kata Benda (alat/sarana) で Kata Kerja",
+   "src_line": 184,
+   "body": [
+    {
+     "text": "Di bagian ini mempelajari partikel で yang menunjukkan sarana dan cara.",
+     "line": 185
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "はしで 食(た)べます。",
+     "lines": [
+      "はしで 食(た)べます。",
+      "Makan dengan sumpit."
+     ],
+     "line": 187,
+     "rest": [
+      "Makan dengan sumpit."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "日本語(にほんご)で レポートを 書(か)きます。",
+     "lines": [
+      "日本語(にほんご)で レポートを 書(か)きます。",
+      "Menulis laporan dalam bahasa Jepang."
+     ],
+     "line": 190,
+     "rest": [
+      "Menulis laporan dalam bahasa Jepang."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 7,
+   "num": 2,
+   "title_md": "\"Kata/Kalimat\" は ～語(ご)で 何(なん)ですか",
+   "title_html": "\"Kata/Kalimat\" は ～<ruby>語<rt>ご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか",
+   "title_reading": "\"Kata/Kalimat\" は ～ごで なんですか",
+   "title_plain": "\"Kata/Kalimat\" は ～語で 何ですか",
+   "src_line": 194,
+   "body": [
+    {
+     "text": "Pertanyaan ini digunakan ketika menanyakan bagaimana cara mengatakan arti kata atau kalimat dalam bahasa lain.",
+     "line": 195
+    }
+   ],
+   "examples": [
+    {
+     "no": "③",
+     "jp_md": "「ありがとう」は 英語(えいご)で 何(なん)ですか。",
+     "lines": [
+      "「ありがとう」は 英語(えいご)で 何(なん)ですか。",
+      "Apa bahasa Inggris dari \"*Arigato*\"?",
+      "……「Thank you」です。",
+      "……\"*Thank you*\"."
+     ],
+     "line": 197,
+     "rest": [
+      "Apa bahasa Inggris dari \"*Arigato*\"?",
+      "……「Thank you」です。",
+      "……\"*Thank you*\"."
+     ]
+    },
+    {
+     "no": "④",
+     "jp_md": "「Thank you」は 日本語(にほんご)で 何(なん)ですか。",
+     "lines": [
+      "「Thank you」は 日本語(にほんご)で 何(なん)ですか。",
+      "Apa bahasa Jepang dari \"*Thank you*\"?",
+      "……「ありがとう」です。",
+      "……\"*Arigato*\"."
+     ],
+     "line": 202,
+     "rest": [
+      "Apa bahasa Jepang dari \"*Thank you*\"?",
+      "……「ありがとう」です。",
+      "……\"*Arigato*\"."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 7,
+   "num": 3,
+   "title_md": "Kata Benda₁ (orang) に Kata Benda₂ を あげます dan lain-lain",
+   "title_html": "Kata Benda₁ (orang) に Kata Benda₂ を あげます dan lain-lain",
+   "title_reading": "Kata Benda₁ (orang) に Kata Benda₂ を あげます dan lain-lain",
+   "title_plain": "Kata Benda₁ (orang) に Kata Benda₂ を あげます dan lain-lain",
+   "src_line": 208,
+   "body": [
+    {
+     "text": "Kata Kerja あげます, かします, おしえます dan lain-lainnya menunjukkan arti yang memberi barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan partikel に.",
+     "line": 209
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "[わたしは] 木村(きむら)さんに 花(はな)を あげました。",
+     "lines": [
+      "[わたしは] 木村(きむら)さんに 花(はな)を あげました。",
+      "Saya memberikan Sdr. Kimura bunga."
+     ],
+     "line": 211,
+     "rest": [
+      "Saya memberikan Sdr. Kimura bunga."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "[わたしは] イーさんに 本(ほん)を 貸(か)しました。",
+     "lines": [
+      "[わたしは] イーさんに 本(ほん)を 貸(か)しました。",
+      "Saya meminjamkan buku kepada Sdr. Lee."
+     ],
+     "line": 214,
+     "rest": [
+      "Saya meminjamkan buku kepada Sdr. Lee."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "[わたしは] 山田(やまだ)さんに 英語(えいご)を 教(おし)えます。",
+     "lines": [
+      "[わたしは] 山田(やまだ)さんに 英語(えいご)を 教(おし)えます。",
+      "Saya mengajar bahasa Inggris kepada Sdr. Yamada."
+     ],
+     "line": 217,
+     "rest": [
+      "Saya mengajar bahasa Inggris kepada Sdr. Yamada."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 7,
+   "num": 4,
+   "title_md": "Kata Benda₁ (orang) に Kata Benda₂ を もらいます dan lain-lain",
+   "title_html": "Kata Benda₁ (orang) に Kata Benda₂ を もらいます dan lain-lain",
+   "title_reading": "Kata Benda₁ (orang) に Kata Benda₂ を もらいます dan lain-lain",
+   "title_plain": "Kata Benda₁ (orang) に Kata Benda₂ を もらいます dan lain-lain",
+   "src_line": 221,
+   "body": [
+    {
+     "text": "Kata Kerja もらいます, かります, ならいます dan lain-lainnya menunjukkan arti yang menerima barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan partikel に.",
+     "line": 222
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑧",
+     "jp_md": "[わたしは] 山田(やまだ)さんに 花(はな)を もらいました。",
+     "lines": [
+      "[わたしは] 山田(やまだ)さんに 花(はな)を もらいました。",
+      "Saya mendapatkan bunga dari Sdr. Yamada."
+     ],
+     "line": 224,
+     "rest": [
+      "Saya mendapatkan bunga dari Sdr. Yamada."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "[わたしは] カリナさんに CDを 借(か)りました。",
+     "lines": [
+      "[わたしは] カリナさんに CDを 借(か)りました。",
+      "Saya meminjam CD dari Karina."
+     ],
+     "line": 227,
+     "rest": [
+      "Saya meminjam CD dari Karina."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "[わたしは] ワンさんに 中国語(ちゅうごくご)を 習(なら)います。",
+     "lines": [
+      "[わたしは] ワンさんに 中国語(ちゅうごくご)を 習(なら)います。",
+      "Saya belajar bahasa Tionghua dari Sdr. Wang."
+     ],
+     "line": 230,
+     "rest": [
+      "Saya belajar bahasa Tionghua dari Sdr. Wang."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "[わたしは] 山田(やまだ)さんから 花(はな)を もらいました。",
+     "lines": [
+      "[わたしは] 山田(やまだ)さんから 花(はな)を もらいました。",
+      "Saya mendapatkan bunga dari Sdr. Yamada."
+     ],
+     "line": 235,
+     "rest": [
+      "Saya mendapatkan bunga dari Sdr. Yamada."
+     ]
+    },
+    {
+     "no": "⑫",
+     "jp_md": "銀行(ぎんこう)から お金(かね)を 借(か)りました。",
+     "lines": [
+      "銀行(ぎんこう)から お金(かね)を 借(か)りました。",
+      "Saya meminjam uang dari bank."
+     ],
+     "line": 238,
+     "rest": [
+      "Saya meminjam uang dari bank."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Untuk pola kalimat ini, partikel から juga dapat digunakan sebagai pengganti partikel に. Terutama jika lawannya bukan orang melainkan organisasi seperti perusahaan atau sekolah, dan sebagainya bukan に yang digunakan, melainkan から.",
+     "line": 233
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 7,
+   "num": 5,
+   "title_md": "もう Kata Kerja ました",
+   "title_html": "もう Kata Kerja ました",
+   "title_reading": "もう Kata Kerja ました",
+   "title_plain": "もう Kata Kerja ました",
+   "src_line": 242,
+   "body": [
+    {
+     "text": "もう mempunyai arti sudah dan digunakan dengan kombinasi Kata Kerja ました. Dalam hal ini, Kata Kerja ました bermaksud bahwa perbuatan telah diselesaikan saat ini.",
+     "line": 243
+    },
+    {
+     "text": "Jawaban untuk pertanyaan mengenai apakah perbuatannya telah diselesaikan atau belum yaitu もう Kata Kerja ましたか adalah jika telah diselesaikan atau jawaban positif はい、もう Kata Kerja ました, sedangkan belum diselesaikan atau jawaban negatif いいえ、Kata Kerjaて いません (Lihat Pel.31), atau いいえ、まだです. いいえ、Kata Kerjaませんでした tidak dapat digunakan sebab mempunyai arti yang tidak dilakukan pada waktu lampau.",
+     "line": 245
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑬",
+     "jp_md": "もう 荷物(にもつ)を 送(おく)りましたか。",
+     "lines": [
+      "もう 荷物(にもつ)を 送(おく)りましたか。",
+      "Apakah barang sudah dikirim?",
+      "……はい、[もう] 送(おく)りました。",
+      "……Ya, sudah dikirim.",
+      "……いいえ、まだ 送(おく)って いません。",
+      "……Belum, belum dikirim. (Pel.31)",
+      "……いいえ、まだです。",
+      "……Belum."
+     ],
+     "line": 247,
+     "rest": [
+      "Apakah barang sudah dikirim?",
+      "……はい、[もう] 送(おく)りました。",
+      "……Ya, sudah dikirim.",
+      "……いいえ、まだ 送(おく)って いません。",
+      "……Belum, belum dikirim. (Pel.31)",
+      "……いいえ、まだです。",
+      "……Belum."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 7,
+   "num": 6,
+   "title_md": "Menghilangkan partikel",
+   "title_html": "Menghilangkan partikel",
+   "title_reading": "Menghilangkan partikel",
+   "title_plain": "Menghilangkan partikel",
+   "src_line": 257,
+   "body": [
+    {
+     "text": "Dalam kalimat percakapan, jika sudah dapat memahami arti dari hubungan sebelum dan sesudahnya maka partikel sering dihilangkan.",
+     "line": 258
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "この スプーン[は]、すてきですね。",
+     "lines": [
+      "この スプーン[は]、すてきですね。",
+      "Sendok ini bagus ya."
+     ],
+     "line": 260,
+     "rest": [
+      "Sendok ini bagus ya."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "コーヒー[を]、もう 一杯(いっぱい) いかがですか。",
+     "lines": [
+      "コーヒー[を]、もう 一杯(いっぱい) いかがですか。",
+      "Bagaimana kopi secangkir lagi? (Pel.8)"
+     ],
+     "line": 263,
+     "rest": [
+      "Bagaimana kopi secangkir lagi? (Pel.8)"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

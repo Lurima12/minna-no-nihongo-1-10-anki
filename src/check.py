@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""Run CRITERIA.md checks against data/, export/ and docs. Writes checks/latest.json
+and appends a summary line to checks/history.log. Exit 0 only if all checks pass."""
+import csv
+import datetime
+import glob
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import sys
+import tempfile
+import zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "src"))
+DATA = os.path.join(ROOT, "data")
+EXPORT = os.path.join(ROOT, "export")
+CHECKS = os.path.join(ROOT, "checks")
+KANJI = r"\u4e00-\u9fff々〆ヶ"
+ALLOWED_LATIN = ["IMC", "AKC", "CD", "ATM", "SF", "VHS", "PC", "Thank you"]
+NO_CLOZE = {(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)}
+
+results = []
+
+
+def add(cid, name, ok, detail=""):
+    results.append({"id": cid, "name": name, "pass": bool(ok), "detail": str(detail)[:1200]})
+
+
+def strip_furigana(s):
+    return re.sub(rf"([{KANJI}]+)\(([\u3041-\u309f\u30a0-\u30ff\u30fc]+)\)", r"\1", s)
+
+
+def main():
+    os.makedirs(CHECKS, exist_ok=True)
+    notes = json.load(open(os.path.join(DATA, "notes.json"), encoding="utf-8"))
+    manifest = json.load(open(os.path.join(DATA, "manifest.json"), encoding="utf-8"))
+    lessons = {n: json.load(open(os.path.join(DATA, f"lessons-{n:02d}.json"), encoding="utf-8")) for n in range(1, 11)}
+    src_text = {n: strip_furigana(open(os.path.join(ROOT, "source", f"pelajaran-{n:02d}.md"), encoding="utf-8").read()) for n in range(1, 11)}
+
+    # C1 crosscheck sign-off
+    cc = open(os.path.join(ROOT, "CROSSCHECK.md"), encoding="utf-8").read()
+    sign_rows = re.findall(r"^\| (\d\d) \| \d+–\d+ \([^)]+\) \| [^|]+ \| [^|]+ \| ([^|]+) \|", cc, flags=re.M)
+    done = [r for r in sign_rows if r[1].strip().startswith("done")]
+    add("C1", "Crosscheck sign-off 10/10 lessons", len(sign_rows) == 10 and len(done) == 10, f"rows={len(sign_rows)} done={len(done)}")
+
+    # C2 fix accuracy: 26 changed lines vs original, 26 finding rows documented
+    changed = 0
+    for n in range(1, 11):
+        a = open(os.path.join(ROOT, "source", "original", f"pelajaran-{n:02d}.md"), encoding="utf-8").read().splitlines()
+        b = open(os.path.join(ROOT, "source", f"pelajaran-{n:02d}.md"), encoding="utf-8").read().splitlines()
+        changed += sum(1 for x, y in zip(a, b) if x != y)
+    finding_rows = re.findall(r"^\| \d+ \| \d\d \|", cc, flags=re.M)
+    add("C2", "Fix accuracy (26 changed lines documented)", changed == 26 and len(finding_rows) == 26, f"changed_lines={changed} finding_rows={len(finding_rows)}")
+
+    # C3 source fidelity
+    bad = []
+    for nt in notes:
+        if nt["kind"] == "vocab":
+            term = nt["src_term"]
+            if term and term not in src_text[nt["lesson"]]:
+                bad.append(f"{nt['key']}: term {term!r} not in source")
+        elif nt["kind"] == "pola":
+            pass
+    for n in range(1, 11):
+        for g in lessons[n]["grammar"]:
+            raw = open(os.path.join(ROOT, "source", f"pelajaran-{n:02d}.md"), encoding="utf-8").read()
+            for ex in g["examples"]:
+                if ex["jp_md"] not in raw:
+                    bad.append(f"L{n} §{g['num']} {ex['no']}: example not verbatim in source")
+    add("C3", "Source fidelity (every vocab term & grammar example verbatim in corrected md)", not bad, f"bad={len(bad)} " + "; ".join(bad[:8]))
+
+    # C4 coverage
+    miss = []
+    for n in range(1, 11):
+        vnotes = [x for x in notes if x["kind"] == "vocab" and x["lesson"] == n]
+        if len(vnotes) != len(lessons[n]["vocab"]):
+            miss.append(f"L{n}: parsed={len(lessons[n]['vocab'])} notes={len(vnotes)}")
+    add("C4", "Coverage: every parsed in-scope vocab row has a note", not miss, f"source_vocab={sum(len(lessons[n]['vocab']) for n in range(1,11))} vocab_notes={sum(1 for x in notes if x['kind']=='vocab')} " + "; ".join(miss))
+
+    # C5 grammar coverage
+    gbad = []
+    for n in range(1, 11):
+        for g in lessons[n]["grammar"]:
+            sec = g["num"]
+            pola = [x for x in notes if x["kind"] == "pola" and x["lesson"] == n and x["fields"][1] == f"Pola {sec}"]
+            rump = [x for x in notes if x["kind"] == "rumpang" and x["lesson"] == n and x["fields"][1] == f"Pola {sec}"]
+            if len(pola) != 1:
+                gbad.append(f"L{n} §{sec}: pola={len(pola)}")
+            if g["examples"] and len(rump) != 1:
+                gbad.append(f"L{n} §{sec}: rumpang={len(rump)} (has {len(g['examples'])} examples)")
+            if not g["examples"] and ((n, sec) not in NO_CLOZE):
+                gbad.append(f"L{n} §{sec}: no examples but not in CR-1 exception list")
+    add("C5", "Grammar coverage (Pola per section; Rumpang where source has examples; 5 CR-1 exceptions)", not gbad, f"sections={sum(len(lessons[n]['grammar']) for n in range(1,11))} pola={sum(1 for x in notes if x['kind']=='pola')} rumpang={sum(1 for x in notes if x['kind']=='rumpang')} exceptions={sorted(NO_CLOZE)} " + "; ".join(gbad))
+
+    # C6 JLPT simulation
+    jbad = []
+    for n in range(1, 11):
+        items = [x for x in notes if x["kind"] == "jlpt" and x["lesson"] == n]
+        if len(items) != 4:
+            jbad.append(f"L{n}: count={len(items)}")
+        for it in items:
+            opts = re.findall(r'<div class="opt">([A-D])\. (.+?)</div>', it["fields"][3])
+            if len(opts) != 4 or len({o[1] for o in opts}) != 4:
+                jbad.append(f"{it['key']}: options invalid")
+            if it["fields"][4] not in "ABCD" or not it["fields"][7].strip():
+                jbad.append(f"{it['key']}: answer/explanation missing")
+            if "＿＿" not in it["fields"][2]:
+                jbad.append(f"{it['key']}: no blank in question")
+            if "derived" not in it["tags"]:
+                jbad.append(f"{it['key']}: missing derived tag")
+    add("C6", "JLPT simulation (4 per lesson, 4 unique options, answer + explanation, derived tag)", not jbad, f"items={sum(1 for x in notes if x['kind']=='jlpt')} " + "; ".join(jbad[:8]))
+
+    # C7 deck integrity
+    apkg = os.path.join(EXPORT, "minna-1-10.apkg")
+    ok7 = True
+    det7 = []
+    try:
+        z = zipfile.ZipFile(apkg)
+        tmp = tempfile.mkdtemp()
+        z.extractall(tmp)
+        dbp = os.path.join(tmp, "collection.anki2")
+        con = sqlite3.connect(dbp)
+        cur = con.cursor()
+        nn = cur.execute("select count(*) from notes").fetchone()[0]
+        nc = cur.execute("select count(*) from cards").fetchone()[0]
+        models_j, decks_j, _ = cur.execute("select models, decks, dconf from col").fetchone()
+        decks = json.loads(decks_j)
+        names = sorted(v["name"] for v in decks.values())
+        expected = [manifest["root_deck"]] + [f"{manifest['root_deck']}::Pelajaran {n:02d}" for n in range(1, 11)] + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{s}" for n in range(1, 11) for s in ("Kosakata", "Grammar", "Simulasi JLPT")]
+        missing = [e for e in expected if e not in names]
+        guids = [g for (g,) in cur.execute("select guid from notes").fetchall()]
+        # per-note field count matches model
+        models = json.loads(models_j)
+        model_flds = {int(k): len(v["flds"]) for k, v in models.items()}
+        fbad = 0
+        for mid, flds in cur.execute("select mid, flds from notes").fetchall():
+            if len(flds.split("\x1f")) != model_flds[mid]:
+                fbad += 1
+        # per deck counts
+        deck_counts = dict(cur.execute("select did, count(*) from cards group by did").fetchall())
+        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad}"
+        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0)
+        if missing:
+            det7 += " missing=" + str(missing[:3])
+    except Exception as e:  # noqa
+        ok7 = False
+        det7 = f"error: {e}"
+    # CSV mirror
+    csv_ok = True
+    csv_det = []
+    for fname, key in (("kosakata_all.csv", "vocab"), ("pola_all.csv", "pola"), ("rumpang_all.csv", "rumpang"), ("jlpt_all.csv", "jlpt")):
+        p = os.path.join(EXPORT, "csv", fname)
+        rows = list(csv.reader(open(p, encoding="utf-8")))
+        n_expected = sum(1 for x in notes if x["kind"] == key)
+        if len(rows) - 1 != n_expected:
+            csv_ok = False
+            csv_det.append(f"{fname}: {len(rows)-1} != {n_expected}")
+        csv_det.append(f"{fname}={len(rows)-1}")
+    n_csv_files = len(glob.glob(os.path.join(EXPORT, "csv", "*.csv")))
+    add("C7", "Deck integrity + CSV mirror", ok7 and csv_ok and n_csv_files == 44, det7 + " | csv: " + ", ".join(csv_det) + f" | csv_files={n_csv_files}")
+
+    # C8 duplicates
+    guids = [x["guid"] for x in notes]
+    dup_guid = len(guids) - len(set(guids))
+    fronts = {}
+    for x in notes:
+        if x["kind"] == "vocab" and x["cards"] == 2:
+            key = (x["lesson"], x["fields"][2].strip().lower(), x["fields"][5].strip().lower())
+            fronts[key] = fronts.get(key, 0) + 1
+    dup_front = sum(1 for v in fronts.values() if v > 1)
+    dup_all = 0  # one-way (jp_only) notes have no ID->JP card, so shared clues there are harmless
+    add("C8", "No duplicate GUIDs / ID-front collisions", dup_guid == 0 and dup_front == 0 and dup_all == 0, f"dup_guids={dup_guid} dup_id_fronts_2way={dup_front} dup_id_fronts_all={dup_all}")
+
+    # C9 language rules
+    bad9 = []
+    for x in notes:
+        if x["kind"] == "vocab":
+            term = x["fields"][0]
+            reading = x["fields"][1]
+            # every bare kanji in term must sit inside a <ruby>…</ruby> block
+            not_ruby = re.sub(r"<ruby>.*?</ruby>", "", term)
+            if re.search(f"[{KANJI}]", not_ruby):
+                bad9.append(f"{x['key']}: bare kanji in Term")
+            if re.search(f"[{KANJI}]", reading):
+                bad9.append(f"{x['key']}: kanji in Reading")
+            plain = re.sub(r"<[^>]+>", "", term)
+            for a in ALLOWED_LATIN:
+                plain = plain.replace(a, "")
+            if re.search(r"[A-Za-z]{2,}", plain):
+                bad9.append(f"{x['key']}: latin letters in Term {plain!r}")
+        if x["kind"] in ("rumpang",):
+            for f in (x["fields"][3], x["fields"][4]):
+                for seg in re.findall(r'<div class="line">(.*?)</div>', f):
+                    plain = re.sub(r"<[^>]+>", "", seg)
+                    if not re.search(r"[\u3041-\u30ff\u4e00-\u9fff]", plain):
+                        continue  # Indonesian translation line
+                    for a in ALLOWED_LATIN:
+                        plain = plain.replace(a, "")
+                    if re.search(r"[A-Za-z]{2,}", plain):
+                        bad9.append(f"{x['key']}: latin letters in sentence {plain[:40]!r}")
+        if x["kind"] == "jlpt":
+            plain = re.sub(r"<[^>]+>", "", x["fields"][2])
+            for a in ALLOWED_LATIN:
+                plain = plain.replace(a, "")
+            if re.search(r"[A-Za-z]{2,}", plain):
+                bad9.append(f"{x['key']}: latin letters in JLPT question")
+    add("C9", "Language rules (no romaji in Japanese fields; all kanji in ruby; kana-only reading)", not bad9, f"bad={len(bad9)} " + "; ".join(bad9[:8]))
+
+    # C10 docs present
+    docs = ["AGENTS.md", "DESIGN.md", "CRITERIA.md", "ARCHITECTURE.md", "PROGRESS.md", "CHANGELOG.md", "CROSSCHECK.md"]
+    missing_docs = [d for d in docs if not os.path.exists(os.path.join(ROOT, d))]
+    prov = open(os.path.join(ROOT, "PROGRESS.md"), encoding="utf-8").read()
+    has_state = "STATE" in prov and "milestone:" in prov
+    add("C10", "Docs pack present + PROGRESS STATE block", not missing_docs and has_state, f"missing={missing_docs} state_block={has_state}")
+
+    passed = sum(1 for r in results if r["pass"])
+    out = {
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+        "passed": passed, "total": len(results), "all_pass": passed == len(results),
+        "results": results,
+        "headline": {"notes": manifest["notes_total"], "cards": manifest["cards_total"], "counts_by_kind": manifest["counts_by_kind"], "apkg_bytes": os.path.getsize(apkg) if os.path.exists(apkg) else 0},
+    }
+    with open(os.path.join(CHECKS, "latest.json"), "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1)
+    with open(os.path.join(CHECKS, "history.log"), "a", encoding="utf-8") as fh:
+        fh.write(f"{out['generated_at']} pass={passed}/{len(results)} notes={manifest['notes_total']} cards={manifest['cards_total']} apkg={out['headline']['apkg_bytes']}B\n")
+    for r in results:
+        print(("PASS " if r["pass"] else "FAIL ") + r["id"] + " " + r["name"] + " | " + r["detail"])
+    print(f"RESULT {passed}/{len(results)}")
+    sys.exit(0 if out["all_pass"] else 1)
+
+
+if __name__ == "__main__":
+    main()

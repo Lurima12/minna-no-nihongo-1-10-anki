@@ -1,0 +1,1530 @@
+{
+ "lesson": 5,
+ "header": "<p align=\"right\"><sub>Hal. cetak 34-39 · Hal. PDF 56-61</sub></p>",
+ "vocab": [
+  {
+   "id": "L05-001",
+   "term": "<ruby>行<rt>い</rt></ruby>きます",
+   "reading": "いきます",
+   "kanji": "行きます",
+   "meaning_id": "pergi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "行きます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-002",
+   "term": "<ruby>来<rt>き</rt></ruby>ます",
+   "reading": "きます",
+   "kanji": "来ます",
+   "meaning_id": "datang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "来ます",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-003",
+   "term": "<ruby>帰<rt>かえ</rt></ruby>ります",
+   "reading": "かえります",
+   "kanji": "帰ります",
+   "meaning_id": "pulang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "帰ります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-004",
+   "term": "<ruby>学校<rt>がっこう</rt></ruby>",
+   "reading": "がっこう",
+   "kanji": "学校",
+   "meaning_id": "sekolah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "学校",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-005",
+   "term": "スーパー",
+   "reading": "スーパー",
+   "kanji": "",
+   "meaning_id": "pasar swalayan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "スーパー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-006",
+   "term": "<ruby>駅<rt>えき</rt></ruby>",
+   "reading": "えき",
+   "kanji": "駅",
+   "meaning_id": "stasiun",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "駅",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-007",
+   "term": "<ruby>飛行機<rt>ひこうき</rt></ruby>",
+   "reading": "ひこうき",
+   "kanji": "飛行機",
+   "meaning_id": "pesawat terbang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "飛行機",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-008",
+   "term": "<ruby>船<rt>ふね</rt></ruby>",
+   "reading": "ふね",
+   "kanji": "船",
+   "meaning_id": "kapal laut",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "船",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-009",
+   "term": "<ruby>電車<rt>でんしゃ</rt></ruby>",
+   "reading": "でんしゃ",
+   "kanji": "電車",
+   "meaning_id": "kereta rel listrik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "電車",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-010",
+   "term": "<ruby>地下鉄<rt>ちかてつ</rt></ruby>",
+   "reading": "ちかてつ",
+   "kanji": "地下鉄",
+   "meaning_id": "kereta bawah tanah",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "地下鉄",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-011",
+   "term": "<ruby>新幹線<rt>しんかんせん</rt></ruby>",
+   "reading": "しんかんせん",
+   "kanji": "新幹線",
+   "meaning_id": "*Shinkansen*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "新幹線",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-012",
+   "term": "バス",
+   "reading": "バス",
+   "kanji": "",
+   "meaning_id": "bus",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "バス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-013",
+   "term": "タクシー",
+   "reading": "タクシー",
+   "kanji": "",
+   "meaning_id": "taksi",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "タクシー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-014",
+   "term": "<ruby>自転車<rt>じてんしゃ</rt></ruby>",
+   "reading": "じてんしゃ",
+   "kanji": "自転車",
+   "meaning_id": "sepeda",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "自転車",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-015",
+   "term": "<ruby>歩<rt>ある</rt></ruby>いて",
+   "reading": "あるいて",
+   "kanji": "歩いて",
+   "meaning_id": "dengan berjalan kaki",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "歩いて",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-016",
+   "term": "<ruby>人<rt>ひと</rt></ruby>",
+   "reading": "ひと",
+   "kanji": "人",
+   "meaning_id": "orang",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-017",
+   "term": "<ruby>友達<rt>ともだち</rt></ruby>",
+   "reading": "ともだち",
+   "kanji": "友達",
+   "meaning_id": "teman",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "友達",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-018",
+   "term": "<ruby>彼<rt>かれ</rt></ruby>",
+   "reading": "かれ",
+   "kanji": "彼",
+   "meaning_id": "dia, ia (laki-laki)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "彼",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-019",
+   "term": "<ruby>彼女<rt>かのじょ</rt></ruby>",
+   "reading": "かのじょ",
+   "kanji": "彼女",
+   "meaning_id": "dia, ia (perempuan)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "彼女",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-020",
+   "term": "<ruby>家族<rt>かぞく</rt></ruby>",
+   "reading": "かぞく",
+   "kanji": "家族",
+   "meaning_id": "keluarga",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "家族",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-021",
+   "term": "<ruby>一人<rt>ひとり</rt></ruby>で",
+   "reading": "ひとりで",
+   "kanji": "一人で",
+   "meaning_id": "sendirian, dengan sendiri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "一人で",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-022",
+   "term": "<ruby>先週<rt>せんしゅう</rt></ruby>",
+   "reading": "せんしゅう",
+   "kanji": "先週",
+   "meaning_id": "minggu lalu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "先週",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-023",
+   "term": "<ruby>今週<rt>こんしゅう</rt></ruby>",
+   "reading": "こんしゅう",
+   "kanji": "今週",
+   "meaning_id": "minggu ini",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "今週",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-024",
+   "term": "<ruby>来週<rt>らいしゅう</rt></ruby>",
+   "reading": "らいしゅう",
+   "kanji": "来週",
+   "meaning_id": "minggu depan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "来週",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-025",
+   "term": "<ruby>先月<rt>せんげつ</rt></ruby>",
+   "reading": "せんげつ",
+   "kanji": "先月",
+   "meaning_id": "bulan lalu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "先月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-026",
+   "term": "<ruby>今月<rt>こんげつ</rt></ruby>",
+   "reading": "こんげつ",
+   "kanji": "今月",
+   "meaning_id": "bulan ini",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "今月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-027",
+   "term": "<ruby>来月<rt>らいげつ</rt></ruby>",
+   "reading": "らいげつ",
+   "kanji": "来月",
+   "meaning_id": "bulan depan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "来月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-028",
+   "term": "<ruby>去年<rt>きょねん</rt></ruby>",
+   "reading": "きょねん",
+   "kanji": "去年",
+   "meaning_id": "tahun lalu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "去年",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-029",
+   "term": "ことし",
+   "reading": "ことし",
+   "kanji": "",
+   "meaning_id": "tahun ini",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "ことし",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-030",
+   "term": "<ruby>来年<rt>らいねん</rt></ruby>",
+   "reading": "らいねん",
+   "kanji": "来年",
+   "meaning_id": "tahun depan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "来年",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-031",
+   "term": "―<ruby>年<rt>ねん</rt></ruby>",
+   "reading": "―ねん",
+   "kanji": "―年",
+   "meaning_id": "tahun ―",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "―年",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-032",
+   "term": "<ruby>何年<rt>なんねん</rt></ruby>",
+   "reading": "なんねん",
+   "kanji": "何年",
+   "meaning_id": "tahun berapa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "何年",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-033",
+   "term": "―<ruby>月<rt>がつ</rt></ruby>",
+   "reading": "―がつ",
+   "kanji": "―月",
+   "meaning_id": "bulan ―",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "―月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-034",
+   "term": "<ruby>何月<rt>なんがつ</rt></ruby>",
+   "reading": "なんがつ",
+   "kanji": "何月",
+   "meaning_id": "bulan apa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "何月",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-035",
+   "term": "1<ruby>日<rt>ついたち</rt></ruby>",
+   "reading": "ついたち",
+   "kanji": "1日",
+   "meaning_id": "tanggal satu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "1日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-036",
+   "term": "2<ruby>日<rt>ふつか</rt></ruby>",
+   "reading": "ふつか",
+   "kanji": "2日",
+   "meaning_id": "tanggal dua, dua hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "2日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-037",
+   "term": "3<ruby>日<rt>みっか</rt></ruby>",
+   "reading": "みっか",
+   "kanji": "3日",
+   "meaning_id": "tanggal tiga, tiga hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "3日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-038",
+   "term": "4<ruby>日<rt>よっか</rt></ruby>",
+   "reading": "よっか",
+   "kanji": "4日",
+   "meaning_id": "tanggal empat, empat hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "4日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-039",
+   "term": "5<ruby>日<rt>いつか</rt></ruby>",
+   "reading": "いつか",
+   "kanji": "5日",
+   "meaning_id": "tanggal lima, lima hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "5日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-040",
+   "term": "6<ruby>日<rt>むいか</rt></ruby>",
+   "reading": "むいか",
+   "kanji": "6日",
+   "meaning_id": "tanggal enam, enam hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "6日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-041",
+   "term": "7<ruby>日<rt>なのか</rt></ruby>",
+   "reading": "なのか",
+   "kanji": "7日",
+   "meaning_id": "tanggal tujuh, tujuh hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "7日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-042",
+   "term": "8<ruby>日<rt>ようか</rt></ruby>",
+   "reading": "ようか",
+   "kanji": "8日",
+   "meaning_id": "tanggal delapan, delapan hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "8日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-043",
+   "term": "9<ruby>日<rt>ここのか</rt></ruby>",
+   "reading": "ここのか",
+   "kanji": "9日",
+   "meaning_id": "tanggal sembilan, sembilan hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "9日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-044",
+   "term": "10<ruby>日<rt>とおか</rt></ruby>",
+   "reading": "とおか",
+   "kanji": "10日",
+   "meaning_id": "tanggal sepuluh, sepuluh hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "10日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-045",
+   "term": "14<ruby>日<rt>じゅうよっか</rt></ruby>",
+   "reading": "じゅうよっか",
+   "kanji": "14日",
+   "meaning_id": "tanggal empat belas, empat belas hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 55,
+   "src_term": "14日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-046",
+   "term": "20<ruby>日<rt>はつか</rt></ruby>",
+   "reading": "はつか",
+   "kanji": "20日",
+   "meaning_id": "tanggal dua puluh, dua puluh hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 56,
+   "src_term": "20日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-047",
+   "term": "24<ruby>日<rt>にじゅうよっか</rt></ruby>",
+   "reading": "にじゅうよっか",
+   "kanji": "24日",
+   "meaning_id": "tanggal dua puluh empat, dua puluh empat hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 57,
+   "src_term": "24日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-048",
+   "term": "―<ruby>日<rt>にち</rt></ruby>",
+   "reading": "―にち",
+   "kanji": "―日",
+   "meaning_id": "tanggal ―, ― hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 58,
+   "src_term": "―日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-049",
+   "term": "<ruby>何日<rt>なんにち</rt></ruby>",
+   "reading": "なんにち",
+   "kanji": "何日",
+   "meaning_id": "tanggal berapa, berapa hari",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 59,
+   "src_term": "何日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-050",
+   "term": "いつ",
+   "reading": "いつ",
+   "kanji": "",
+   "meaning_id": "kapan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 60,
+   "src_term": "いつ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-051",
+   "term": "<ruby>誕生日<rt>たんじょうび</rt></ruby>",
+   "reading": "たんじょうび",
+   "kanji": "誕生日",
+   "meaning_id": "hari ulang tahun",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 61,
+   "src_term": "誕生日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-052",
+   "term": "そうですね。",
+   "reading": "そうですね。",
+   "kanji": "",
+   "meaning_id": "Ya, betul./Ya, begitulah.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 67,
+   "src_term": "そうですね。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-053",
+   "term": "[どうも] ありがとう ございました。",
+   "reading": "[どうも] ありがとう ございました。",
+   "kanji": "",
+   "meaning_id": "Terima kasih [banyak].",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 73,
+   "src_term": "[どうも] ありがとう ございました。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-054",
+   "term": "どう いたしまして。",
+   "reading": "どう いたしまして。",
+   "kanji": "",
+   "meaning_id": "Sama-sama.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 74,
+   "src_term": "どう いたしまして。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-055",
+   "term": "―<ruby>番線<rt>ばんせん</rt></ruby>",
+   "reading": "―ばんせん",
+   "kanji": "",
+   "meaning_id": "peron nomor ―",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 75,
+   "src_term": "―番線",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-056",
+   "term": "<ruby>次<rt>つぎ</rt></ruby>の",
+   "reading": "つぎの",
+   "kanji": "",
+   "meaning_id": "yang berikutnya",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 76,
+   "src_term": "次の",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-057",
+   "term": "<ruby>普通<rt>ふつう</rt></ruby>",
+   "reading": "ふつう",
+   "kanji": "",
+   "meaning_id": "biasa",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 77,
+   "src_term": "普通",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-058",
+   "term": "<ruby>急行<rt>きゅうこう</rt></ruby>",
+   "reading": "きゅうこう",
+   "kanji": "",
+   "meaning_id": "ekspres",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 78,
+   "src_term": "急行*",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-059",
+   "term": "<ruby>特急<rt>とっきゅう</rt></ruby>",
+   "reading": "とっきゅう",
+   "kanji": "",
+   "meaning_id": "super ekspres",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 79,
+   "src_term": "特急*",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-060",
+   "term": "<ruby>甲子園<rt>こうしえん</rt></ruby>",
+   "reading": "こうしえん",
+   "kanji": "",
+   "meaning_id": "nama kota yang terletak di dekat Osaka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 85,
+   "src_term": "甲子園",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-061",
+   "term": "<ruby>大阪城<rt>おおさかじょう</rt></ruby>",
+   "reading": "おおさかじょう",
+   "kanji": "",
+   "meaning_id": "nama benteng kuno terkenal di Osaka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "会話",
+   "src_line": 86,
+   "src_term": "大阪城",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-062",
+   "term": "<ruby>元日<rt>がんじつ</rt></ruby>",
+   "reading": "がんじつ",
+   "kanji": "元日",
+   "meaning_id": "Tahun Baru",
+   "hint": "",
+   "note": "Tanggal: 1<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 142,
+   "src_term": "元日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-063",
+   "term": "<ruby>成人<rt>せいじん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "せいじんのひ",
+   "kanji": "成人の日",
+   "meaning_id": "Hari Perayaan Menjadi Dewasa (20 tahun)",
+   "hint": "",
+   "note": "Tanggal: 1<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>2<ruby>月曜日<rt>げつようび</rt></ruby>**",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 143,
+   "src_term": "成人の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-064",
+   "term": "<ruby>建国記念<rt>けんこくきねん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "けんこくきねんのひ",
+   "kanji": "建国記念の日",
+   "meaning_id": "Hari Pembangunan Nasional",
+   "hint": "",
+   "note": "Tanggal: 2<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 144,
+   "src_term": "建国記念の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-065",
+   "term": "<ruby>天皇誕生日<rt>てんのうたんじょうび</rt></ruby>",
+   "reading": "てんのうたんじょうび",
+   "kanji": "天皇誕生日",
+   "meaning_id": "Hari Ulang Tahun Kaisar",
+   "hint": "",
+   "note": "Tanggal: 2<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 145,
+   "src_term": "天皇誕生日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-066",
+   "term": "<ruby>春分<rt>しゅんぶん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "しゅんぶんのひ",
+   "kanji": "春分の日",
+   "meaning_id": "Hari Equinox pada Musim Semi",
+   "hint": "",
+   "note": "Tanggal: 3<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>はつか</rt></ruby>*",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 146,
+   "src_term": "春分の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-067",
+   "term": "<ruby>昭和<rt>しょうわ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "しょうわのひ",
+   "kanji": "昭和の日",
+   "meaning_id": "Hari Showa",
+   "hint": "",
+   "note": "Tanggal: 4<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 147,
+   "src_term": "昭和の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-068",
+   "term": "<ruby>憲法記念日<rt>けんぽうきねんび</rt></ruby>",
+   "reading": "けんぽうきねんび",
+   "kanji": "憲法記念日",
+   "meaning_id": "Hari Peringatan Konstitusi",
+   "hint": "",
+   "note": "Tanggal: 5<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 148,
+   "src_term": "憲法記念日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-069",
+   "term": "みどりの<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "みどりのひ",
+   "kanji": "みどりの日",
+   "meaning_id": "Hari Penghijauan",
+   "hint": "",
+   "note": "Tanggal: 5<ruby>月<rt>がつ</rt></ruby>4<ruby>日<rt>よっか</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 149,
+   "src_term": "みどりの日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-070",
+   "term": "こどもの<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "こどものひ",
+   "kanji": "こどもの日",
+   "meaning_id": "Hari Anak",
+   "hint": "",
+   "note": "Tanggal: 5<ruby>月<rt>がつ</rt></ruby>5<ruby>日<rt>いつか</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 150,
+   "src_term": "こどもの日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-071",
+   "term": "<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "うみのひ",
+   "kanji": "海の日",
+   "meaning_id": "Hari Bahari",
+   "hint": "",
+   "note": "Tanggal: 7<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>3<ruby>月曜日<rt>げつようび</rt></ruby>***",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 151,
+   "src_term": "海の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-072",
+   "term": "<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "やまのひ",
+   "kanji": "山の日",
+   "meaning_id": "Hari Gunung",
+   "hint": "",
+   "note": "Tanggal: 8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 152,
+   "src_term": "山の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-073",
+   "term": "<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "けいろうのひ",
+   "kanji": "敬老の日",
+   "meaning_id": "Hari Hormat Kepada Orang Tua",
+   "hint": "",
+   "note": "Tanggal: 9<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>3<ruby>月曜日<rt>げつようび</rt></ruby>***",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 153,
+   "src_term": "敬老の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-074",
+   "term": "<ruby>秋分<rt>しゅうぶん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "しゅうぶんのひ",
+   "kanji": "秋分の日",
+   "meaning_id": "Hari Equinox pada Musim Gugur",
+   "hint": "",
+   "note": "Tanggal: 9<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>*",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 154,
+   "src_term": "秋分の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-075",
+   "term": "スポーツの<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "スポーツのひ",
+   "kanji": "スポーツの日",
+   "meaning_id": "Hari Olahraga",
+   "hint": "",
+   "note": "Tanggal: 10<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>2<ruby>月曜日<rt>げつようび</rt></ruby>**",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 155,
+   "src_term": "スポーツの日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-076",
+   "term": "<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "ぶんかのひ",
+   "kanji": "文化の日",
+   "meaning_id": "Hari Kebudayaan",
+   "hint": "",
+   "note": "Tanggal: 11<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 156,
+   "src_term": "文化の日",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L05-077",
+   "term": "<ruby>勤労感謝<rt>きんろうかんしゃ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+   "reading": "きんろうかんしゃのひ",
+   "kanji": "勤労感謝の日",
+   "meaning_id": "Hari Bersyukur untuk Pekerjaan",
+   "hint": "",
+   "note": "Tanggal: 11<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>",
+   "section": "referensi",
+   "table": "hari-libur",
+   "src_line": 157,
+   "src_term": "勤労感謝の日",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 5,
+   "num": 1,
+   "title_md": "Kata Benda (tempat) へ 行(い)きます／来(き)ます／帰(かえ)ります",
+   "title_html": "Kata Benda (tempat) へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "title_reading": "Kata Benda (tempat) へ いきます／きます／かえります",
+   "title_plain": "Kata Benda (tempat) へ 行きます／来ます／帰ります",
+   "src_line": 174,
+   "body": [
+    {
+     "text": "Jika menunjukkan pindah, arah pindahnya dinyatakan dengan membubuhkan partikel へ.",
+     "line": 175
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "京都(きょうと)へ 行(い)きます。",
+     "lines": [
+      "京都(きょうと)へ 行(い)きます。",
+      "Pergi ke Kyoto."
+     ],
+     "line": 177,
+     "rest": [
+      "Pergi ke Kyoto."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "日本(にほん)へ 来(き)ました。",
+     "lines": [
+      "日本(にほん)へ 来(き)ました。",
+      "Datang ke Jepang."
+     ],
+     "line": 180,
+     "rest": [
+      "Datang ke Jepang."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "うちへ 帰(かえ)ります。",
+     "lines": [
+      "うちへ 帰(かえ)ります。",
+      "Pulang ke rumah."
+     ],
+     "line": 183,
+     "rest": [
+      "Pulang ke rumah."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] Partikel へ diucapkan え.",
+     "line": 186
+    }
+   ],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 2,
+   "title_md": "どこ[へ]も 行(い)きません／行(い)きませんでした",
+   "title_html": "どこ[へ]も <ruby>行<rt>い</rt></ruby>きません／<ruby>行<rt>い</rt></ruby>きませんでした",
+   "title_reading": "どこ[へ]も いきません／いきませんでした",
+   "title_plain": "どこ[へ]も 行きません／行きませんでした",
+   "src_line": 189,
+   "body": [
+    {
+     "text": "Apabila ingin menyangkal hal yang ditanyakan oleh Kata Tanya secara total, pembentukan Kata Kerja negatif dengan membubuhkan partikel も pada Kata Tanya.",
+     "line": 190
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "どこ[へ]も 行(い)きません。",
+     "lines": [
+      "どこ[へ]も 行(い)きません。",
+      "Tidak pergi ke mana-mana."
+     ],
+     "line": 192,
+     "rest": [
+      "Tidak pergi ke mana-mana."
+     ]
+    },
+    {
+     "no": "⑤",
+     "jp_md": "何(なに)も 食(た)べません。",
+     "lines": [
+      "何(なに)も 食(た)べません。",
+      "Tidak makan apa-apa."
+     ],
+     "line": 195,
+     "rest": [
+      "Tidak makan apa-apa."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "だれも 来(き)ませんでした。",
+     "lines": [
+      "だれも 来(き)ませんでした。",
+      "Tidak datang siapa-siapa."
+     ],
+     "line": 198,
+     "rest": [
+      "Tidak datang siapa-siapa."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 3,
+   "title_md": "Kata Benda (kendaraan) で 行(い)きます／来(き)ます／帰(かえ)ります",
+   "title_html": "Kata Benda (kendaraan) で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
+   "title_reading": "Kata Benda (kendaraan) で いきます／きます／かえります",
+   "title_plain": "Kata Benda (kendaraan) で 行きます／来ます／帰ります",
+   "src_line": 202,
+   "body": [
+    {
+     "text": "Partikel で menunjukkan sarana dan cara. Yang dimaksud di bagian ini yang diikuti Kata Benda yang menunjukkan kendaraan adalah menunjukkan sarana transportasi.",
+     "line": 203
+    },
+    {
+     "text": "Jika pergi dengan jalan kaki digunakan あるいて, tetapi tidak dibubuhkan partikel で.",
+     "line": 211
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑦",
+     "jp_md": "電車(でんしゃ)で 行(い)きます。",
+     "lines": [
+      "電車(でんしゃ)で 行(い)きます。",
+      "Pergi dengan kereta rel listrik."
+     ],
+     "line": 205,
+     "rest": [
+      "Pergi dengan kereta rel listrik."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "タクシーで 来(き)ました。",
+     "lines": [
+      "タクシーで 来(き)ました。",
+      "Datang dengan taksi."
+     ],
+     "line": 208,
+     "rest": [
+      "Datang dengan taksi."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "駅(えき)から 歩(ある)いて 帰(かえ)りました。",
+     "lines": [
+      "駅(えき)から 歩(ある)いて 帰(かえ)りました。",
+      "Pulang dengan jalan kaki dari stasiun."
+     ],
+     "line": 213,
+     "rest": [
+      "Pulang dengan jalan kaki dari stasiun."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 4,
+   "title_md": "Kata Benda (orang/hewan) と Kata Kerja",
+   "title_html": "Kata Benda (orang/hewan) と Kata Kerja",
+   "title_reading": "Kata Benda (orang/hewan) と Kata Kerja",
+   "title_plain": "Kata Benda (orang/hewan) と Kata Kerja",
+   "src_line": 217,
+   "body": [
+    {
+     "text": "Jika melakukan sesuatu bersama orang (hewan) maka ditunjukkan dengan membubuhkan partikel と.",
+     "line": 218
+    },
+    {
+     "text": "Jika melakukan suatu aksi sendiri digunakan ひとりで. Dalam hal ini tidak menggunakan partikel と.",
+     "line": 223
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑩",
+     "jp_md": "家族(かぞく)と 日本(にほん)へ 来(き)ました。",
+     "lines": [
+      "家族(かぞく)と 日本(にほん)へ 来(き)ました。",
+      "Datang ke Jepang bersama dengan keluarga."
+     ],
+     "line": 220,
+     "rest": [
+      "Datang ke Jepang bersama dengan keluarga."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "一人(ひとり)で 東京(とうきょう)へ 行(い)きます。",
+     "lines": [
+      "一人(ひとり)で 東京(とうきょう)へ 行(い)きます。",
+      "Pergi ke Tokyo sendirian."
+     ],
+     "line": 225,
+     "rest": [
+      "Pergi ke Tokyo sendirian."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 5,
+   "title_md": "いつ",
+   "title_html": "いつ",
+   "title_reading": "いつ",
+   "title_plain": "いつ",
+   "src_line": 229,
+   "body": [
+    {
+     "text": "Untuk menanyakan waktu, selain digunakan Kata Tanya なん digunakan Kata Tanya いつ sebagaimana halnya seperti なんじ, なんようび, なんがつ, なんにち. Kata いつ tidak dapat dibubuhkan partikel に.",
+     "line": 230
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "いつ 日本(にほん)へ 来(き)ましたか。",
+     "lines": [
+      "いつ 日本(にほん)へ 来(き)ましたか。",
+      "Kapan datang ke Jepang?",
+      "……3月(がつ)25日(にち)に 来(き)ました。",
+      "……Datang pada tanggal 25 Maret."
+     ],
+     "line": 232,
+     "rest": [
+      "Kapan datang ke Jepang?",
+      "……3月(がつ)25日(にち)に 来(き)ました。",
+      "……Datang pada tanggal 25 Maret."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "いつ 広島(ひろしま)へ 行(い)きますか。",
+     "lines": [
+      "いつ 広島(ひろしま)へ 行(い)きますか。",
+      "Kapan pergi ke Hiroshima?",
+      "……来週(らいしゅう) 行(い)きます。",
+      "……Pergi minggu depan."
+     ],
+     "line": 237,
+     "rest": [
+      "Kapan pergi ke Hiroshima?",
+      "……来週(らいしゅう) 行(い)きます。",
+      "……Pergi minggu depan."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 6,
+   "title_md": "～よ",
+   "title_html": "～よ",
+   "title_reading": "～よ",
+   "title_plain": "～よ",
+   "src_line": 243,
+   "body": [
+    {
+     "text": "Partikel よ dibubuhkan pada akhir kalimat dan digunakan untuk memberitahukan suatu hal yang belum diketahui oleh lawan bicara, atau menyampaikan tanggapan dan pendapat si pembicara kepada lawan bicaranya.",
+     "line": 244
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "この 電車(でんしゃ)は 甲子園(こうしえん)へ 行(い)きますか。",
+     "lines": [
+      "この 電車(でんしゃ)は 甲子園(こうしえん)へ 行(い)きますか。",
+      "……いいえ、行(い)きません。次(つぎ)の「普通(ふつう)」ですよ。",
+      "Apakah kereta rel listrik ini menuju Koshien?",
+      "……Tidak, tidak pergi. Yang \"Biasa\" berikutnya."
+     ],
+     "line": 246,
+     "rest": [
+      "……いいえ、行(い)きません。次(つぎ)の「普通(ふつう)」ですよ。",
+      "Apakah kereta rel listrik ini menuju Koshien?",
+      "……Tidak, tidak pergi. Yang \"Biasa\" berikutnya."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "北海道(ほっかいどう)に 馬(うま)が たくさん いますよ。",
+     "lines": [
+      "北海道(ほっかいどう)に 馬(うま)が たくさん いますよ。",
+      "Di Hokkaido ada banyak kuda. (Pel.18)"
+     ],
+     "line": 251,
+     "rest": [
+      "Di Hokkaido ada banyak kuda. (Pel.18)"
+     ]
+    },
+    {
+     "no": "⑯",
+     "jp_md": "マリアさん、この アイスクリーム、おいしいですよ。",
+     "lines": [
+      "マリアさん、この アイスクリーム、おいしいですよ。",
+      "Ibu Maria, es krim ini enak. (Pel.19)"
+     ],
+     "line": 254,
+     "rest": [
+      "Ibu Maria, es krim ini enak. (Pel.19)"
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 5,
+   "num": 7,
+   "title_md": "そうですね",
+   "title_html": "そうですね",
+   "title_reading": "そうですね",
+   "title_plain": "そうですね",
+   "src_line": 258,
+   "body": [
+    {
+     "text": "そうですね digunakan jika menyetujui atau sependapat dengan hal yang dikatakan oleh lawan bicara. Adapun ungkapan mirip (Lihat Pel.2-8) yaitu そうですか, tetapi そうですか adalah ekspresi ketika mendapat informasi baru yang belum diketahui si pembicara kemudian memahaminya sedangkan そうですね digunakan untuk menunjukkan bahwa si pembicara berpikir hal yang sama, menyetujui hal yang telah dikenal, atau sependapat.",
+     "line": 259
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑰",
+     "jp_md": "あしたは 日曜日(にちようび)ですね。",
+     "lines": [
+      "あしたは 日曜日(にちようび)ですね。",
+      "Besok hari Minggu, ya.",
+      "……あ、そうですね。",
+      "……O, ya betul."
+     ],
+     "line": 261,
+     "rest": [
+      "Besok hari Minggu, ya.",
+      "……あ、そうですね。",
+      "……O, ya betul."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}

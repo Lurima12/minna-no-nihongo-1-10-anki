@@ -1,0 +1,1613 @@
+{
+ "lesson": 9,
+ "header": "<p align=\"right\"><sub>Hal. cetak 58-63 · Hal. PDF 80-85</sub></p>",
+ "vocab": [
+  {
+   "id": "L09-001",
+   "term": "わかります",
+   "reading": "わかります",
+   "kanji": "",
+   "meaning_id": "mengerti",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 11,
+   "src_term": "わかります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-002",
+   "term": "あります",
+   "reading": "あります",
+   "kanji": "",
+   "meaning_id": "ada, mempunyai",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 12,
+   "src_term": "あります",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-003",
+   "term": "<ruby>好<rt>す</rt></ruby>き[な]",
+   "reading": "すき[な]",
+   "kanji": "好き[な]",
+   "meaning_id": "suka, gemar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 13,
+   "src_term": "好き[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-004",
+   "term": "<ruby>嫌<rt>きら</rt></ruby>い[な]",
+   "reading": "きらい[な]",
+   "kanji": "嫌い[な]",
+   "meaning_id": "tidak suka",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 14,
+   "src_term": "嫌い[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-005",
+   "term": "<ruby>上手<rt>じょうず</rt></ruby>[な]",
+   "reading": "じょうず[な]",
+   "kanji": "上手[な]",
+   "meaning_id": "pandai, pintar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 15,
+   "src_term": "上手[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-006",
+   "term": "<ruby>下手<rt>へた</rt></ruby>[な]",
+   "reading": "へた[な]",
+   "kanji": "下手[な]",
+   "meaning_id": "tidak pandai, tidak pintar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 16,
+   "src_term": "下手[な]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-007",
+   "term": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>",
+   "reading": "のみもの",
+   "kanji": "飲み物",
+   "meaning_id": "minuman",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 17,
+   "src_term": "飲み物",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-008",
+   "term": "<ruby>料理<rt>りょうり</rt></ruby>",
+   "reading": "りょうり",
+   "kanji": "料理",
+   "meaning_id": "masakan (～を します: memasak)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 18,
+   "src_term": "料理",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-009",
+   "term": "スポーツ",
+   "reading": "スポーツ",
+   "kanji": "",
+   "meaning_id": "olahraga (～を します: berolahraga)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 19,
+   "src_term": "スポーツ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-010",
+   "term": "<ruby>野球<rt>やきゅう</rt></ruby>",
+   "reading": "やきゅう",
+   "kanji": "野球",
+   "meaning_id": "*baseball* (～を します: bermain *baseball*)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 20,
+   "src_term": "野球",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-011",
+   "term": "ダンス",
+   "reading": "ダンス",
+   "kanji": "",
+   "meaning_id": "dansa (～を します: berdansa)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 21,
+   "src_term": "ダンス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-012",
+   "term": "<ruby>旅行<rt>りょこう</rt></ruby>",
+   "reading": "りょこう",
+   "kanji": "旅行",
+   "meaning_id": "tamasya (～を します: melakukan perjalanan)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 22,
+   "src_term": "旅行",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-013",
+   "term": "<ruby>音楽<rt>おんがく</rt></ruby>",
+   "reading": "おんがく",
+   "kanji": "音楽",
+   "meaning_id": "musik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 23,
+   "src_term": "音楽",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-014",
+   "term": "<ruby>歌<rt>うた</rt></ruby>",
+   "reading": "うた",
+   "kanji": "歌",
+   "meaning_id": "lagu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 24,
+   "src_term": "歌",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-015",
+   "term": "クラシック",
+   "reading": "クラシック",
+   "kanji": "",
+   "meaning_id": "klasik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 25,
+   "src_term": "クラシック",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-016",
+   "term": "ジャズ",
+   "reading": "ジャズ",
+   "kanji": "",
+   "meaning_id": "jaz",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 26,
+   "src_term": "ジャズ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-017",
+   "term": "コンサート",
+   "reading": "コンサート",
+   "kanji": "",
+   "meaning_id": "konser",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 27,
+   "src_term": "コンサート",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-018",
+   "term": "カラオケ",
+   "reading": "カラオケ",
+   "kanji": "",
+   "meaning_id": "karaoke",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 28,
+   "src_term": "カラオケ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-019",
+   "term": "<ruby>歌舞伎<rt>かぶき</rt></ruby>",
+   "reading": "かぶき",
+   "kanji": "歌舞伎",
+   "meaning_id": "*Kabuki* (salah satu drama tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 29,
+   "src_term": "歌舞伎",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-020",
+   "term": "<ruby>絵<rt>え</rt></ruby>",
+   "reading": "え",
+   "kanji": "絵",
+   "meaning_id": "gambar",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 30,
+   "src_term": "絵",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-021",
+   "term": "<ruby>字<rt>じ</rt></ruby>",
+   "reading": "じ",
+   "kanji": "字",
+   "meaning_id": "huruf",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 31,
+   "src_term": "字",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-022",
+   "term": "<ruby>漢字<rt>かんじ</rt></ruby>",
+   "reading": "かんじ",
+   "kanji": "漢字",
+   "meaning_id": "*Kanji*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 32,
+   "src_term": "漢字",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-023",
+   "term": "ひらがな",
+   "reading": "ひらがな",
+   "kanji": "",
+   "meaning_id": "*Hiragana*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 33,
+   "src_term": "ひらがな",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-024",
+   "term": "かたかな",
+   "reading": "かたかな",
+   "kanji": "",
+   "meaning_id": "*Katakana*",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 34,
+   "src_term": "かたかな",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-025",
+   "term": "ローマ<ruby>字<rt>じ</rt></ruby>",
+   "reading": "ローマじ",
+   "kanji": "ローマ字",
+   "meaning_id": "huruf latin",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 35,
+   "src_term": "ローマ字",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-026",
+   "term": "<ruby>細<rt>こま</rt></ruby>かい お<ruby>金<rt>かね</rt></ruby>",
+   "reading": "こまかい おかね",
+   "kanji": "細かい お金",
+   "meaning_id": "uang kecil, receh",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 36,
+   "src_term": "細かい お金",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-027",
+   "term": "チケット",
+   "reading": "チケット",
+   "kanji": "",
+   "meaning_id": "tiket",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 37,
+   "src_term": "チケット",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-028",
+   "term": "<ruby>時間<rt>じかん</rt></ruby>",
+   "reading": "じかん",
+   "kanji": "時間",
+   "meaning_id": "jam, waktu",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 38,
+   "src_term": "時間",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-029",
+   "term": "<ruby>用事<rt>ようじ</rt></ruby>",
+   "reading": "ようじ",
+   "kanji": "用事",
+   "meaning_id": "urusan",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 39,
+   "src_term": "用事",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-030",
+   "term": "<ruby>約束<rt>やくそく</rt></ruby>",
+   "reading": "やくそく",
+   "kanji": "約束",
+   "meaning_id": "janji (～[を] します: membuat janji)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 40,
+   "src_term": "約束",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-031",
+   "term": "アルバイト",
+   "reading": "アルバイト",
+   "kanji": "",
+   "meaning_id": "kerja paruh waktu (～を します: bekerja paruh waktu)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 41,
+   "src_term": "アルバイト",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-032",
+   "term": "ご<ruby>主人<rt>しゅじん</rt></ruby>",
+   "reading": "ごしゅじん",
+   "kanji": "ご主人",
+   "meaning_id": "suami (digunakan untuk menyebutkan suami orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 42,
+   "src_term": "ご主人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-033",
+   "term": "<ruby>夫<rt>おっと</rt></ruby>／<ruby>主人<rt>しゅじん</rt></ruby>",
+   "reading": "おっと／しゅじん",
+   "kanji": "夫／主人",
+   "meaning_id": "suami",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 43,
+   "src_term": "夫／主人",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-034",
+   "term": "<ruby>奥<rt>おく</rt></ruby>さん",
+   "reading": "おくさん",
+   "kanji": "奥さん",
+   "meaning_id": "istri (digunakan untuk menyebutkan istri orang lain)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 44,
+   "src_term": "奥さん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-035",
+   "term": "<ruby>妻<rt>つま</rt></ruby>／<ruby>家内<rt>かない</rt></ruby>",
+   "reading": "つま／かない",
+   "kanji": "妻／家内",
+   "meaning_id": "istri",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 45,
+   "src_term": "妻／家内",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-036",
+   "term": "<ruby>子<rt>こ</rt></ruby>ども",
+   "reading": "こども",
+   "kanji": "子ども",
+   "meaning_id": "anak",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 46,
+   "src_term": "子ども",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-037",
+   "term": "よく",
+   "reading": "よく",
+   "kanji": "",
+   "meaning_id": "dengan baik",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 47,
+   "src_term": "よく",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-038",
+   "term": "だいたい",
+   "reading": "だいたい",
+   "kanji": "",
+   "meaning_id": "kira-kira",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 48,
+   "src_term": "だいたい",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-039",
+   "term": "たくさん",
+   "reading": "たくさん",
+   "kanji": "",
+   "meaning_id": "banyak",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 49,
+   "src_term": "たくさん",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-040",
+   "term": "<ruby>少<rt>すこ</rt></ruby>し",
+   "reading": "すこし",
+   "kanji": "少し",
+   "meaning_id": "sedikit",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 50,
+   "src_term": "少し",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-041",
+   "term": "<ruby>全然<rt>ぜんぜん</rt></ruby>",
+   "reading": "ぜんぜん",
+   "kanji": "全然",
+   "meaning_id": "sama sekali (diikuti kalimat negatif)",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 51,
+   "src_term": "全然",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-042",
+   "term": "<ruby>早<rt>はや</rt></ruby>く、<ruby>速<rt>はや</rt></ruby>く",
+   "reading": "はやく",
+   "kanji": "早く、速く",
+   "meaning_id": "dengan cepat",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 52,
+   "src_term": "早く、速く",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-043",
+   "term": "～から",
+   "reading": "～から",
+   "kanji": "",
+   "meaning_id": "karena ～, sebab ～",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 53,
+   "src_term": "～から",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-044",
+   "term": "どうして",
+   "reading": "どうして",
+   "kanji": "",
+   "meaning_id": "kenapa",
+   "hint": "",
+   "note": "",
+   "section": "kosakata",
+   "table": "I-main",
+   "src_line": 54,
+   "src_term": "どうして",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-045",
+   "term": "<ruby>貸<rt>か</rt></ruby>して ください。",
+   "reading": "かして ください。",
+   "kanji": "",
+   "meaning_id": "Tolong pinjamkan.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 60,
+   "src_term": "貸して ください。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-046",
+   "term": "いいですよ。",
+   "reading": "いいですよ。",
+   "kanji": "",
+   "meaning_id": "Boleh.",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 61,
+   "src_term": "いいですよ。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-047",
+   "term": "<ruby>残念<rt>ざんねん</rt></ruby>です[が]",
+   "reading": "ざんねんです[が]",
+   "kanji": "",
+   "meaning_id": "sayang sekali",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "練習 C",
+   "src_line": 62,
+   "src_term": "残念です[が]",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-048",
+   "term": "ああ",
+   "reading": "ああ",
+   "kanji": "",
+   "meaning_id": "ah, oh",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 68,
+   "src_term": "ああ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-049",
+   "term": "いっしょに いかがですか。",
+   "reading": "いっしょに いかがですか。",
+   "kanji": "",
+   "meaning_id": "Bagaimana kalau bersama-sama?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 69,
+   "src_term": "いっしょに いかがですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-050",
+   "term": "[～は] ちょっと……。",
+   "reading": "[～は] ちょっと……。",
+   "kanji": "",
+   "meaning_id": "Maaf ya, saya tidak bisa [～]. (ungkapan untuk menolak ajakan orang secara tidak langsung )",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 70,
+   "src_term": "[～は] ちょっと……。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-051",
+   "term": "だめですか。",
+   "reading": "だめですか。",
+   "kanji": "",
+   "meaning_id": "Tidak bisa ya?/Tidak boleh ya?",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 71,
+   "src_term": "だめですか。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-052",
+   "term": "また <ruby>今度<rt>こんど</rt></ruby> お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "reading": "また こんど おねがいします。",
+   "kanji": "",
+   "meaning_id": "Maaf, lain kali saja. (ungkapan untuk menolak ajakan orang secara tidak langsung dengan menjaga perasaan lawan bicara)",
+   "hint": "",
+   "note": "",
+   "section": "ungkapan",
+   "table": "会話",
+   "src_line": 72,
+   "src_term": "また 今度 お願いします。",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-053",
+   "term": "ポップス",
+   "reading": "ポップス",
+   "kanji": "",
+   "meaning_id": "pop",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 129,
+   "src_term": "ポップス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-054",
+   "term": "ロック",
+   "reading": "ロック",
+   "kanji": "",
+   "meaning_id": "*rock*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 130,
+   "src_term": "ロック",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-056",
+   "term": "ラテン",
+   "reading": "ラテン",
+   "kanji": "",
+   "meaning_id": "musik Latin",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 132,
+   "src_term": "ラテン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-057",
+   "term": "クラシック",
+   "reading": "クラシック",
+   "kanji": "",
+   "meaning_id": "musik klasik",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 133,
+   "src_term": "クラシック",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-058",
+   "term": "<ruby>民謡<rt>みんよう</rt></ruby>",
+   "reading": "みんよう",
+   "kanji": "",
+   "meaning_id": "musik rakyat/nyanyian daerah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 134,
+   "src_term": "民謡",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-059",
+   "term": "<ruby>演歌<rt>えんか</rt></ruby>",
+   "reading": "えんか",
+   "kanji": "",
+   "meaning_id": "lagu tradisional Jepang populer",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 135,
+   "src_term": "演歌",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-060",
+   "term": "ミュージカル",
+   "reading": "ミュージカル",
+   "kanji": "",
+   "meaning_id": "drama musikal",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 136,
+   "src_term": "ミュージカル",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-061",
+   "term": "オペラ",
+   "reading": "オペラ",
+   "kanji": "",
+   "meaning_id": "opera",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 137,
+   "src_term": "オペラ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-062",
+   "term": "SF",
+   "reading": "SF",
+   "kanji": "",
+   "meaning_id": "film fiksi ilmiah",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 143,
+   "src_term": "SF",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-063",
+   "term": "ホラー",
+   "reading": "ホラー",
+   "kanji": "",
+   "meaning_id": "film horor",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 144,
+   "src_term": "ホラー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-064",
+   "term": "アニメ",
+   "reading": "アニメ",
+   "kanji": "",
+   "meaning_id": "film kartun, animasi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 145,
+   "src_term": "アニメ",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-065",
+   "term": "ドキュメンタリー",
+   "reading": "ドキュメンタリー",
+   "kanji": "",
+   "meaning_id": "film dokumentasi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 146,
+   "src_term": "ドキュメンタリー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-066",
+   "term": "<ruby>恋愛<rt>れんあい</rt></ruby>",
+   "reading": "れんあい",
+   "kanji": "",
+   "meaning_id": "film percintaan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 147,
+   "src_term": "恋愛",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-067",
+   "term": "ミステリー",
+   "reading": "ミステリー",
+   "kanji": "",
+   "meaning_id": "film misteri",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 148,
+   "src_term": "ミステリー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-068",
+   "term": "<ruby>文芸<rt>ぶんげい</rt></ruby>",
+   "reading": "ぶんげい",
+   "kanji": "",
+   "meaning_id": "film kesusastraan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 149,
+   "src_term": "文芸",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-069",
+   "term": "<ruby>戦争<rt>せんそう</rt></ruby>",
+   "reading": "せんそう",
+   "kanji": "",
+   "meaning_id": "film peperangan",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 150,
+   "src_term": "戦争",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-070",
+   "term": "アクション",
+   "reading": "アクション",
+   "kanji": "",
+   "meaning_id": "film action",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 151,
+   "src_term": "アクション",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-071",
+   "term": "<ruby>喜劇<rt>きげき</rt></ruby>",
+   "reading": "きげき",
+   "kanji": "",
+   "meaning_id": "film komedi",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "音楽・スポーツ・映画 — Musik, Olahraga, Film",
+   "src_line": 152,
+   "src_term": "喜劇",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-072",
+   "term": "ソフトボール",
+   "reading": "ソフトボール",
+   "kanji": "",
+   "meaning_id": "*softball*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 158,
+   "src_term": "ソフトボール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-073",
+   "term": "<ruby>野球<rt>やきゅう</rt></ruby>",
+   "reading": "やきゅう",
+   "kanji": "",
+   "meaning_id": "*baseball*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 158,
+   "src_term": "野球",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-074",
+   "term": "サッカー",
+   "reading": "サッカー",
+   "kanji": "",
+   "meaning_id": "sepak bola",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 159,
+   "src_term": "サッカー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-075",
+   "term": "<ruby>卓球<rt>たっきゅう</rt></ruby>／ピンポン",
+   "reading": "たっきゅう／ピンポン",
+   "kanji": "",
+   "meaning_id": "ping-pong",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 159,
+   "src_term": "卓球／ピンポン",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-076",
+   "term": "ラグビー",
+   "reading": "ラグビー",
+   "kanji": "",
+   "meaning_id": "*rugby*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 160,
+   "src_term": "ラグビー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-077",
+   "term": "<ruby>相撲<rt>すもう</rt></ruby>",
+   "reading": "すもう",
+   "kanji": "",
+   "meaning_id": "*Sumo* (gulat tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 160,
+   "src_term": "相撲",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-078",
+   "term": "バレーボール",
+   "reading": "バレーボール",
+   "kanji": "",
+   "meaning_id": "voli",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 161,
+   "src_term": "バレーボール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-079",
+   "term": "<ruby>柔道<rt>じゅうどう</rt></ruby>",
+   "reading": "じゅうどう",
+   "kanji": "",
+   "meaning_id": "*Judo* (olahraga tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 161,
+   "src_term": "柔道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-080",
+   "term": "バスケットボール",
+   "reading": "バスケットボール",
+   "kanji": "",
+   "meaning_id": "basket",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 162,
+   "src_term": "バスケットボール",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-081",
+   "term": "<ruby>剣道<rt>けんどう</rt></ruby>",
+   "reading": "けんどう",
+   "kanji": "",
+   "meaning_id": "*Kendo* (olahraga tradisional Jepang)",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 162,
+   "src_term": "剣道",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-082",
+   "term": "テニス",
+   "reading": "テニス",
+   "kanji": "",
+   "meaning_id": "tenis",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 163,
+   "src_term": "テニス",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-083",
+   "term": "<ruby>水泳<rt>すいえい</rt></ruby>",
+   "reading": "すいえい",
+   "kanji": "",
+   "meaning_id": "renang",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 163,
+   "src_term": "水泳",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-084",
+   "term": "ボウリング",
+   "reading": "ボウリング",
+   "kanji": "",
+   "meaning_id": "*bowling*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 164,
+   "src_term": "ボウリング",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-085",
+   "term": "スキー",
+   "reading": "スキー",
+   "kanji": "",
+   "meaning_id": "ski",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 165,
+   "src_term": "スキー",
+   "direction": "both",
+   "derived_note": false
+  },
+  {
+   "id": "L09-086",
+   "term": "スケート",
+   "reading": "スケート",
+   "kanji": "",
+   "meaning_id": "*skate*",
+   "hint": "",
+   "note": "",
+   "section": "referensi",
+   "table": "スポーツ — Olahraga",
+   "src_line": 166,
+   "src_term": "スケート",
+   "direction": "both",
+   "derived_note": false
+  }
+ ],
+ "grammar": [
+  {
+   "lesson": 9,
+   "num": 1,
+   "title_md": "Kata Benda が あります／わかります／Kata Benda が 好(す)きです／嫌(きら)いです／上手(じょうず)です／下手(へた)です",
+   "title_html": "Kata Benda が あります／わかります／Kata Benda が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
+   "title_reading": "Kata Benda が あります／わかります／Kata Benda が すきです／きらいです／じょうずです／へたです",
+   "title_plain": "Kata Benda が あります／わかります／Kata Benda が 好きです／嫌いです／上手です／下手です",
+   "src_line": 176,
+   "body": [
+    {
+     "text": "Sebagian Kata Kerja atau Kata Sifat menunjukkan objek dengan partikel が.",
+     "line": 177
+    }
+   ],
+   "examples": [
+    {
+     "no": "①",
+     "jp_md": "わたしは イタリア料理(りょうり)が 好(す)きです。",
+     "lines": [
+      "わたしは イタリア料理(りょうり)が 好(す)きです。",
+      "Saya suka masakan Italia."
+     ],
+     "line": 179,
+     "rest": [
+      "Saya suka masakan Italia."
+     ]
+    },
+    {
+     "no": "②",
+     "jp_md": "わたしは 日本語(にほんご)が わかります。",
+     "lines": [
+      "わたしは 日本語(にほんご)が わかります。",
+      "Saya mengerti bahasa Jepang."
+     ],
+     "line": 182,
+     "rest": [
+      "Saya mengerti bahasa Jepang."
+     ]
+    },
+    {
+     "no": "③",
+     "jp_md": "わたしは 車(くるま)が あります。",
+     "lines": [
+      "わたしは 車(くるま)が あります。",
+      "Saya mempunyai mobil."
+     ],
+     "line": 185,
+     "rest": [
+      "Saya mempunyai mobil."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 9,
+   "num": 2,
+   "title_md": "どんな Kata Benda",
+   "title_html": "どんな Kata Benda",
+   "title_reading": "どんな Kata Benda",
+   "title_plain": "どんな Kata Benda",
+   "src_line": 189,
+   "body": [
+    {
+     "text": "Cara menjawab untuk kalimat tanya dengan menggunakan どんな, selain cara menjawab yang telah dipelajari pada Pelajaran 8, dapat dijawab juga dengan memberikan nama secara kongkret.",
+     "line": 190
+    }
+   ],
+   "examples": [
+    {
+     "no": "④",
+     "jp_md": "どんな スポーツが 好(す)きですか。",
+     "lines": [
+      "どんな スポーツが 好(す)きですか。",
+      "Suka olahraga apa?",
+      "……サッカーが 好(す)きです。",
+      "……Suka sepak bola."
+     ],
+     "line": 192,
+     "rest": [
+      "Suka olahraga apa?",
+      "……サッカーが 好(す)きです。",
+      "……Suka sepak bola."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 9,
+   "num": 3,
+   "title_md": "よく／だいたい／たくさん／少(すこ)し／あまり／全然(ぜんぜん)",
+   "title_html": "よく／だいたい／たくさん／<ruby>少<rt>すこ</rt></ruby>し／あまり／<ruby>全然<rt>ぜんぜん</rt></ruby>",
+   "title_reading": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
+   "title_plain": "よく／だいたい／たくさん／少し／あまり／全然",
+   "src_line": 198,
+   "body": [
+    {
+     "text": "Kata Keterangan tersebut di atas diletakkan di depan Kata Kerja yang diterangkannya.",
+     "line": 199
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑤",
+     "jp_md": "英語(えいご)が よく わかります。",
+     "lines": [
+      "英語(えいご)が よく わかります。",
+      "Mengerti bahasa Inggris dengan baik."
+     ],
+     "line": 206,
+     "rest": [
+      "Mengerti bahasa Inggris dengan baik."
+     ]
+    },
+    {
+     "no": "⑥",
+     "jp_md": "英語(えいご)が 少(すこ)し わかります。",
+     "lines": [
+      "英語(えいご)が 少(すこ)し わかります。",
+      "Mengerti bahasa Inggris sedikit."
+     ],
+     "line": 209,
+     "rest": [
+      "Mengerti bahasa Inggris sedikit."
+     ]
+    },
+    {
+     "no": "⑦",
+     "jp_md": "英語(えいご)が あまり わかりません。",
+     "lines": [
+      "英語(えいご)が あまり わかりません。",
+      "Tidak begitu mengerti bahasa Inggris."
+     ],
+     "line": 212,
+     "rest": [
+      "Tidak begitu mengerti bahasa Inggris."
+     ]
+    },
+    {
+     "no": "⑧",
+     "jp_md": "お金(かね)が たくさん あります。",
+     "lines": [
+      "お金(かね)が たくさん あります。",
+      "Uang ada banyak."
+     ],
+     "line": 215,
+     "rest": [
+      "Uang ada banyak."
+     ]
+    },
+    {
+     "no": "⑨",
+     "jp_md": "お金(かね)が 全然(ぜんぜん) ありません。",
+     "lines": [
+      "お金(かね)が 全然(ぜんぜん) ありません。",
+      "Uang tidak ada sama sekali."
+     ],
+     "line": 218,
+     "rest": [
+      "Uang tidak ada sama sekali."
+     ]
+    },
+    {
+     "no": "⑩",
+     "jp_md": "ここは 少(すこ)し 寒(さむ)いです。",
+     "lines": [
+      "ここは 少(すこ)し 寒(さむ)いです。",
+      "Di sini sedikit dingin."
+     ],
+     "line": 223,
+     "rest": [
+      "Di sini sedikit dingin."
+     ]
+    },
+    {
+     "no": "⑪",
+     "jp_md": "あの 映画(えいが)は 全然(ぜんぜん) おもしろくないです。",
+     "lines": [
+      "あの 映画(えいが)は 全然(ぜんぜん) おもしろくないです。",
+      "Film itu tidak menarik sama sekali."
+     ],
+     "line": 226,
+     "rest": [
+      "Film itu tidak menarik sama sekali."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "[Perhatian] すこし, ぜんぜん dan あまり juga dapat menerangkan Kata Sifat.",
+     "line": 221
+    }
+   ],
+   "tables": [
+    {
+     "header": [
+      "",
+      "Kata Keterangan tingkat",
+      "Kata Keterangan kuantitas"
+     ],
+     "rows": [
+      [
+       "digunakan dengan kalimat positif",
+       "よく わかります<br>だいたい わかります<br>すこし わかります",
+       "たくさん あります<br>すこし あります"
+      ],
+      [
+       "digunakan dengan kalimat negatif",
+       "あまり わかりません<br>ぜんぜん わかりません",
+       "あまり ありません<br>ぜんぜん ありません"
+      ]
+     ],
+     "line": 201
+    }
+   ]
+  },
+  {
+   "lesson": 9,
+   "num": 4,
+   "title_md": "～から、～",
+   "title_html": "～から、～",
+   "title_reading": "～から、～",
+   "title_plain": "～から、～",
+   "src_line": 230,
+   "body": [
+    {
+     "text": "Hal yang dinyatakan di depan から merupakan alasan dari kalimat yang dinyatakan di belakangnya.",
+     "line": 231
+    },
+    {
+     "text": "Digunakan juga untuk menyatakan suatu hal dan alasan dengan memasukkan ～から.",
+     "line": 236
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑫",
+     "jp_md": "時間(じかん)が ありませんから、新聞(しんぶん)を 読(よ)みません。",
+     "lines": [
+      "時間(じかん)が ありませんから、新聞(しんぶん)を 読(よ)みません。",
+      "Karena tidak ada waktu, tidak membaca surat kabar."
+     ],
+     "line": 233,
+     "rest": [
+      "Karena tidak ada waktu, tidak membaca surat kabar."
+     ]
+    },
+    {
+     "no": "⑬",
+     "jp_md": "毎朝(まいあさ) 新聞(しんぶん)を 読(よ)みますか。",
+     "lines": [
+      "毎朝(まいあさ) 新聞(しんぶん)を 読(よ)みますか。",
+      "……いいえ、読(よ)みません。時間(じかん)が ありませんから。",
+      "Apakah membaca surat kabar setiap pagi?",
+      "……Tidak, tidak membaca. Karena tidak ada waktu."
+     ],
+     "line": 238,
+     "rest": [
+      "……いいえ、読(よ)みません。時間(じかん)が ありませんから。",
+      "Apakah membaca surat kabar setiap pagi?",
+      "……Tidak, tidak membaca. Karena tidak ada waktu."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  },
+  {
+   "lesson": 9,
+   "num": 5,
+   "title_md": "どうして",
+   "title_html": "どうして",
+   "title_reading": "どうして",
+   "title_plain": "どうして",
+   "src_line": 244,
+   "body": [
+    {
+     "text": "どうして adalah Kata Tanya untuk menanyakan alasan. Pada akhir kalimat dibubuhkan から untuk menyatakan alasannya.",
+     "line": 245
+    },
+    {
+     "text": "Jika menanyakan alasan yang dikatakan oleh lawan bicara, dapat mengatakan どうしてですか untuk tidak menanyakan kata-kata yang dikatakan oleh lawan bicara.",
+     "line": 252
+    }
+   ],
+   "examples": [
+    {
+     "no": "⑭",
+     "jp_md": "どうして 朝(あさ) 新聞(しんぶん)を 読(よ)みませんか。",
+     "lines": [
+      "どうして 朝(あさ) 新聞(しんぶん)を 読(よ)みませんか。",
+      "……時間(じかん)が ありませんから。",
+      "Mengapa pada pagi hari tidak membaca surat kabar?",
+      "……Sebab tidak ada waktu."
+     ],
+     "line": 247,
+     "rest": [
+      "……時間(じかん)が ありませんから。",
+      "Mengapa pada pagi hari tidak membaca surat kabar?",
+      "……Sebab tidak ada waktu."
+     ]
+    },
+    {
+     "no": "⑮",
+     "jp_md": "きょうは 早(はや)く 帰(かえ)ります。",
+     "lines": [
+      "きょうは 早(はや)く 帰(かえ)ります。",
+      "Hari ini cepat pulang.",
+      "……どうしてですか。",
+      "……Mengapa?",
+      "子(こ)どもの 誕生日(たんじょうび)ですから。",
+      "Sebab hari ulang tahun anak."
+     ],
+     "line": 254,
+     "rest": [
+      "Hari ini cepat pulang.",
+      "……どうしてですか。",
+      "……Mengapa?",
+      "子(こ)どもの 誕生日(たんじょうび)ですから。",
+      "Sebab hari ulang tahun anak."
+     ]
+    }
+   ],
+   "notes": [],
+   "tables": []
+  }
+ ],
+ "unhandled": []
+}
