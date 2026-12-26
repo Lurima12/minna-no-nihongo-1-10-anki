@@ -51,7 +51,7 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 | **Kosakata 2 arah** (`Minna Kosakata (2 arah)`) | 2 (JP→ID, ID→JP) | JP→ID: Term ber-ruby; ID→JP: MeaningID (+ Hint) + English | Reading, meaning, English, note |
 | **Kosakata 1 arah** (`Minna Kosakata (JP → ID)`) | 1 | Term ber-ruby | Reading, meaning, English, note. Dipakai 22 note: 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) |
 | **Grammar — Pola** | 1 | Chip `Pelajaran XX · Pola N` + judul pola dengan kurung siku peran (`[Kata Benda₁] は [Kata Benda₂] です`) + prompt | Aturan (teks buku + kurung siku), tabel bentuk, 2 contoh, catatan |
-| **Simulasi JLPT** | 1 | Chip indigo `Pelajaran XX · Simulasi JLPT · Varian`; varian: `Isian` (rumpang), `Yomi` (kanji tebal → hiragana), `Hyoki` (hiragana tebal → kanji), `Bunpou 2 ★` (4 rumpang; ★ bisa di posisi 1–4 sesuai `star` item); soal ber-ruby, 4 tombol opsi A–D (klik → hijau/merah + feedback) | Jawaban + kalimat lengkap + pembahasan |
+| **Simulasi JLPT** | 1 | Chip indigo `Pelajaran XX · Simulasi JLPT · Varian`; varian: `Bun no Bunpou 1` (rumpang), `Yomi` (kanji tebal → hiragana), `Hyoki` (hiragana tebal → kanji), `Bunpou 2 ★` (4 rumpang; ★ bisa di posisi 1–4 sesuai `star` item); soal ber-ruby, 4 tombol opsi A–D (klik → hijau/merah + feedback) | Jawaban + kalimat lengkap + pembahasan |
 | **Latihan (Type-in)** — Kotoba | 1 | Chip plum `Pelajaran XX · Latihan Kotoba`, arti ID (+ Hint) + English (bacaan kana di catatan arti di-mask `…`), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Detail kata ber-ruby, reading, arti, English, catatan |
 | **Latihan (Type-in)** — Bunpo | 1 | Chip `Pelajaran XX · Latihan Bunpo`, kalimat buku dengan ［ ］ (tanpa judul pola — judul `Meta` hanya di belakang), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Judul pola, kalimat lengkap dengan jawaban disorot, terjemahan, pembahasan |
 
@@ -82,7 +82,7 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 
 ## Build result (2026-12-26)
 
-- **1.732 note → 2.489 kartu**: Kosakata 779 (757 dua arah = 1.514 kartu; 22 satu arah = 22 kartu), Grammar Pola 66, Simulasi JLPT 80 (per pelajaran 4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★), Latihan Kosakata 746, Latihan Grammar 61.
+- **1.732 note → 2.489 kartu**: Kosakata 779 (757 dua arah = 1.514 kartu; 22 satu arah = 22 kartu), Grammar Pola 66, Simulasi JLPT 80 (per pelajaran 4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★), Latihan Kosakata 746, Latihan Grammar 61.
 - **Deck (CR-8, menggantikan CR-7):** 1 root + 10 Pelajaran + per pelajaran 6 baris (`Grammar`, `Kosakata`, `Latihan`, `Latihan::Bunpo`, `Latihan::Kotoba`, `Simulasi JLPT`) = 71 deck (+ Anki Default = 72 baris di DB). CSV 55 file. `Latihan` adalah parent tanpa kartu langsung; `Latihan::Bunpo` = note `latihan_grammar` (tag `latihan-bunpo`, chip `Latihan Bunpo`); `Latihan::Kotoba` = note `latihan_kosakata` (tag `latihan-kotoba`, chip `Latihan Kotoba`).
 - **CR-1:** 5 bagian tanpa contoh bernomor (L2 §7, L3 §1, L3 §5, L6 §2, L8 §1) tidak punya Latihan Grammar; hanya Pola.
 - **CR-2:** Simulasi JLPT tetap subdeck sendiri per pelajaran.
@@ -101,7 +101,7 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 - [x] R3 coverage 779/779 parsed rows
 - [x] R4 expressions present (tag `ungkapan`)
 - [x] R5 Grammar deck = Pola theory only (66); Latihan Grammar = type-in blanks (61) for every section with source examples
-- [x] R6 8 clickable JLPT simulation items per lesson (4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 80), explained, `derived`
+- [x] R6 8 clickable JLPT simulation items per lesson (4 Bun no Bunpou 1 + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 80), explained, `derived`
 - [x] R7 no romaji in Japanese content, furigana on all kanji, Indonesian base
 - [x] R8 CSV exports mirror notes (55 files, 5 groups)
 - [x] R9 stable GUIDs

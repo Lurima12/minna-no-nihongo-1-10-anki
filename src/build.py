@@ -695,10 +695,10 @@ def main():
             if not any(g["num"] == sec for g in d["grammar"]):
                 problems.append(f"L{n}: cloze spec for missing section {sec}")
 
-        # ---- JLPT simulation: Isian (4) + Yomi/Hyoki (2) + Bunpou 2 ★ (2) ----
+        # ---- JLPT simulation: Bun no Bunpou 1 (4) + Yomi/Hyoki (2) + Bunpou 2 ★ (2) ----
         items = JLPT.get(n, [])
         if len(items) != 4:
-            problems.append(f"L{n}: JLPT isian items = {len(items)} (expected 4)")
+            problems.append(f"L{n}: JLPT Bun no Bunpou 1 items = {len(items)} (expected 4)")
         for k, it in enumerate(items, 1):
             if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or not (0 <= it["ans"] < 4):
                 problems.append(f"L{n} JLPT {k}: invalid options/answer")
@@ -709,11 +709,11 @@ def main():
             ans_text = to_ruby_html(it["opts"][it["ans"]])
             q_html = format_dialogue_html(it["q"])
             full = format_dialogue_html(it["q"], f'<span class="ans">{ans_text}</span>')
-            fields = [f"Pelajaran {n:02d}", "Isian", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            fields = [f"Pelajaran {n:02d}", "Bun no Bunpou 1", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-{k}"), "model": "jlpt", "fields": fields,
-                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "isian"],
-                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": it["ans"], "variant": "Isian",
+                "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou1"],
+                "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Simulasi JLPT", "kind": "jlpt", "lesson": n, "key": f"jlpt-L{n:02d}-{k}", "cards": 1, "ans": it["ans"], "variant": "Bun no Bunpou 1",
             })
 
         hy = HYOKI.get(n, [])
@@ -864,7 +864,7 @@ def main():
             "vocab_one_way": sum(1 for x in lnotes if x["kind"] == "vocab" and x["cards"] == 1),
             "pola": sum(1 for x in lnotes if x["kind"] == "pola"),
             "jlpt": sum(1 for x in lnotes if x["kind"] == "jlpt"),
-            "jlpt_isian": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Isian"),
+            "jlpt_bunpou1": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bun no Bunpou 1"),
             "jlpt_yomi": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Yomi"),
             "jlpt_hyoki": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Hyoki"),
             "jlpt_bunpou2": sum(1 for x in lnotes if x["kind"] == "jlpt" and x.get("variant") == "Bunpou 2 ★"),

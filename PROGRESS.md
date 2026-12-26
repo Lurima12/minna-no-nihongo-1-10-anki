@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Posisi ★ Bunpou 2 bervariasi (5× tiap posisi 1–4); jawaban & pembahasan ikut posisi ★; rebuild 11/11 PASS
+last_change:    Terminologi JLPT: varian 'Isian' → 'Bun no Bunpou 1' (文の文法1), tag bunpou1, manifest jlpt_bunpou1; rebuild 11/11 PASS; rilis v1.0.1
 next:           user imports export/minna-1-10.apkg (1.732 notes / 2.489 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -27,7 +27,7 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 
 ## Coverage per lesson (final, `data/coverage.json`)
 
-| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT (Isian/Yomi/Hyoki/★) | Latihan Kosakata | Latihan Grammar | Kartu |
+| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT (Bun no Bunpou 1/Yomi/Hyoki/★) | Latihan Kosakata | Latihan Grammar | Kartu |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 01 | 98 | 98 | 0 | 6 | 8 | 95 | 6 | 311 |
 | 02 | 66 | 46 | 20 | 8 | 8 | 45 | 7 | 180 |
@@ -96,6 +96,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — Latihan tanpa tombol Periksa: `LATIHAN_FRONT_INNER` hanya chip + prompt + `{{type:Typed}}` + typehint; script/feedback/`TYPEIN_JS` dihapus dari template; CSS tombol dihapus; check C7 `latihan_native=True`; 11/11 PASS.
 
 - 2026-12-26 — CR-9 variasi JLPT: `content_jlpt_variants.py` (HYOKI 20: 10 Yomi + 10 Hyoki; BUNPOU2 20); field `Variant` ditambah; JLPT 40 → 80 soal (8/pelajaran); `check.py` C6 komposisi varian + C9 pengecualian `.q-target`/Hyoki options; `ruby_keep` menjaga spasi fragmen; rebuild 1.732 note / 2.489 kartu; 11/11 PASS.
+
+- 2026-12-26 — v1.0.1: rename varian JLPT `Isian` → `Bun no Bunpou 1` (build.py fields/tags/manifest, check.py C6, docs); 40 Bun no Bunpou 1 + 10 Yomi + 10 Hyoki + 20 Bunpou 2 ★; rebuild + check 11/11 PASS.
 
 ## Verification log
 

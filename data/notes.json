@@ -5738,7 +5738,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 01",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 1",
    "<div class=\"line\">わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby>＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. じゃ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. か</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. も</button>",
@@ -5751,7 +5751,7 @@
    "pelajaran-01",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 01::Simulasi JLPT",
   "kind": "jlpt",
@@ -5759,14 +5759,14 @@
   "key": "jlpt-L01-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "vh*d;kB?&v",
   "model": "jlpt",
   "fields": [
    "Pelajaran 01",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">ミラーさんは <ruby>学生<rt>がくせい</rt></ruby>＿＿ ありません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. では</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. が</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
@@ -5779,7 +5779,7 @@
    "pelajaran-01",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 01::Simulasi JLPT",
   "kind": "jlpt",
@@ -5787,14 +5787,14 @@
   "key": "jlpt-L01-2",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "KF(ttlaKd9",
   "model": "jlpt",
   "fields": [
    "Pelajaran 01",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\"><ruby>田中<rt>たなか</rt></ruby>さんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。<ruby>佐藤<rt>さとう</rt></ruby>さん＿＿ <ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. も</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. は</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. か</button>",
@@ -5807,7 +5807,7 @@
    "pelajaran-01",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 01::Simulasi JLPT",
   "kind": "jlpt",
@@ -5815,14 +5815,14 @@
   "key": "jlpt-L01-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "Q7I^n_8@45",
   "model": "jlpt",
   "fields": [
    "Pelajaran 01",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\">ミラーさんは IMC ＿＿ <ruby>社員<rt>しゃいん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. も</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. は</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. か</button>",
@@ -5835,7 +5835,7 @@
    "pelajaran-01",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 01::Simulasi JLPT",
   "kind": "jlpt",
@@ -5843,7 +5843,7 @@
   "key": "jlpt-L01-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "d./g?SWC=_",
@@ -9466,7 +9466,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 02",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">＿＿ <ruby>傘<rt>かさ</rt></ruby>は だれの ですか。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. これ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. この</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ここ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. こちら</button>",
@@ -9479,7 +9479,7 @@
    "pelajaran-02",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 02::Simulasi JLPT",
   "kind": "jlpt",
@@ -9487,14 +9487,14 @@
   "key": "jlpt-L02-1",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "M5B#n2Oi1&",
   "model": "jlpt",
   "fields": [
    "Pelajaran 02",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line reply\">いいえ、＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. そうです</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ちがいます</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. そうですか</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. いいえです</button>",
@@ -9507,7 +9507,7 @@
    "pelajaran-02",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 02::Simulasi JLPT",
   "kind": "jlpt",
@@ -9515,14 +9515,14 @@
   "key": "jlpt-L02-2",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "tn.)VH:c3,",
   "model": "jlpt",
   "fields": [
    "Pelajaran 02",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola kosakata",
    "<div class=\"line\">それは ＿＿ ですか。</div><div class=\"line reply\">カメラです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>何<rt>なん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
@@ -9535,7 +9535,7 @@
    "pelajaran-02",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 02::Simulasi JLPT",
   "kind": "jlpt",
@@ -9543,14 +9543,14 @@
   "key": "jlpt-L02-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "sDXDf-7xaI",
   "model": "jlpt",
   "fields": [
    "Pelajaran 02",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 6",
    "<div class=\"line\">ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>ですか。</div><div class=\"line reply\">はい、IMC の ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>社員<rt>しゃいん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ひと</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. もの</button>",
@@ -9563,7 +9563,7 @@
    "pelajaran-02",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 02::Simulasi JLPT",
   "kind": "jlpt",
@@ -9571,7 +9571,7 @@
   "key": "jlpt-L02-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "HAjlJA/XFq",
@@ -13298,7 +13298,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 03",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは ＿＿ ですか。</div><div class=\"line reply\">あそこです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. いつ</button>",
@@ -13311,7 +13311,7 @@
    "pelajaran-03",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 03::Simulasi JLPT",
   "kind": "jlpt",
@@ -13319,14 +13319,14 @@
   "key": "jlpt-L03-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "OTL9hB#|Qu",
   "model": "jlpt",
   "fields": [
    "Pelajaran 03",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\"><ruby>会社<rt>かいしゃ</rt></ruby>は ＿＿ ですか。</div><div class=\"line reply\">あちらです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どちら</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どんな</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どなた</button>",
@@ -13339,7 +13339,7 @@
    "pelajaran-03",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 03::Simulasi JLPT",
   "kind": "jlpt",
@@ -13347,14 +13347,14 @@
   "key": "jlpt-L03-2",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "p2a~Wn!ns_",
   "model": "jlpt",
   "fields": [
    "Pelajaran 03",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\">これは ＿＿ コンピューターですか。</div><div class=\"line reply\"><ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どの</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこの</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれの</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
@@ -13367,7 +13367,7 @@
    "pelajaran-03",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 03::Simulasi JLPT",
   "kind": "jlpt",
@@ -13375,14 +13375,14 @@
   "key": "jlpt-L03-3",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "uOdxJ#.|;h",
   "model": "jlpt",
   "fields": [
    "Pelajaran 03",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\"><ruby>電話<rt>でんわ</rt></ruby> ＿＿ 2<ruby>階<rt>かい</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. は</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
@@ -13395,7 +13395,7 @@
    "pelajaran-03",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 03::Simulasi JLPT",
   "kind": "jlpt",
@@ -13403,7 +13403,7 @@
   "key": "jlpt-L03-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "g1(/n!kc|`",
@@ -17746,7 +17746,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 04",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\">わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> ＿＿ <ruby>起<rt>お</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -17759,7 +17759,7 @@
    "pelajaran-04",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 04::Simulasi JLPT",
   "kind": "jlpt",
@@ -17767,14 +17767,14 @@
   "key": "jlpt-L04-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "y6,+KMGIY;",
   "model": "jlpt",
   "fields": [
    "Pelajaran 04",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">あした <ruby>勉強<rt>べんきょう</rt></ruby>しますか。</div><div class=\"line reply\">はい、＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. します</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. しました</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. しませんでした</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ません</button>",
@@ -17787,7 +17787,7 @@
    "pelajaran-04",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 04::Simulasi JLPT",
   "kind": "jlpt",
@@ -17795,14 +17795,14 @@
   "key": "jlpt-L04-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "I_aNh4fj-?",
   "model": "jlpt",
   "fields": [
    "Pelajaran 04",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>は 9<ruby>時<rt>じ</rt></ruby> ＿＿ 3<ruby>時<rt>じ</rt></ruby> ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. から／まで</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. まで／から</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に／で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で／に</button>",
@@ -17815,7 +17815,7 @@
    "pelajaran-04",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 04::Simulasi JLPT",
   "kind": "jlpt",
@@ -17823,14 +17823,14 @@
   "key": "jlpt-L04-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "vUyA2tQLWN",
   "model": "jlpt",
   "fields": [
    "Pelajaran 04",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby> ＿＿ <ruby>日曜日<rt>にちようび</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. と</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -17843,7 +17843,7 @@
    "pelajaran-04",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 04::Simulasi JLPT",
   "kind": "jlpt",
@@ -17851,7 +17851,7 @@
   "key": "jlpt-L04-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "otJ%*~Ona4",
@@ -22635,7 +22635,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 05",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 1",
    "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby> ＿＿ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. へ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
@@ -22648,7 +22648,7 @@
    "pelajaran-05",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 05::Simulasi JLPT",
   "kind": "jlpt",
@@ -22656,14 +22656,14 @@
   "key": "jlpt-L05-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "tdx,mSMAtR",
   "model": "jlpt",
   "fields": [
    "Pelajaran 05",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は ＿＿ <ruby>行<rt>い</rt></ruby>きませんでした。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どこへも</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこへ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どこか</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれも</button>",
@@ -22676,7 +22676,7 @@
    "pelajaran-05",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 05::Simulasi JLPT",
   "kind": "jlpt",
@@ -22684,14 +22684,14 @@
   "key": "jlpt-L05-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "N]jiF9TPK>",
   "model": "jlpt",
   "fields": [
    "Pelajaran 05",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\"><ruby>電車<rt>でんしゃ</rt></ruby> ＿＿ <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -22704,7 +22704,7 @@
    "pelajaran-05",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 05::Simulasi JLPT",
   "kind": "jlpt",
@@ -22712,14 +22712,14 @@
   "key": "jlpt-L05-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "Gwj|s0,lFp",
   "model": "jlpt",
   "fields": [
    "Pelajaran 05",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\">＿＿ <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"line reply\">3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. いつ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. なに</button>",
@@ -22732,7 +22732,7 @@
    "pelajaran-05",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 05::Simulasi JLPT",
   "kind": "jlpt",
@@ -22740,7 +22740,7 @@
   "key": "jlpt-L05-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "MP3XQ7#>jF",
@@ -28613,7 +28613,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 06",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 1",
    "<div class=\"line\">ジュース ＿＿ <ruby>飲<rt>の</rt></ruby>みます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. を</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -28626,7 +28626,7 @@
    "pelajaran-06",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 06::Simulasi JLPT",
   "kind": "jlpt",
@@ -28634,14 +28634,14 @@
   "key": "jlpt-L06-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "u$8B`155N<",
   "model": "jlpt",
   "fields": [
    "Pelajaran 06",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby> ＿＿ <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -28654,7 +28654,7 @@
    "pelajaran-06",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 06::Simulasi JLPT",
   "kind": "jlpt",
@@ -28662,14 +28662,14 @@
   "key": "jlpt-L06-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "kFT$2.nZ}m",
   "model": "jlpt",
   "fields": [
    "Pelajaran 06",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 7",
    "<div class=\"line\">いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"line reply\">ええ、<ruby>食<rt>た</rt></ruby>べ＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ましょう</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ます</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ました</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ません</button>",
@@ -28682,7 +28682,7 @@
    "pelajaran-06",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 06::Simulasi JLPT",
   "kind": "jlpt",
@@ -28690,14 +28690,14 @@
   "key": "jlpt-L06-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "BC6yuuh)#_",
   "model": "jlpt",
   "fields": [
    "Pelajaran 06",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\">＿＿ <ruby>本<rt>ほん</rt></ruby>ですか。</div><div class=\"line reply\">コンピューターの <ruby>本<rt>ほん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>何<rt>なん</rt></ruby>の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>何<rt>なに</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. だれの</button>",
@@ -28710,7 +28710,7 @@
    "pelajaran-06",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 06::Simulasi JLPT",
   "kind": "jlpt",
@@ -28718,7 +28718,7 @@
   "key": "jlpt-L06-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "d86Oc|b2`I",
@@ -33711,7 +33711,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 07",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 1",
    "<div class=\"line\">はし ＿＿ <ruby>食<rt>た</rt></ruby>べます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. と</button>",
@@ -33724,7 +33724,7 @@
    "pelajaran-07",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 07::Simulasi JLPT",
   "kind": "jlpt",
@@ -33732,14 +33732,14 @@
   "key": "jlpt-L07-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "K,zn6,zE7[",
   "model": "jlpt",
   "fields": [
    "Pelajaran 07",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\">わたしは <ruby>木村<rt>きむら</rt></ruby>さん ＿＿ <ruby>花<rt>はな</rt></ruby>を あげました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. で</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. と</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
@@ -33752,7 +33752,7 @@
    "pelajaran-07",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 07::Simulasi JLPT",
   "kind": "jlpt",
@@ -33760,14 +33760,14 @@
   "key": "jlpt-L07-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "IVo/Y|T}7H",
   "model": "jlpt",
   "fields": [
    "Pelajaran 07",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\">もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line reply\">はい、もう ＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>送<rt>おく</rt></ruby>りました</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>送<rt>おく</rt></ruby>ります</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>送<rt>おく</rt></ruby>りません</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>送<rt>おく</rt></ruby>りませんでした</button>",
@@ -33780,7 +33780,7 @@
    "pelajaran-07",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 07::Simulasi JLPT",
   "kind": "jlpt",
@@ -33788,14 +33788,14 @@
   "key": "jlpt-L07-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "wg~AFTN*{j",
   "model": "jlpt",
   "fields": [
    "Pelajaran 07",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby> ＿＿ <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"line reply\">「Thank you」です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. の</button>",
@@ -33808,7 +33808,7 @@
    "pelajaran-07",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 07::Simulasi JLPT",
   "kind": "jlpt",
@@ -33816,7 +33816,7 @@
   "key": "jlpt-L07-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "eUe.j!Yj2e",
@@ -39090,7 +39090,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 08",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">この <ruby>本<rt>ほん</rt></ruby>は おもしろく ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ない</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. じゃ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. く</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
@@ -39103,7 +39103,7 @@
    "pelajaran-08",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 08::Simulasi JLPT",
   "kind": "jlpt",
@@ -39111,14 +39111,14 @@
   "key": "jlpt-L08-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "j2l#B[)m=9",
   "model": "jlpt",
   "fields": [
    "Pelajaran 08",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby> ＿＿ <ruby>先生<rt>せんせい</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. な</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. い</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
@@ -39131,7 +39131,7 @@
    "pelajaran-08",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 08::Simulasi JLPT",
   "kind": "jlpt",
@@ -39139,14 +39139,14 @@
   "key": "jlpt-L08-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "KAU{t/]m}!",
   "model": "jlpt",
   "fields": [
    "Pelajaran 08",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです ＿＿、<ruby>高<rt>たか</rt></ruby>いです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. から</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ね</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. よ</button>",
@@ -39159,7 +39159,7 @@
    "pelajaran-08",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 08::Simulasi JLPT",
   "kind": "jlpt",
@@ -39167,14 +39167,14 @@
   "key": "jlpt-L08-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "wSPX.&)d[Y",
   "model": "jlpt",
   "fields": [
    "Pelajaran 08",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\">シャンハイは ＿＿ <ruby>寒<rt>さむ</rt></ruby>くないです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. とても</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. あまり</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. たくさん</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. だいたい</button>",
@@ -39187,7 +39187,7 @@
    "pelajaran-08",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 08::Simulasi JLPT",
   "kind": "jlpt",
@@ -39195,7 +39195,7 @@
   "key": "jlpt-L08-4",
   "cards": 1,
   "ans": 1,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "q<pwa1?jU+",
@@ -44218,7 +44218,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 09",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 1",
    "<div class=\"line\">わたしは <ruby>日本語<rt>にほんご</rt></ruby> ＿＿ わかります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
@@ -44231,7 +44231,7 @@
    "pelajaran-09",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 09::Simulasi JLPT",
   "kind": "jlpt",
@@ -44239,14 +44239,14 @@
   "key": "jlpt-L09-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "GRBXT[+Zt8",
   "model": "jlpt",
   "fields": [
    "Pelajaran 09",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 3",
    "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が ＿＿ わかりません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ぜんぜん</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. たくさん</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だいたい</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. すこし</button>",
@@ -44259,7 +44259,7 @@
    "pelajaran-09",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 09::Simulasi JLPT",
   "kind": "jlpt",
@@ -44267,14 +44267,14 @@
   "key": "jlpt-L09-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "ica[xKHeS9",
   "model": "jlpt",
   "fields": [
    "Pelajaran 09",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\">＿＿ <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"line reply\"><ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どうして</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どんな</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. いつ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
@@ -44287,7 +44287,7 @@
    "pelajaran-09",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 09::Simulasi JLPT",
   "kind": "jlpt",
@@ -44295,14 +44295,14 @@
   "key": "jlpt-L09-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "zkJU2PL04h",
   "model": "jlpt",
   "fields": [
    "Pelajaran 09",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません ＿＿、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. から</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. まで</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. より</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. など</button>",
@@ -44315,7 +44315,7 @@
    "pelajaran-09",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 09::Simulasi JLPT",
   "kind": "jlpt",
@@ -44323,7 +44323,7 @@
   "key": "jlpt-L09-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "IQzOKQ@x+T",
@@ -48021,7 +48021,7 @@
   "model": "jlpt",
   "fields": [
    "Pelajaran 10",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\"><ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさん ＿＿ います。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. は</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
@@ -48034,7 +48034,7 @@
    "pelajaran-10",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT",
   "kind": "jlpt",
@@ -48042,14 +48042,14 @@
   "key": "jlpt-L10-1",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "i1[</Rs>ss",
   "model": "jlpt",
   "fields": [
    "Pelajaran 10",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 2",
    "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby> ＿＿ <ruby>机<rt>つくえ</rt></ruby>が あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
@@ -48062,7 +48062,7 @@
    "pelajaran-10",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT",
   "kind": "jlpt",
@@ -48070,14 +48070,14 @@
   "key": "jlpt-L10-2",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "M-4plY`s/G",
   "model": "jlpt",
   "fields": [
    "Pelajaran 10",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 5",
    "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby> ＿＿ <ruby>写真<rt>しゃしん</rt></ruby>などがあります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. や</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
@@ -48090,7 +48090,7 @@
    "pelajaran-10",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT",
   "kind": "jlpt",
@@ -48098,14 +48098,14 @@
   "key": "jlpt-L10-3",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "zp_AIvI0Iu",
   "model": "jlpt",
   "fields": [
    "Pelajaran 10",
-   "Isian",
+   "Bun no Bunpou 1",
    "Pola 4",
    "<div class=\"line\"><ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby> ＿＿ <ruby>隣<rt>となり</rt></ruby>に あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
@@ -48118,7 +48118,7 @@
    "pelajaran-10",
    "jlpt",
    "derived",
-   "isian"
+   "bunpou1"
   ],
   "deck": "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT",
   "kind": "jlpt",
@@ -48126,7 +48126,7 @@
   "key": "jlpt-L10-4",
   "cards": 1,
   "ans": 0,
-  "variant": "Isian"
+  "variant": "Bun no Bunpou 1"
  },
  {
   "guid": "k6r6$u1m5j",

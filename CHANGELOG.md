@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; code versions use SemVer, content stages use dated labels (UTC+7).
 
+## [1.0.1] - 2026-12-26
+
+### Diubah
+- Terminologi Simulasi JLPT: varian isian rumpang (partikel/bentuk) **"Isian" → "Bun no Bunpou 1"** (文の文法1) — label chip kartu, tag `isian` → `bunpou1`, manifest `jlpt_isian` → `jlpt_bunpou1`; pemeriksaan C6 diperbarui. Jumlah dan isi kartu tidak berubah (1.732 catatan · 2.489 kartu).
+
 ## [1.0.0] - 2026-12-26
 
 Rilis publik pertama — **Minna no Nihongo I (Pelajaran 1–10) Anki Deck** (1.732 catatan · 2.489 kartu).
@@ -10,7 +15,7 @@ Rilis publik pertama — **Minna no Nihongo I (Pelajaran 1–10) Anki Deck** (1.
 - Kosakata Pelajaran 1–10 lengkap (inti, ungkapan, tabel referensi): 779 catatan (757 dua arah + English gloss, 22 satu arah).
 - Grammar (Pola): 66 kartu teori dengan kurung siku peran, tanda `+`, garis pemisah, contoh dialog rapi.
 - Latihan type-in: Bunpo 61 kartu + Kotoba 746 kartu (kolom ketik native `{{type:Typed}}`, keyboard HP didukung).
-- Simulasi JLPT: 80 soal — Isian (40), Yomi (10), Hyoki (10), Bunpou 2 ★ (20, posisi ★ bervariasi).
+- Simulasi JLPT: 80 soal — Bun no Bunpou 1 (40), Yomi (10), Hyoki (10), Bunpou 2 ★ (20, posisi ★ bervariasi).
 - Tampilan: centered panel, aksen warna per kategori, mode terang/gelap mengikuti Anki, responsif HP, furigana klik (default tersembunyi).
 - Struktur: `Pelajaran 01–10` → `Grammar`, `Kosakata`, `Latihan::{Bunpo, Kotoba}`, `Simulasi JLPT`.
 - Ekspor CSV (55 file), dokumentasi lengkap, `check.py` 11/11 PASS.
@@ -39,7 +44,7 @@ _Tidak ada perubahan setelah 1.0.0._
 - Posisi ★ pada Bunpou 2 tidak lagi selalu di rumpang ke-3: tiap item punya `star` (0–3); sebaran 20 item = 5× posisi 1, 5× posisi 2, 5× posisi 3, 5× posisi 4. Jawaban = fragmen di posisi ★; pembahasan & sorotan `Full` mengikuti posisi ★. `check.py` C6 memverifikasi posisi ★ bervariasi dan jawaban = fragmen tersorot. Rebuild + checks 11/11 PASS.
 
 ### Added — 2026-12-26 (CR-9: JLPT variations Yomi, Hyoki, Bunpou 2 ★)
-- Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Isian + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
+- Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Bun no Bunpou 1 + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
 - Template JLPT: field baru `Variant` (chip `Pelajaran XX · Simulasi JLPT · Varian`), gaya `.q-target` (garis bawah aksen), `.blank.star` (kotak ★), `.line.inst` untuk instruksi Yomi/Hyoki, spasi antar fragmen dipertahankan (`ruby_keep`).
 - `check.py` C6 diperbarui (komposisi varian per pelajaran, 4 blank + ★, q-target) dan C9 pengecualian terbatas untuk Hyoki. Total 1.732 note / 2.489 kartu; checks 11/11 PASS.
 
