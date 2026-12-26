@@ -36,15 +36,15 @@ CSS = """
   --shadow:0 2px 10px rgba(70,50,20,.09);
   box-sizing:border-box; font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
   font-size:22px; line-height:1.7; text-align:center; color:var(--ink);
-  background-color:var(--bg); padding:20px 14px 30px;
+  background-color:var(--canvas, var(--bg)); padding:20px 14px 30px;
 }
 .card * { box-sizing:border-box; }
-.mn { max-width:720px; margin:0 auto; background:var(--panel); border-radius:20px; border-top:5px solid var(--accent); padding:24px 20px 28px; box-shadow:var(--shadow); }
+.mn { max-width:720px; margin:0 auto; background:var(--panel); border-radius:20px; border-top:5px solid var(--accent); padding:24px 20px 28px; box-shadow:var(--shadow); overflow-wrap:anywhere; }
 .mn.cat-kosakata { --accent:#b4532a; --accent-soft:#fcefdf; --accent-d:#f2a36f; --accent-soft-d:#33261d; }
 .mn.cat-grammar  { --accent:#1f6b66; --accent-soft:#e1f0ee; --accent-d:#7fd4cb; --accent-soft-d:#1c2f2e; }
 .mn.cat-jlpt     { --accent:#4946a5; --accent-soft:#ebe9fb; --accent-d:#aaa6ff; --accent-soft-d:#242247; }
 .mn.cat-latihan  { --accent:#973c72; --accent-soft:#f8e7f1; --accent-d:#f09ac8; --accent-soft-d:#34202e; }
-.nightMode .mn, .night_mode .mn, .night-mode .mn, html.nightMode .mn, html.night_mode .mn { --accent:var(--accent-d); --accent-soft:var(--accent-soft-d); }
+.nightMode .mn, .night_mode .mn, .night-mode .mn, html.nightMode .mn, html.night_mode .mn, html.mn-dark .mn, .mn-dark .mn, html[data-bs-theme="dark"] .mn { --accent:var(--accent-d); --accent-soft:var(--accent-soft-d); }
 ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; color:var(--muted); position:relative; top:-.25em; transition:opacity .12s ease; }
 .mn.furi-hidden ruby { cursor:pointer; }
 .mn.furi-hidden ruby rt { visibility:hidden; opacity:0; }
@@ -65,7 +65,7 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .rule { max-width:660px; margin:0 auto; }
 .rule p { margin:8px 0; font-size:18.5px; line-height:1.95; text-align:center; }
 .rule hr.rule-sep { border:none; height:1px; width:38%; max-width:150px; margin:14px auto; background:linear-gradient(90deg, transparent, var(--accent) 25%, var(--accent) 75%, transparent); opacity:.5; }
-.tables { margin:14px auto; }
+.tables { margin:14px auto; overflow-x:auto; max-width:100%; }
 .tables table { border-collapse:separate; border-spacing:0; margin:0 auto; font-size:18px; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .tables th { background:var(--accent-soft); color:var(--accent); font-weight:600; padding:6px 14px; border-bottom:1px solid var(--line); }
 .tables td { padding:6px 14px; border-top:1px solid var(--line); border-left:1px solid var(--line); }
@@ -104,7 +104,8 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .typebox button:hover { filter:brightness(1.06); }
 .typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
 .answer-block { margin-top:4px; }
-.nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card {
+.nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card,
+html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs-theme="dark"] .card, html[data-bs-theme="dark"] .mn {
   --bg:#191b20; --panel:#23262d; --ink:#ece8df; --muted:#a8a294; --line:#3a3e48;
   --teal:#8fd6cd; --teal-soft:#1e2f2e; --ok:#7fd0a0; --ok-soft:#1e2f26; --bad:#f19a90; --bad-soft:#3a2020;
   --shadow:0 2px 12px rgba(0,0,0,.35);
@@ -112,6 +113,42 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .nightMode .options .opt.correct, .night_mode .options .opt.correct, .night-mode .options .opt.correct { border-color:#5fbf8a; background:#1d3327; color:#a6e6c0; }
 .nightMode .options .opt.wrong, .night_mode .options .opt.wrong, .night-mode .options .opt.wrong { border-color:#e07065; background:#3a2020; color:#f3b1a8; }
 .nightMode .typebox button, .night_mode .typebox button, .night-mode .typebox button { color:#191b20; }
+
+@media (max-width: 560px) {
+  .card { padding:10px 8px 22px; font-size:20px; }
+  .mn { padding:18px 12px 22px; border-radius:16px; }
+  .term { font-size:36px; }
+  .meaning { font-size:23px; }
+  .meaning.big { font-size:28px; }
+  .reading { font-size:17px; padding:2px 12px; }
+  .en { font-size:15px; }
+  .chip { font-size:11px; padding:2px 11px; margin-bottom:12px; }
+  .pattern { font-size:22px; }
+  .pattern.small { font-size:16px; }
+  .rule p { font-size:17px; line-height:1.85; }
+  .sentence { font-size:23px; line-height:2.1; }
+  .prompt-block .line, .answer-block .line { font-size:21px; line-height:2.05; }
+  .line.id { font-size:14.5px !important; }
+  .options .opt { font-size:19px; padding:8px 12px; }
+  .answer { font-size:18px; padding:3px 14px; }
+  .full { font-size:17px; }
+  .examples .jp, .examples .reply { font-size:19px; line-height:1.95; }
+  .examples .id { font-size:14.5px; }
+  .explain { font-size:15.5px; padding:9px 12px; }
+  .note { font-size:14.5px; padding:7px 12px; }
+  .tables table { font-size:15px; }
+  .tables th, .tables td { padding:5px 8px; }
+  .typebox input#typein { font-size:21px; padding:8px 10px; }
+  .typebox button { font-size:15.5px; padding:8px 14px; }
+  .typehint { font-size:12.5px; }
+  .feedback { font-size:15.5px; }
+}
+@media (max-width: 380px) {
+  .term { font-size:32px; }
+  .meaning.big { font-size:25px; }
+  .sentence { font-size:21px; }
+  .prompt-block .line, .answer-block .line { font-size:19px; }
+}
 """
 
 
@@ -188,6 +225,11 @@ def latihan_accepted_for_blank(blank):
 # a click on any <ruby> toggles .show-rt on it. Without JS, furigana stay visible.
 FURIGANA_JS = """
 (function(){
+  var h = document.documentElement, b = document.body;
+  var dark = h.classList.contains('night-mode') || h.classList.contains('nightMode') || h.classList.contains('night_mode')
+    || h.getAttribute('data-bs-theme') === 'dark'
+    || (b && (b.classList.contains('nightMode') || b.classList.contains('night_mode') || b.classList.contains('night-mode')));
+  if (dark) h.classList.add('mn-dark'); else h.classList.remove('mn-dark');
   var roots = document.querySelectorAll('.mn');
   for (var i = 0; i < roots.length; i++) roots[i].classList.add('furi-hidden');
   if (!window.__minnaFuriClick) {

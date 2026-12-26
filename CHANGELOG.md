@@ -12,6 +12,12 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Follow app theme + mobile layout)
+- Latar kartu memakai `var(--canvas, var(--bg))`: di Anki modern (mis. 26.11) `--canvas` adalah warna kanvas aplikasi sehingga latar otomatis mengikuti tema terang/gelap Anki; fallback `--bg` untuk klien lama. Panel `.mn` tetap putih (terang) / abu gelap (gelap).
+- Deteksi gelap ditambah via JS: cek `html.night-mode` / `nightMode` / `night_mode` / `data-bs-theme=dark` / body `nightMode`/`night_mode` → menambah kelas `mn-dark` di `<html>`; CSS memakai `.mn-dark` + `[data-bs-theme="dark"]` + kelas night bawaan.
+- CSS responsif untuk HP: `@media (max-width:560px)` & `(max-width:380px)` — ukuran font, padding panel, opsi JLPT, kotak input, tabel (`overflow-x:auto`), dan `overflow-wrap:anywhere` agar tidak meluber.
+- Rebuild + checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Reply lines cleaned)
 - Baris balasan contoh (`……`) tidak lagi tampil mentah: `……` dihapus dari tampilan; baris tanya & balasan dipisah sebagai baris (`.line.reply` diberi panah `→` via CSS, terjemahan Indonesia `.line.id` kecil & muted). Diterapkan di Simulasi JLPT (13 soal dialog), Latihan (Bunpo) depan/belakang, dan contoh di Pola. `source/` tidak diubah. Rebuild + checks 11/11 PASS.
 
