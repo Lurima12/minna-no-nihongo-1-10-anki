@@ -581,24 +581,27 @@ def render_hyoki_sentence(sentence_md):
     return html, target
 
 
-def render_bunpou2(sentence_md, opts_md, seq):
-    """Star ordering: sentence has four ＿＿ blanks (3rd is ★); seq = option indices in blank order."""
+def render_bunpou2(sentence_md, opts_md, seq, star):
+    """Star ordering: sentence has four ＿＿ blanks; star (0..3) marks the ★ blank;
+    seq = option indices in blank order. Answer = opts[seq[star]]."""
     parts = sentence_md.split("＿＿")
     if len(parts) != 5:
         raise ValueError(f"bunpou2 sentence needs 4 blanks: {sentence_md!r}")
+    if star not in (0, 1, 2, 3):
+        raise ValueError(f"bunpou2 star index out of range: {star!r}")
     q = ""
     for k in range(4):
-        span = '<span class="blank star">★</span>' if k == 2 else '<span class="blank">＿</span>'
+        span = '<span class="blank star">★</span>' if k == star else '<span class="blank">＿</span>'
         q += ruby_keep(parts[k]) + span
     q += ruby_keep(parts[4])
     full = ""
     for k in range(4):
         frag = ruby_keep(opts_md[seq[k]])
-        if k == 2:
+        if k == star:
             frag = f'<span class="ans">{frag}</span>'
         full += ruby_keep(parts[k]) + frag
     full += ruby_keep(parts[4])
-    return f'<div class="line">{q}</div>', f'<div class="line">{full}</div>', seq[2]
+    return f'<div class="line">{q}</div>', f'<div class="line">{full}</div>', seq[star]
 
 
 def main():
@@ -747,12 +750,13 @@ def main():
             problems.append(f"L{n}: BUNPOU2 items = {len(bp)} (expected 2)")
         for k, it in enumerate(bp, 1):
             seq = it["seq"]
-            if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or sorted(seq) != [0, 1, 2, 3]:
-                problems.append(f"L{n} BUNPOU2 {k}: invalid options/sequence")
+            star = it.get("star", 2)
+            if len(it["opts"]) != 4 or len(set(it["opts"])) != 4 or sorted(seq) != [0, 1, 2, 3] or star not in (0, 1, 2, 3):
+                problems.append(f"L{n} BUNPOU2 {k}: invalid options/sequence/star")
                 continue
             letters = "ABCD"
             try:
-                q_html, full_html, ans_idx = render_bunpou2(it["sentence"], it["opts"], seq)
+                q_html, full_html, ans_idx = render_bunpou2(it["sentence"], it["opts"], seq, star)
             except ValueError as e:
                 problems.append(f"L{n} BUNPOU2 {k}: {e}")
                 continue
@@ -760,7 +764,9 @@ def main():
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
                 for j, o in enumerate(it["opts"]))
             ans_text = to_ruby_html(it["opts"][ans_idx])
-            fields = [f"Pelajaran {n:02d}", "Bunpou 2 ★", "Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, it["exp"]]
+            exp_clean = re.sub(r"\s*★ = .*$", "", it["exp"]).rstrip()
+            exp_text = f"{exp_clean} ★ = {strip_ruby_md(it['opts'][ans_idx])}."
+            fields = [f"Pelajaran {n:02d}", "Bunpou 2 ★", "Bunpou 2", q_html, opts_html, letters[ans_idx], ans_text, full_html, exp_text]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-bunpou2-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived", "bunpou2"],

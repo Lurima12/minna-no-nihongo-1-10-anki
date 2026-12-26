@@ -5910,12 +5910,12 @@
    "Pelajaran 01",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">ミラーさんは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> ありません。</div>",
+   "<div class=\"line\">ミラーさんは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> ありません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>社員<rt>しゃいん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. では</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. IMC</button>",
-   "B",
-   "<ruby>社員<rt>しゃいん</rt></ruby>",
-   "<div class=\"line\">ミラーさんは IMC の <span class=\"ans\"><ruby>社員<rt>しゃいん</rt></ruby></span> では ありません。</div>",
-   "ミラーさんは IMC の 社員では ありません: [IMC] + の + [社員] + では ありません. ★ = 社員."
+   "A",
+   "の",
+   "<div class=\"line\">ミラーさんは IMC <span class=\"ans\">の</span> <ruby>社員<rt>しゃいん</rt></ruby> では ありません。</div>",
+   "ミラーさんは IMC の 社員では ありません: [IMC] + の + [社員] + では ありません. ★ = の."
   ],
   "tags": [
    "pelajaran-01",
@@ -5928,7 +5928,7 @@
   "lesson": 1,
   "key": "jlpt-L01-bunpou2-1",
   "cards": 1,
-  "ans": 1,
+  "ans": 0,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -5938,12 +5938,12 @@
    "Pelajaran 01",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> ありません。</div>",
+   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> ありません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. では</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. わたし</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>先生<rt>せんせい</rt></ruby></button>",
-   "D",
-   "<ruby>先生<rt>せんせい</rt></ruby>",
-   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は わたし の <span class=\"ans\"><ruby>先生<rt>せんせい</rt></ruby></span> では ありません。</div>",
-   "あの 方は わたしの 先生では ありません: [わたし] + の + [先生] + では ありません. ★ = 先生."
+   "A",
+   "では",
+   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は わたし の <ruby>先生<rt>せんせい</rt></ruby> <span class=\"ans\">では</span> ありません。</div>",
+   "あの 方は わたしの 先生では ありません: [わたし] + の + [先生] + では ありません. ★ = では."
   ],
   "tags": [
    "pelajaran-01",
@@ -5956,7 +5956,7 @@
   "lesson": 1,
   "key": "jlpt-L01-bunpou2-2",
   "cards": 1,
-  "ans": 3,
+  "ans": 0,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -9638,12 +9638,12 @@
    "Pelajaran 02",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">これは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\">これは <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>本<rt>ほん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ではありません</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. わたし</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. の</button>",
-   "A",
-   "<ruby>本<rt>ほん</rt></ruby>",
-   "<div class=\"line\">これは わたし の <span class=\"ans\"><ruby>本<rt>ほん</rt></ruby></span> ではありません。</div>",
-   "これは わたしの 本ではありません: [わたし] + の + [本] + ではありません. ★ = 本."
+   "C",
+   "わたし",
+   "<div class=\"line\">これは <span class=\"ans\">わたし</span> の <ruby>本<rt>ほん</rt></ruby> ではありません。</div>",
+   "これは わたしの 本ではありません: [わたし] + の + [本] + ではありません. ★ = わたし."
   ],
   "tags": [
    "pelajaran-02",
@@ -9656,7 +9656,7 @@
   "lesson": 2,
   "key": "jlpt-L02-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -9666,12 +9666,12 @@
    "Pelajaran 02",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">あれは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\">あれは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ですか</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. かばん</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. だれ</button>",
-   "B",
-   "かばん",
-   "<div class=\"line\">あれは だれ の <span class=\"ans\">かばん</span> ですか。</div>",
-   "あれは だれの かばんですか: [だれ] + の + [かばん] + ですか. ★ = かばん."
+   "C",
+   "の",
+   "<div class=\"line\">あれは だれ <span class=\"ans\">の</span> かばん ですか。</div>",
+   "あれは だれの かばんですか: [だれ] + の + [かばん] + ですか. ★ = の."
   ],
   "tags": [
    "pelajaran-02",
@@ -9684,7 +9684,7 @@
   "lesson": 2,
   "key": "jlpt-L02-bunpou2-2",
   "cards": 1,
-  "ans": 1,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -13498,12 +13498,12 @@
    "Pelajaran 03",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">これは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\">これは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. です</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>日本<rt>にほん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. コンピューター</button>",
-   "D",
-   "コンピューター",
-   "<div class=\"line\">これは <ruby>日本<rt>にほん</rt></ruby> の <span class=\"ans\">コンピューター</span> です。</div>",
-   "これは 日本の コンピューターです: [日本] + の + [コンピューター] + です. ★ = コンピューター."
+   "B",
+   "です",
+   "<div class=\"line\">これは <ruby>日本<rt>にほん</rt></ruby> の コンピューター <span class=\"ans\">です</span>。</div>",
+   "これは 日本の コンピューターです: [日本] + の + [コンピューター] + です. ★ = です."
   ],
   "tags": [
    "pelajaran-03",
@@ -13516,7 +13516,7 @@
   "lesson": 3,
   "key": "jlpt-L03-bunpou2-2",
   "cards": 1,
-  "ans": 3,
+  "ans": 1,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -17918,12 +17918,12 @@
    "Pelajaran 04",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>起<rt>お</rt></ruby>きます。</div>",
+   "<div class=\"line\">わたしは <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>起<rt>お</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>半<rt>はん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>毎朝<rt>まいあさ</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. 6<ruby>時<rt>じ</rt></ruby></button>",
-   "A",
-   "<ruby>半<rt>はん</rt></ruby>",
-   "<div class=\"line\">わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> <span class=\"ans\"><ruby>半<rt>はん</rt></ruby></span> に <ruby>起<rt>お</rt></ruby>きます。</div>",
-   "わたしは 毎朝 6時半に 起きます: [毎朝] + [6時] + [半] + に 起きます. ★ = 半."
+   "C",
+   "<ruby>毎朝<rt>まいあさ</rt></ruby>",
+   "<div class=\"line\">わたしは <span class=\"ans\"><ruby>毎朝<rt>まいあさ</rt></ruby></span> 6<ruby>時<rt>じ</rt></ruby> <ruby>半<rt>はん</rt></ruby> に <ruby>起<rt>お</rt></ruby>きます。</div>",
+   "わたしは 毎朝 6時半に 起きます: [毎朝] + [6時] + [半] + に 起きます. ★ = 毎朝."
   ],
   "tags": [
    "pelajaran-04",
@@ -17936,7 +17936,7 @@
   "lesson": 4,
   "key": "jlpt-L04-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -22807,12 +22807,12 @@
    "Pelajaran 05",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>行<rt>い</rt></ruby>きます。</div>",
+   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>京都<rt>きょうと</rt></ruby>へ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>電車<rt>でんしゃ</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>来週<rt>らいしゅう</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>友達<rt>ともだち</rt></ruby>と</button>",
-   "B",
-   "<ruby>電車<rt>でんしゃ</rt></ruby>で",
-   "<div class=\"line\">わたしは <ruby>来週<rt>らいしゅう</rt></ruby> <ruby>友達<rt>ともだち</rt></ruby>と <span class=\"ans\"><ruby>電車<rt>でんしゃ</rt></ruby>で</span> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
-   "わたしは 来週 友達と 電車で 京都へ 行きます: [来週] + [友達と] + [電車で] + 京都へ 行きます. ★ = 電車で."
+   "D",
+   "<ruby>友達<rt>ともだち</rt></ruby>と",
+   "<div class=\"line\">わたしは <ruby>来週<rt>らいしゅう</rt></ruby> <span class=\"ans\"><ruby>友達<rt>ともだち</rt></ruby>と</span> <ruby>電車<rt>でんしゃ</rt></ruby>で <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
+   "わたしは 来週 友達と 電車で 京都へ 行きます: [来週] + [友達と] + [電車で] + 京都へ 行きます. ★ = 友達と."
   ],
   "tags": [
    "pelajaran-05",
@@ -22825,7 +22825,7 @@
   "lesson": 5,
   "key": "jlpt-L05-bunpou2-1",
   "cards": 1,
-  "ans": 1,
+  "ans": 3,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -22835,12 +22835,12 @@
    "Pelajaran 05",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\"><span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>来<rt>き</rt></ruby>ましたか。</div>",
+   "<div class=\"line\"><span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <ruby>来<rt>き</rt></ruby>ましたか。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>日本<rt>にほん</rt></ruby>へ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. いつ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>新幹線<rt>しんかんせん</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>家族<rt>かぞく</rt></ruby>と</button>",
-   "C",
-   "<ruby>新幹線<rt>しんかんせん</rt></ruby>で",
-   "<div class=\"line\">いつ <ruby>家族<rt>かぞく</rt></ruby>と <span class=\"ans\"><ruby>新幹線<rt>しんかんせん</rt></ruby>で</span> <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div>",
-   "いつ 家族と 新幹線で 日本へ 来ましたか: [いつ] + [家族と] + [新幹線で] + 日本へ 来ましたか. ★ = 新幹線で."
+   "A",
+   "<ruby>日本<rt>にほん</rt></ruby>へ",
+   "<div class=\"line\">いつ <ruby>家族<rt>かぞく</rt></ruby>と <ruby>新幹線<rt>しんかんせん</rt></ruby>で <span class=\"ans\"><ruby>日本<rt>にほん</rt></ruby>へ</span> <ruby>来<rt>き</rt></ruby>ましたか。</div>",
+   "いつ 家族と 新幹線で 日本へ 来ましたか: [いつ] + [家族と] + [新幹線で] + 日本へ 来ましたか. ★ = 日本へ."
   ],
   "tags": [
    "pelajaran-05",
@@ -22853,7 +22853,7 @@
   "lesson": 5,
   "key": "jlpt-L05-bunpou2-2",
   "cards": 1,
-  "ans": 2,
+  "ans": 0,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -28785,12 +28785,12 @@
    "Pelajaran 06",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">きのう <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\">きのう <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>映画<rt>えいが</rt></ruby>を</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>大阪<rt>おおさか</rt></ruby>で</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>見<rt>み</rt></ruby>ました</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>友達<rt>ともだち</rt></ruby>と</button>",
-   "A",
-   "<ruby>映画<rt>えいが</rt></ruby>を",
-   "<div class=\"line\">きのう <ruby>友達<rt>ともだち</rt></ruby>と <ruby>大阪<rt>おおさか</rt></ruby>で <span class=\"ans\"><ruby>映画<rt>えいが</rt></ruby>を</span> <ruby>見<rt>み</rt></ruby>ました。</div>",
-   "きのう 友達と 大阪で 映画を 見ました: 友達と + 大阪で + [映画を] + 見ました. ★ = 映画を."
+   "D",
+   "<ruby>友達<rt>ともだち</rt></ruby>と",
+   "<div class=\"line\">きのう <span class=\"ans\"><ruby>友達<rt>ともだち</rt></ruby>と</span> <ruby>大阪<rt>おおさか</rt></ruby>で <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ました。</div>",
+   "きのう 友達と 大阪で 映画を 見ました: 友達と + 大阪で + [映画を] + 見ました. ★ = 友達と."
   ],
   "tags": [
    "pelajaran-06",
@@ -28803,7 +28803,7 @@
   "lesson": 6,
   "key": "jlpt-L06-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 3,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -33883,12 +33883,12 @@
    "Pelajaran 07",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. もらい</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ました</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>花<rt>はな</rt></ruby>を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>山田<rt>やまだ</rt></ruby>さんに</button>",
-   "A",
-   "もらい",
-   "<div class=\"line\">わたしは <ruby>山田<rt>やまだ</rt></ruby>さんに <ruby>花<rt>はな</rt></ruby>を <span class=\"ans\">もらい</span> ました。</div>",
-   "わたしは 山田さんに 花を もらいました: 山田さんに + 花を + [もらい] + ました. ★ = もらい."
+   "C",
+   "<ruby>花<rt>はな</rt></ruby>を",
+   "<div class=\"line\">わたしは <ruby>山田<rt>やまだ</rt></ruby>さんに <span class=\"ans\"><ruby>花<rt>はな</rt></ruby>を</span> もらい ました。</div>",
+   "わたしは 山田さんに 花を もらいました: 山田さんに + 花を + [もらい] + ました. ★ = 花を."
   ],
   "tags": [
    "pelajaran-07",
@@ -33901,7 +33901,7 @@
   "lesson": 7,
   "key": "jlpt-L07-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -33911,12 +33911,12 @@
    "Pelajaran 07",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\"><span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span>。</div>",
+   "<div class=\"line\"><span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span>。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ましたか</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. もう</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>送<rt>おく</rt></ruby>り</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>荷物<rt>にもつ</rt></ruby>を</button>",
-   "C",
-   "<ruby>送<rt>おく</rt></ruby>り",
-   "<div class=\"line\">もう <ruby>荷物<rt>にもつ</rt></ruby>を <span class=\"ans\"><ruby>送<rt>おく</rt></ruby>り</span> ましたか。</div>",
-   "もう 荷物を 送りましたか: もう + 荷物を + [送り] + ましたか. ★ = 送り."
+   "A",
+   "ましたか",
+   "<div class=\"line\">もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>り <span class=\"ans\">ましたか</span>。</div>",
+   "もう 荷物を 送りましたか: もう + 荷物を + [送り] + ましたか. ★ = ましたか."
   ],
   "tags": [
    "pelajaran-07",
@@ -33929,7 +33929,7 @@
   "lesson": 7,
   "key": "jlpt-L07-bunpou2-2",
   "cards": 1,
-  "ans": 2,
+  "ans": 0,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -39262,12 +39262,12 @@
    "Pelajaran 08",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>高<rt>たか</rt></ruby>いです。</div>",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>高<rt>たか</rt></ruby>いです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. が</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. とても</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. おいしい</button>",
-   "A",
-   "です",
-   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は とても おいしい <span class=\"ans\">です</span> が <ruby>高<rt>たか</rt></ruby>いです。</div>",
-   "日本の 食べ物は とても おいしいですが 高いです: とても + おいしい + [です] + が 高いです. ★ = です."
+   "C",
+   "とても",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は <span class=\"ans\">とても</span> おいしい です が <ruby>高<rt>たか</rt></ruby>いです。</div>",
+   "日本の 食べ物は とても おいしいですが 高いです: とても + おいしい + [です] + が 高いです. ★ = とても."
   ],
   "tags": [
    "pelajaran-08",
@@ -39280,7 +39280,7 @@
   "lesson": 8,
   "key": "jlpt-L08-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -44390,12 +44390,12 @@
    "Pelajaran 09",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>好<rt>す</rt></ruby>きです。</div>",
+   "<div class=\"line\">わたしは <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <ruby>好<rt>す</rt></ruby>きです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>料理<rt>りょうり</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. イタリア</button>",
-   "B",
-   "<ruby>料理<rt>りょうり</rt></ruby>",
-   "<div class=\"line\">わたしは イタリア の <span class=\"ans\"><ruby>料理<rt>りょうり</rt></ruby></span> が <ruby>好<rt>す</rt></ruby>きです。</div>",
-   "わたしは イタリアの 料理が 好きです: イタリア + の + [料理] + が 好きです. ★ = 料理."
+   "C",
+   "の",
+   "<div class=\"line\">わたしは イタリア <span class=\"ans\">の</span> <ruby>料理<rt>りょうり</rt></ruby> が <ruby>好<rt>す</rt></ruby>きです。</div>",
+   "わたしは イタリアの 料理が 好きです: イタリア + の + [料理] + が 好きです. ★ = の."
   ],
   "tags": [
    "pelajaran-09",
@@ -44408,7 +44408,7 @@
   "lesson": 9,
   "key": "jlpt-L09-bunpou2-1",
   "cards": 1,
-  "ans": 1,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -44418,12 +44418,12 @@
    "Pelajaran 09",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">きょうは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <ruby>帰<rt>かえ</rt></ruby>ります。</div>",
+   "<div class=\"line\">きょうは <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <ruby>帰<rt>かえ</rt></ruby>ります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. あります</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>早<rt>はや</rt></ruby>く</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. から</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>用事<rt>ようじ</rt></ruby>が</button>",
-   "C",
-   "から",
-   "<div class=\"line\">きょうは <ruby>用事<rt>ようじ</rt></ruby>が あります <span class=\"ans\">から</span> <ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ります。</div>",
-   "きょうは 用事が ありますから 早く 帰ります: 用事が + あります + [から] + 早く 帰ります. ★ = から."
+   "B",
+   "<ruby>早<rt>はや</rt></ruby>く",
+   "<div class=\"line\">きょうは <ruby>用事<rt>ようじ</rt></ruby>が あります から <span class=\"ans\"><ruby>早<rt>はや</rt></ruby>く</span> <ruby>帰<rt>かえ</rt></ruby>ります。</div>",
+   "きょうは 用事が ありますから 早く 帰ります: 用事が + あります + [から] + 早く 帰ります. ★ = 早く."
   ],
   "tags": [
    "pelajaran-09",
@@ -44436,7 +44436,7 @@
   "lesson": 9,
   "key": "jlpt-L09-bunpou2-2",
   "cards": 1,
-  "ans": 2,
+  "ans": 1,
   "variant": "Bunpou 2 ★"
  },
  {
@@ -48193,12 +48193,12 @@
    "Pelajaran 10",
    "Bunpou 2 ★",
    "Bunpou 2",
-   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby>に <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> あります。</div>",
+   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby>に <span class=\"blank star\">★</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> <span class=\"blank\">＿</span> あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. いす</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. が</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>机<rt>つくえ</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. と</button>",
-   "A",
-   "いす",
-   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby>に <ruby>机<rt>つくえ</rt></ruby> と <span class=\"ans\">いす</span> が あります。</div>",
-   "わたしの 部屋に 机と いすが あります: 机 + と + [いす] + が あります. ★ = いす."
+   "C",
+   "<ruby>机<rt>つくえ</rt></ruby>",
+   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby>に <span class=\"ans\"><ruby>机<rt>つくえ</rt></ruby></span> と いす が あります。</div>",
+   "わたしの 部屋に 机と いすが あります: 机 + と + [いす] + が あります. ★ = 机."
   ],
   "tags": [
    "pelajaran-10",
@@ -48211,7 +48211,7 @@
   "lesson": 10,
   "key": "jlpt-L10-bunpou2-1",
   "cards": 1,
-  "ans": 0,
+  "ans": 2,
   "variant": "Bunpou 2 ★"
  },
  {

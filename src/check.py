@@ -101,6 +101,7 @@ def main():
     # C6 JLPT simulation (Isian + Yomi + Hyoki + Bunpou 2 ★)
     jbad = []
     jtotal = 0
+    star_positions = {}
     for n in range(1, 11):
         items = [x for x in notes if x["kind"] == "jlpt" and x["lesson"] == n]
         vc = {}
@@ -122,13 +123,24 @@ def main():
                 jbad.append(f"{it['key']}: answer/explanation missing")
             if variant == "Isian" and "＿＿" not in qfield:
                 jbad.append(f"{it['key']}: no blank in question")
-            if variant == "Bunpou 2 ★" and (qfield.count('class="blank') != 4 or 'class="blank star"' not in qfield):
-                jbad.append(f"{it['key']}: star question must have 4 blanks incl. ★")
+            if variant == "Bunpou 2 ★":
+                if qfield.count('class="blank') != 4 or qfield.count('class="blank star"') != 1:
+                    jbad.append(f"{it['key']}: star question must have 4 blanks incl. exactly one ★")
+                else:
+                    # star position (1-based) and answer must equal the highlighted fragment in Full
+                    before = qfield.split('class="blank star"')[0]
+                    pos = before.count('class="blank') + 1
+                    star_positions[pos] = star_positions.get(pos, 0) + 1
+                    m = re.search(r'<span class="ans">(.*?)</span>', it["fields"][7], flags=re.S)
+                    if not m or m.group(1) != it["fields"][6]:
+                        jbad.append(f"{it['key']}: star answer does not match highlighted fragment in Full")
             if variant in ("Yomi", "Hyoki") and "q-target" not in qfield:
                 jbad.append(f"{it['key']}: hyoki/yomi question missing q-target")
             if "derived" not in it["tags"]:
                 jbad.append(f"{it['key']}: missing derived tag")
-    add("C6", "JLPT simulation (per lesson: 4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 8; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} " + "; ".join(jbad[:8]))
+    if len(star_positions) < 2:
+        jbad.append(f"bunpou2 star position not varied: {star_positions}")
+    add("C6", "JLPT simulation (per lesson: 4 Isian + 1 Yomi + 1 Hyoki + 2 Bunpou 2 ★ = 8; ★ can sit in any blank; clickable options, answer + explanation, derived tag)", not jbad, f"items={jtotal} star_positions={dict(sorted(star_positions.items()))} " + "; ".join(jbad[:8]))
 
     # C7 deck integrity
     apkg = os.path.join(EXPORT, "minna-1-10.apkg")

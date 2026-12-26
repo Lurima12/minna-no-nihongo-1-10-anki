@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Variasi JLPT ditambah: Yomi (kanji→kana) 10, Hyoki (kana→kanji) 10, Bunpou 2 ★ 20; total JLPT 80 (8/pelajaran); 1.732 note / 2.489 kartu; 11/11 PASS
+last_change:    Posisi ★ Bunpou 2 bervariasi (5× tiap posisi 1–4); jawaban & pembahasan ikut posisi ★; rebuild 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.732 notes / 2.489 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```

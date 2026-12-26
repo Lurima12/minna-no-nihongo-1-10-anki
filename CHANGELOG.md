@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Bunpou 2 ★ star position)
+- Posisi ★ pada Bunpou 2 tidak lagi selalu di rumpang ke-3: tiap item punya `star` (0–3); sebaran 20 item = 5× posisi 1, 5× posisi 2, 5× posisi 3, 5× posisi 4. Jawaban = fragmen di posisi ★; pembahasan & sorotan `Full` mengikuti posisi ★. `check.py` C6 memverifikasi posisi ★ bervariasi dan jawaban = fragmen tersorot. Rebuild + checks 11/11 PASS.
+
 ### Added — 2026-12-26 (CR-9: JLPT variations Yomi, Hyoki, Bunpou 2 ★)
 - Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Isian + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
 - Template JLPT: field baru `Variant` (chip `Pelajaran XX · Simulasi JLPT · Varian`), gaya `.q-target` (garis bawah aksen), `.blank.star` (kotak ★), `.line.inst` untuk instruksi Yomi/Hyoki, spasi antar fragmen dipertahankan (`ruby_keep`).

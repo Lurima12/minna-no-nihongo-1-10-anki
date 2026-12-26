@@ -105,7 +105,7 @@
   "Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran 10::Simulasi JLPT": 9215377765131295022
  },
  "apkg": "export/minna-1-10.apkg",
- "apkg_sha256": "b66b4a4f7953f1e0ccb03783ed91c735feccabc1a2f180ca55bded0dfb565ad9",
+ "apkg_sha256": "4359b262679c084083e14ebd12fd07a807d9766fc59e757008747d622dacf065",
  "csv": [
   {
    "file": "csv/kosakata_all.csv",
