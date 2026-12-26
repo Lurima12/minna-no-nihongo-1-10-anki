@@ -21,7 +21,7 @@ Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **S
 ## Struktur & isi deck
 
 ```
-Minna no Nihongo I (1–10)
+Minna no Nihongo I (Pelajaran 1 - 10)
 └── Pelajaran 01 … Pelajaran 10
     ├── Grammar            → penjelasan/teori pola tata bahasa saja (Pola)
     ├── Kosakata           → menghafal daftar kosakata (dua arah JP↔ID + English)

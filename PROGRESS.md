@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Latihan type-in pindah ke native {{type:Typed}} / #typeans (seperti deck WaniKani) agar keyboard AnkiDroid muncul; JS tetap cek multi-jawaban; 11/11 PASS
+last_change:    Root deck di-rename jadi 'Minna no Nihongo I (Pelajaran 1 - 10)'; rebuild 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -131,7 +131,7 @@ cd minna-1-10-anki
 .venv/bin/python src/check.py     # 11/11 PASS
 ```
 
-Review: impor `export/minna-1-10.apkg` → `Minna no Nihongo I (1–10)` → Pelajaran 01 (Kosakata / Grammar / Simulasi JLPT) dan `Latihan` → Kosakata / Grammar → Pelajaran 01.
+Review: impor `export/minna-1-10.apkg` → `Minna no Nihongo I (Pelajaran 1 - 10)` → Pelajaran 01 (Kosakata / Grammar / Simulasi JLPT) dan `Latihan` → Kosakata / Grammar → Pelajaran 01.
 
 ## Measurements
 

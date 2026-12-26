@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Deck rename)
+- Root deck di-rename menjadi `Minna no Nihongo I (Pelajaran 1 - 10)` (sebelumnya `Minna no Nihongo I (1–10)`); semua subdeck, GUID, jumlah note/kartu tidak berubah. Rebuild + checks 11/11 PASS.
+
 ### Fixed — 2026-12-26 (AnkiDroid type-in keyboard, native typeans)
 - Setelah membandingkan dengan deck WaniKani (yang keyboard-nya muncul di AnkiDroid): input kustom `<input id="typein">` diganti dengan field type-in native Anki `{{type:Typed}}` (`<input id="typeans">`) di depan kartu Latihan. AnkiDroid hanya membuka keyboard untuk type-in native ini.
 - Field baru `Typed` (= jawaban kana kanonik) di model `Minna Latihan (Type-in)`; tidak ditampilkan di belakang (tanpa diff native). Pemeriksaan jawaban tetap milik kita: JS membaca `#typeans`, normalisasi hiragana/katakana/romaji (`minnaNormalize`), tombol Periksa/Enter → feedback `✓ Benar!` / `✗ Belum tepat, coba lagi.`.

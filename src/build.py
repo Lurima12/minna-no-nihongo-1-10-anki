@@ -24,7 +24,7 @@ import genanki  # noqa: E402
 DATA = os.path.join(ROOT, "data")
 EXPORT = os.path.join(ROOT, "export")
 CSVDIR = os.path.join(EXPORT, "csv")
-ROOT_DECK_NAME = "Minna no Nihongo I (1–10)"
+ROOT_DECK_NAME = "Minna no Nihongo I (Pelajaran 1 - 10)"
 NO_CLOZE_SECTIONS = {(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)}  # CR-1: sections without example sentences
 
 TYPEIN_JS = open(os.path.join(ROOT, "src", "typein.js"), encoding="utf-8").read()

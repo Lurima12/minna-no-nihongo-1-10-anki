@@ -14,7 +14,7 @@
 | C8 | No duplicates | 0 duplicate GUIDs; 0 duplicate ID→JP fronts among two-way notes | `src/check.py` | `checks/latest.json` |
 | C9 | Language rules | 0 romaji letters in Japanese fields (allowlist: IMC, AKC, CD, ATM, SF, VHS, PC, "Thank you"); every kanji wrapped in `<ruby>` in vocab Term, Pola fields, sentence lines of Latihan, and JLPT Question/Options/AnswerText/Full; Reading kana-only | `src/check.py` | `checks/latest.json` |
 | C10 | Docs/checkpoints | docs pack present; STATE block in PROGRESS; commit per stage | `src/check.py` + `git log` | `checks/latest.json` |
-| C11 | Latihan type-in | Kosakata ≥700 type-in notes (746); Latihan Grammar = 61 = every section with examples; every `Accepted` is a non-empty JSON list of hiragana-only strings; Front/Back non-empty; tags `latihan` + `latihan-kotoba`/`latihan-bunpo`; deck = `Minna no Nihongo I (1–10)::Pelajaran XX::Latihan::Bunpo` (grammar) / `::Latihan::Kotoba` (kosakata) | `src/check.py` | `checks/latest.json` |
+| C11 | Latihan type-in | Kosakata ≥700 type-in notes (746); Latihan Grammar = 61 = every section with examples; every `Accepted` is a non-empty JSON list of hiragana-only strings; Front/Back non-empty; tags `latihan` + `latihan-kotoba`/`latihan-bunpo`; deck = `Minna no Nihongo I (Pelajaran 1 - 10)::Pelajaran XX::Latihan::Bunpo` (grammar) / `::Latihan::Kotoba` (kosakata) | `src/check.py` | `checks/latest.json` |
 
 ## User limits turned into rules
 

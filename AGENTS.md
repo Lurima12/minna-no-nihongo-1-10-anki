@@ -1,4 +1,4 @@
-# AGENTS.md — Minna no Nihongo I (1–10) Anki Deck
+# AGENTS.md — Minna no Nihongo I (Pelajaran 1 - 10) Anki Deck
 
 ## Role and goal
 

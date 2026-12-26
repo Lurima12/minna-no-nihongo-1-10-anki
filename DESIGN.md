@@ -32,7 +32,7 @@ An Anki deck for **Minna no Nihongo I Lessons 1–10**, sourced from `source/pel
 ## Deck tree
 
 ```
-Minna no Nihongo I (1–10)
+Minna no Nihongo I (Pelajaran 1 - 10)
 └── Pelajaran 01 … Pelajaran 10
     ├── Grammar            (Pola: teori/penjelasan tata bahasa)
     ├── Kosakata           (vocab, expressions, reference tables)
