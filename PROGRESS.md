@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    CR-6 — furigana default tersembunyi, klik kanji untuk toggle; semua template (qfmt & afmt) + CSS; 11/11 PASS
+last_change:    tombol Periksa di Latihan type-in dipindah ke bawah kolom input (.typebox flex-column); rebuild, 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -70,6 +70,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — CR-5 rebuild: `build.py` OK (1.692 note / 2.449 kartu); apkg `collection.anki2`: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan (Bunpo) 6, Latihan (Kotoba) 95, Simulasi JLPT 4; deck rows 62. `check.py`: **11/11 PASS**.
 
 - 2026-12-26 — CR-6 rebuild: `src/build.py` menambahkan `FURIGANA_JS` ke 9 template (5 model, qfmt+afmt); `node --check` 0 error; `check.py` **11/11 PASS** (C7 furi_js=True, css `.furi-hidden`/`.show-rt` ada); 1.692 note / 2.449 kartu tetap.
+
+- 2026-12-26 — Layout Latihan: `.typebox` diubah `flex-direction:column`; tombol Periksa di bawah input (full width, centered); rebuild + `check.py` 11/11 PASS.
 
 ## Verification log
 

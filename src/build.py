@@ -90,10 +90,11 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .feedback { margin-top:12px; font-size:17px; font-weight:600; min-height:1.2em; }
 .feedback.ok { color:var(--ok); }
 .feedback.no { color:var(--bad); }
-.typebox { display:flex; gap:8px; justify-content:center; align-items:stretch; max-width:520px; margin:18px auto 0; }
-.typebox input#typein { flex:1; min-width:0; font:inherit; font-size:24px; text-align:center; padding:8px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
+.typebox { display:flex; flex-direction:column; align-items:center; gap:10px; max-width:480px; margin:18px auto 0; }
+.typebox input#typein { width:100%; font:inherit; font-size:24px; text-align:center; padding:9px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
 .typebox input#typein:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
-.typebox button { font:inherit; font-size:17px; font-weight:700; padding:0 18px; color:#fff; background:var(--accent); border:none; border-radius:12px; cursor:pointer; }
+.typebox button { width:100%; font:inherit; font-size:17px; font-weight:700; padding:9px 18px; color:#fff; background:var(--accent); border:none; border-radius:12px; cursor:pointer; }
+.typebox button:hover { filter:brightness(1.06); }
 .typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
 .answer-block { margin-top:4px; }
 .nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card {
