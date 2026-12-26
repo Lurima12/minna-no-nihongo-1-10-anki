@@ -68,7 +68,7 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 ## Resolved / remaining decisions
 
 - **D8 — resolved (CR-2):** `Simulasi JLPT` stays a separate subdeck under each Pelajaran.
-- **D9 — open (M4):** sync corrected md back to `folder sumber asli (Downloads/Archives/pelajaran 1 - 10)/`? Default: keep project copies (`source/`), originals untouched.
+- **D9 — open (M4):** sync corrected md back to the user's original Downloads folder (outside repo)? Default: keep project copies (`source/`), originals untouched.
 - **D10 — resolved:** English gloss lowercase, comma-separated.
 - **D11 — CR-1:** Rumpang cards only for IV sections that have ≥1 numbered source example (61/66); the five sections without examples get a Pola card only.
 - **D12:** learned from genanki 0.13.1: `Model(fields=[{"name": ...}])`, no `Deck.add_child`; subdecks are produced by `::` names and all decks passed to `Package`. `src/build.py` encodes this.

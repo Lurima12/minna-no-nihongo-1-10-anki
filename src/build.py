@@ -798,7 +798,7 @@ def main():
     def write_csv(path, model_key, rows):
         _, fields_names = MODELS[model_key]
         with open(path, "w", encoding="utf-8", newline="") as fh:
-            w = csv.writer(fh)
+            w = csv.writer(fh, lineterminator="\n")
             w.writerow(fields_names + ["Tags"])
             for r in rows:
                 w.writerow(r["fields"] + [" ".join(r["tags"])])

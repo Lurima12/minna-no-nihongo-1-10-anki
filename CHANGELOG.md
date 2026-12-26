@@ -2,7 +2,30 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; code versions use SemVer, content stages use dated labels (UTC+7).
 
+## [1.0.0] - 2026-12-26
+
+Rilis publik pertama — **Minna no Nihongo I (Pelajaran 1–10) Anki Deck** (1.732 catatan · 2.489 kartu).
+
+### Ditambahkan
+- Kosakata Pelajaran 1–10 lengkap (inti, ungkapan, tabel referensi): 779 catatan (757 dua arah + English gloss, 22 satu arah).
+- Grammar (Pola): 66 kartu teori dengan kurung siku peran, tanda `+`, garis pemisah, contoh dialog rapi.
+- Latihan type-in: Bunpo 61 kartu + Kotoba 746 kartu (kolom ketik native `{{type:Typed}}`, keyboard HP didukung).
+- Simulasi JLPT: 80 soal — Isian (40), Yomi (10), Hyoki (10), Bunpou 2 ★ (20, posisi ★ bervariasi).
+- Tampilan: centered panel, aksen warna per kategori, mode terang/gelap mengikuti Anki, responsif HP, furigana klik (default tersembunyi).
+- Struktur: `Pelajaran 01–10` → `Grammar`, `Kosakata`, `Latihan::{Bunpo, Kotoba}`, `Simulasi JLPT`.
+- Ekspor CSV (55 file), dokumentasi lengkap, `check.py` 11/11 PASS.
+
+### Diperbaiki
+- 26 temuan crosscheck md vs PDF (2 typo md + 24 typo buku) — lihat `CROSSCHECK.md`.
+- Label chip `Pola 1` (tidak lagi "Pola Pola 1"), furigana lebih kecil + berjarak, jawaban tidak bocor di prompt Latihan, latar mengikuti tema aplikasi.
+
 ## [Unreleased]
+
+_Tidak ada perubahan setelah 1.0.0._
+
+<details><summary>Riwayat pengembangan sebelum rilis</summary>
+
+
 
 ### Added — 2026-12-26
 - Project kickoff: trailhead pack (`AGENTS.md`, `DESIGN.md`, `CRITERIA.md`, `ARCHITECTURE.md`, `PROGRESS.md`, `CHANGELOG.md`, `CROSSCHECK.md`).
@@ -110,3 +133,5 @@ All notable changes to this project are documented here. Format follows Keep a C
 - 24 book typos/misprints corrected in `source/pelajaran-XX.md` (originals preserved in `source/original/`): Thailand ×2, Apakah itu kamus?, basement, barang elektronik, menunjukkan, lawan bicara, berkaitan, Los Angeles, di bagian, pekerjaan, buah-buahan, stapler, Terima kasih, partikel ×2, Negatif, baseball (…), melakukan, dengan cepat, tradisional, Tokyo Disneyland ×3.
 - Left as printed: `Pramuniaga B: Berapa?` (Pel. 3, l.117) — documented in `CROSSCHECK.md`.
 - `CROSSCHECK.md` filled: sign-off 10/10 lessons, 26 findings, refuted suspicions, non-material differences, internet secondary-source policy.
+
+</details>

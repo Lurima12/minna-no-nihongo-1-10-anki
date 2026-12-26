@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 work/
 checks/tmp/
+.env
+.env.*
+*.pem
+*.key

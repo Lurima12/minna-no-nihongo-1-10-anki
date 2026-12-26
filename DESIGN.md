@@ -52,16 +52,16 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 | **Kosakata 1 arah** (`Minna Kosakata (JP → ID)`) | 1 | Term ber-ruby | Reading, meaning, English, note. Dipakai 22 note: 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) |
 | **Grammar — Pola** | 1 | Chip `Pelajaran XX · Pola N` + judul pola dengan kurung siku peran (`[Kata Benda₁] は [Kata Benda₂] です`) + prompt | Aturan (teks buku + kurung siku), tabel bentuk, 2 contoh, catatan |
 | **Simulasi JLPT** | 1 | Chip indigo `Pelajaran XX · Simulasi JLPT · Varian`; varian: `Isian` (rumpang), `Yomi` (kanji tebal → hiragana), `Hyoki` (hiragana tebal → kanji), `Bunpou 2 ★` (4 rumpang; ★ bisa di posisi 1–4 sesuai `star` item); soal ber-ruby, 4 tombol opsi A–D (klik → hijau/merah + feedback) | Jawaban + kalimat lengkap + pembahasan |
-| **Latihan (Type-in)** — Kosakata | 1 | Chip plum `Pelajaran XX · Latihan Kosakata`, arti ID (+ Hint) + English (bacaan kana di catatan arti di-mask `…`), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Detail kata ber-ruby, reading, arti, English, catatan |
-| **Latihan (Type-in)** — Grammar | 1 | Chip `Pelajaran XX · Latihan Grammar`, kalimat buku dengan ［ ］ (tanpa judul pola — judul `Meta` hanya di belakang), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Judul pola, kalimat lengkap dengan jawaban disorot, terjemahan, pembahasan |
+| **Latihan (Type-in)** — Kotoba | 1 | Chip plum `Pelajaran XX · Latihan Kotoba`, arti ID (+ Hint) + English (bacaan kana di catatan arti di-mask `…`), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Detail kata ber-ruby, reading, arti, English, catatan |
+| **Latihan (Type-in)** — Bunpo | 1 | Chip `Pelajaran XX · Latihan Bunpo`, kalimat buku dengan ［ ］ (tanpa judul pola — judul `Meta` hanya di belakang), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Judul pola, kalimat lengkap dengan jawaban disorot, terjemahan, pembahasan |
 
 ### Type-in rules (Latihan)
 
-- Normalisasi jawaban (JS `minnaNormalize` di `src/typein.js`): romaji → hiragana (Hepburn/wāpuro: `shi/chi/tsu/fu`, digraf `kya/sha/cha/nya/hya/mya/rya/ja/...`, sokuon `kk/tt/ss/tch`, `n`/`n'`, vokal panjang `ou/oo/ō`), katakana → hiragana, `ー` diekspansi ke vokal sebelumnya, buang spasi/tanda baca/kurung.
-- Jawaban tersimpan sebagai array JSON ternormalisasi (field `Accepted`, hanya hiragana).
-- Varian partikel: `は` menerima `は`/`わ`; `へ` menerima `へ`/`え`; `を` menerima `を`/`お`; `じゃ(では) ありません` menerima `じゃありません`/`ではありません`/`でわありません`.
-- Latihan Kosakata: 746 dari 757 note dua arah (yang punya bacaan kana bersih; 11 dilewati karena kanoniknya mengandung Latin/angka, mis. `IMC`, `CD`, `ATM`). Latihan Grammar: 61 (semua bagian yang punya contoh bernomor; 5 bagian CR-1 tanpa contoh tidak punya Latihan).
-- Type-in dinilai di sisi klien (umpan balik langsung); penilaian ulang tetap oleh Anki (Again/Hard/Good/Easy).
+- Input memakai field type-in **native Anki** `{{type:Typed}}` (`<input id="typeans">`) — di AnkiDroid/AnkiMobile keyboard muncul otomatis seperti deck WaniKani. Tidak ada tombol Periksa; jawaban dicek saat menekan **Tampilkan Jawaban** (sisi belakang menampilkan kunci kana/kanji ber-ruby + arti/pembahasan).
+- Pengguna bebas mengetik hiragana, katakana, atau romaji; sisi belakang menampilkan bacaan kana yang benar sehingga bisa dinilai sendiri (Again/Hard/Good/Easy).
+- Latihan (Kotoba) 746 dari 757 note dua arah (yang punya bacaan kana bersih; 11 dilewati karena kanoniknya mengandung Latin/angka, mis. `IMC`, `CD`, `ATM`). Latihan (Bunpo) 61 (semua bagian yang punya contoh bernomor; 5 bagian CR-1 tanpa contoh tidak punya Latihan).
+- Prompt Kotoba: bacaan kana yang muncul di catatan arti di-mask `…` (`mask_answer_text`), jadi jawaban tidak bocor; prompt Bunpo tidak menampilkan judul pola (`Meta` hanya di belakang).
+- Field `Accepted` (JSON kana ternormalisasi) dan `src/typein.js` tetap disimpan sebagai data referensi (tidak dijalankan di kartu).
 
 ### JLPT clickable options
 
@@ -74,7 +74,7 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 - **Kurung siku pemisah peran:** `Kata Benda₁` → `[Kata Benda₁]`, `Kata Benda₂` → `[Kata Benda₂]`, `Kata Benda (waktu)` → `[Kata Benda (waktu)]`, `Kata Kerja` → `[Kata Kerja]`, `Kata Kerja Transitif` → `[Kata Kerja Transitif]`, `Kata Sifat` → `[Kata Sifat]`, `Kata Tanya`, `Kata Keterangan`, `Kata Bantu Bilangan`, dan di judul pola `tempat`/`Tempat` → `[tempat]`/`[Tempat]`. Diterapkan di judul Pola, judul di Latihan Grammar, paragraf aturan, catatan, dan sel tabel; **tidak** pada kalimat contoh asli.
 - **Furigana (CR-6):** ruby HTML; `rt` 0.45em digeser ke atas (`top:-.25em`). **Default tersembunyi:** JS menambahkan kelas `furi-hidden` ke `.mn` (CSS `ruby rt { visibility:hidden; opacity:0 }`), klik pada `<ruby>` men-toggle kelas `show-rt` sehingga furigana muncul/hilang. Tanpa JS, furigana tetap tampil (progressive enhancement).
 - **Warna aksen kategori:** Kosakata terakota `#b4532a`, Grammar teal `#1f6b66`, Simulasi JLPT indigo `#4946a5`, Latihan plum `#973c72` (versi gelap: `#f2a36f`, `#7fd4cb`, `#aaa6ff`, `#f09ac8`). Tiap kartu dibungkus panel `.mn` dengan garis aksen atas, sudut membulat, dan latar panel.
-- **Mode terang/gelap:** CSS variabel di `.card`; override pada `.nightMode .card`, `.nightMode.card`, `body.nightMode`, `body.night_mode`, `.night_mode .card`, `html.nightMode .card`, `.night-mode .card`, dst. Aksen kategori otomatis memakai varian gelap.
+- **Mode terang/gelap mengikuti aplikasi:** latar `.card` memakai `var(--canvas, var(--bg))` (warna kanvas Anki), panel `.mn` memakai `--panel` terang/gelap; deteksi kelas `nightMode`/`night_mode`/`night-mode`/`data-bs-theme=dark` + penanda JS `html.mn-dark`. CSS responsif `@media (max-width:560px)` & `(max-width:380px)`, `overflow-wrap:anywhere`, tabel `overflow-x:auto`.
 
 ## Scope of Kosakata notes
 
@@ -106,4 +106,4 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 - [x] R8 CSV exports mirror notes (55 files, 5 groups)
 - [x] R9 stable GUIDs
 - [x] R10 apkg opens structurally; centered theme, accent per category, light+dark, ruby spacing/size
-- [x] R11 Latihan type-in accepts hiragana, katakana, romaji (normalized); feedback via Periksa/Enter
+- [x] R11 Latihan type-in memakai `{{type:Typed}}` native (keyboard HP jalan), prompt murni, tanpa tombol Periksa; jawaban di sisi belakang

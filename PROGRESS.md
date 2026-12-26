@@ -118,7 +118,7 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 
 ## Open questions
 
-- D9: sinkronkan md terkoreksi kembali ke `folder sumber asli (Downloads/Archives/pelajaran 1 - 10)/`? Default: tidak, laporan saja.
+- D9: sinkronkan md terkoreksi kembali ke folder sumber asli di luar repo (Downloads/Archives/pelajaran 1 - 10)? Default: tidak, laporan saja.
 - CR-1 follow-up: mau item Latihan turunan untuk 5 bagian tanpa contoh? Default: tidak.
 
 ## Known issues

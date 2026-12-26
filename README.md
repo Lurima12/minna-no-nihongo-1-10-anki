@@ -1,80 +1,100 @@
-# Minna no Nihongo I (Pelajaran 1–10) — Anki Deck
+# 🇯🇵 Minna no Nihongo I (Pelajaran 1–10) — Deck Anki Interaktif
 
-Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **Simulasi JLPT** Pelajaran 1–10, disusun dari file Markdown pelajaran yang sudah di-crosscheck baris-per-baris terhadap scan PDF *Minna no Nihongo I: Terjemahan dan Keterangan Tata Bahasa* (edisi ke-2, bahasa Indonesia).
+Deck Anki lengkap untuk belajar **Minna no Nihongo I (Edisi ke-2, terjemahan Indonesia)** dari **Pelajaran 1 sampai 10** — kosakata, tata bahasa, latihan mengetik, dan simulasi JLPT dalam satu paket siap impor.
 
-## File siap pakai
+> **Unduh versi terbaru:** [Halaman Releases](../../releases/latest) → ambil file `minna-1-10.apkg` → impor ke Anki. Gratis.
 
-| File | Isi |
-| --- | --- |
-| `export/minna-1-10.apkg` | Paket Anki siap impor (**1.732 note · 2.489 kartu**) |
-| `export/csv/*.csv` | 55 CSV (header = nama field + Tags): `kosakata`, `pola`, `jlpt`, `latihan_kosakata`, `latihan_grammar` — masing-masing `*_all.csv` + `*_L01..L10.csv` |
-| `data/coverage.json`, `data/manifest.json` | Laporan cakupan & manifest build |
-| `checks/latest.json`, `checks/history.log` | Hasil verifikasi terakhir (11/11 lolos) |
+## Kenapa deck ini?
 
-## Cara impor
+- **1.732 catatan · 2.489 kartu** — semua tabel kosakata, ungkapan, dan tabel referensi Pelajaran 1–10 sudah masuk.
+- **5 deck per pelajaran**, masing-masing punya peran jelas: baca teori → hafalkan kata → latihan ketik → uji dengan gaya JLPT.
+- **Furigana klik** — furigana tersembunyi secara default; klik kanji untuk memunculkan/menyembunyikannya.
+- **Latihan type-in** memakai kolom ketik native Anki — keyboard HP (AnkiDroid / AnkiMobile) muncul otomatis; jawaban boleh ditulis dalam hiragana, katakana, atau romaji.
+- **Simulasi JLPT** bergaya N5 dengan opsi A–D yang bisa diklik langsung, lengkap dengan pembahasan berbahasa Indonesia.
+- **Tampilan modern** — mode terang & gelap mengikuti tema aplikasi Anki, warna aksen berbeda tiap jenis deck, rapi di layar HP.
+- **Bahasa pengantar Indonesia**; English gloss tersedia di kartu kosakata.
 
-1. Buka Anki → **File → Import…** → pilih `export/minna-1-10.apkg`.
-2. Biarkan opsi bawaan; klik **Import**.
-3. Impor ulang file yang sama memperbarui catatan lama (GUID stabil), bukan menggandakan. Jika sebelumnya sudah impor versi lama, hapus deck lama dulu agar tipe kartu & CSS ikut terbarui.
-4. Untuk Latihan type-in (parent `Latihan` = campur Bunpo + Kotoba; pilih subdeck `Bunpo`/`Kotoba` untuk fokus): ketik jawaban (hiragana / katakana / romaji) lalu tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan. Untuk Simulasi JLPT: opsi A–D bisa diklik langsung.
+## Isi paket
 
-## Struktur & isi deck
+| Bagian | Jumlah | Untuk apa |
+| --- | ---: | --- |
+| Kosakata (dua arah JP↔ID) | 757 catatan · 1.514 kartu | Menghafal arti dan mengingat kembali kata Jepang |
+| Kosakata (satu arah JP→ID) | 22 kartu | Marga Jepang & beberapa kata dengan petunjuk arti yang sama |
+| Grammar — Pola | 66 kartu | Ringkasan teori tata bahasa + tabel bentuk + contoh dari buku |
+| Latihan — Bunpo (type-in) | 61 kartu | Mengisi rumpang kalimat contoh buku dengan mengetik |
+| Latihan — Kotoba (type-in) | 746 kartu | Mengetik kata Jepang dari artinya |
+| Simulasi JLPT | 80 soal | 8 soal/pelajaran: 4 Isian, 1 Yomi, 1 Hyoki, 2 Bunpou 2 ★ |
+| **Total** | **1.732 catatan · 2.489 kartu** | |
+
+### Struktur deck
 
 ```
 Minna no Nihongo I (Pelajaran 1 - 10)
 └── Pelajaran 01 … Pelajaran 10
-    ├── Grammar            → penjelasan/teori pola tata bahasa saja (Pola)
-    ├── Kosakata           → menghafal daftar kosakata (dua arah JP↔ID + English)
-    ├── Latihan            → parent (0 kartu langsung) → klik = campur Bunpo + Kotoba
+    ├── Grammar            → teori pola tata bahasa (Pola)
+    ├── Kosakata           → hafalan kosakata dua arah + English
+    ├── Latihan            → klik = campur Bunpo + Kotoba
     │   ├── Bunpo          → type-in isi rumpang ［ ］
-    │   └── Kotoba         → type-in arti → ketik kata Jepang
-    └── Simulasi JLPT      → pilihan ganda standar JLPT (opsi A–D bisa diklik)
+    │   └── Kotoba         → type-in: arti → kata Jepang
+    └── Simulasi JLPT      → pilihan ganda gaya JLPT (opsi bisa diklik)
 ```
 
-| Jenis | Note | Kartu | Keterangan |
-| --- | ---: | ---: | --- |
-| Kosakata dua arah | 757 | 1.514 | JP→ID dan ID→JP; English gloss turunan (`derived-en`) di kedua sisi |
-| Kosakata satu arah | 22 | 22 | 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) — hanya JP→ID |
-| Grammar — Pola | 66 | 66 | Subdeck `Pelajaran XX::Grammar`; 1 per bagian `IV. Keterangan Tata Bahasa`; label peran ditulis dalam kurung siku: `[Kata Benda₁] は [Kata Benda₂] です` |
-| Simulasi JLPT | 80 | 80 | 8 soal/pelajaran: **4 Isian** (rumpang), **1 Yomi** (kanji tebal → pilih hiragana), **1 Hyoki** (hiragana tebal → pilih kanji), **2 Bunpou 2 ★** (susun kalimat / soal bintang); semua opsi bisa diklik; kanji berfurigana (pilihan kanji Hyoki sengaja tanpa furigana); turunan, bukan soal asli |
-| Latihan — Kotoba (type-in) | 746 | 746 | Subdeck `Pelajaran XX::Latihan::Kotoba` (tag `latihan-kotoba`, chip `Latihan Kotoba`); arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
-| Latihan — Bunpo (type-in) | 61 | 61 | Subdeck `Pelajaran XX::Latihan::Bunpo` (tag `latihan-bunpo`, chip `Latihan Bunpo`); kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
-| **Total** | **1.732** | **2.489** | |
+## Mulai dalam 1 menit
 
-### Tampilan
+1. Buka [halaman Releases](../../releases/latest) dan unduh `minna-1-10.apkg`.
+2. Di Anki: **File → Import…** → pilih file tersebut → **Import**.
+3. Buka deck `Minna no Nihongo I (Pelajaran 1 - 10)` → mulai dari `Pelajaran 01`.
+4. Sinkronkan ke AnkiWeb supaya progres ikut di HP (AnkiDroid / AnkiMobile).
 
-- **Mode terang & gelap** (dukungan kelas `nightMode`, `night_mode`, `night-mode`)
-- **Warna aksen per kategori:** Kosakata = terakota, Grammar = teal, Simulasi JLPT = indigo, Latihan = plum; panel kartu terpusat (centered) dengan garis aksen atas
-- **Furigana klik:** tersembunyi secara default; klik kanji (elemen `<ruby>`) untuk memunculkan/menyembunyikan furigana-nya. Ukuran ruby `0.45em` dengan jarak di atas kanji; jawaban rumpang/blank bergaya dashed; opsi JLPT berupa tombol
+> Sudah pernah impor versi lama? **Hapus deck lama dulu** sebelum impor ulang, supaya struktur subdeck, template, dan CSS terbarui dengan bersih.
 
-### Catatan penting
+## Cara memakai tiap deck
 
-- **Furigana** setiap kanji memakai ruby HTML (termasuk seluruh soal & opsi Simulasi JLPT) dan **muncul saat kanji diklik** (default tersembunyi); tanpa romaji di konten Jepang. Jika JavaScript tidak tersedia, furigana tampil biasa.
-- **English gloss** dan **Simulasi JLPT** adalah konten turunan (tag `derived-en` / `derived`).
-- **5 bagian grammar tanpa Latihan type-in (CR-1):** Pelajaran 2 §7 `お～`, Pelajaran 3 §1, Pelajaran 3 §5, Pelajaran 6 §2, Pelajaran 8 §1 — buku tidak memberi contoh bernomor; bagian ini tetap punya kartu Pola (teori).
-- **Sumber:** `source/pelajaran-01..10.md` (sudah dikoreksi). Naskah asli di `source/original/` + `SHA256SUMS`; 26 koreksi tercatat di `CROSSCHECK.md` (2 typo md + 24 typo buku; 1 dibiarkan sesuai buku).
-- Buku sumber berhak cipta; deck ini untuk belajar pribadi, jangan disebarluaskan.
+| Deck | Cara belajar yang disarankan |
+| --- | --- |
+| **Kosakata** | Kartu dua arah: JP→ID untuk mengenali, ID→JP untuk mengingat kembali. Klik kanji untuk melihat furigana. |
+| **Grammar (Pola)** | Baca judul pola, coba jelaskan aturannya sendiri, lalu buka belakang untuk mencocokkan dengan ringkasan, tabel bentuk, dan contoh. Label peran ditulis dalam kurung siku, mis. `[Kata Benda (waktu)] + に + [Kata Kerja]`. |
+| **Latihan (Bunpo & Kotoba)** | Ketik jawabanmu di kolom yang tersedia (hiragana / katakana / romaji), lalu tekan **Tampilkan Jawaban** untuk mencocokkan dengan kunci + penjelasan. Klik `Latihan` untuk campur keduanya, atau pilih `Bunpo` / `Kotoba` untuk fokus. |
+| **Simulasi JLPT** | Klik salah satu opsi A–D → hijau berarti benar, merah berarti salah; tekan **Tampilkan Jawaban** untuk pembahasan. Variannya: **Isian** (partikel/bentuk), **Yomi** (baca kanji), **Hyoki** (tulis kanji), dan **Bunpou 2 ★** (susun kalimat, tentukan isi kotak ★). Soal ini latihan turunan, bukan soal JLPT asli. |
 
-## Regenerasi
+**Tips:** untuk sesi harian, coba 10–20 kartu Kosakata + semua kartu Latihan Bunpo (jumlahnya sedikit, 4–7 per pelajaran) + 2–4 soal JLPT. Aktifkan kembali deck lama secara berkala agar hafalan tidak hilang.
+
+## Kompatibilitas
+
+- **Anki Desktop** (disarankan versi terbaru), **AnkiDroid** (Android), **AnkiMobile** (iOS).
+- Interaksi klik (opsi JLPT, furigana, Latihan type-in) paling andal di aplikasi Anki; dukungan JavaScript di AnkiWeb terbatas.
+- Tidak memerlukan add-on, audio, atau koneksi internet setelah impor.
+
+## FAQ
+
+**Furigana-nya tidak terlihat?**
+Memang default-nya tersembunyi. Klik kanji yang bergaris ruby untuk memunculkannya; klik lagi untuk menyembunyikan.
+
+**Kenapa di Latihan tidak ada tombol "Periksa"?**
+Latihan memakai kolom ketik native Anki. Ketik jawaban, lalu tekan **Tampilkan Jawaban**; kunci dan penjelasan tampil di belakang.
+
+**Apakah ada audio?**
+Belum. Deck ini murni teks (dengan furigana dan visual berwarna).
+
+**Apakah soal JLPT-nya asli?**
+Bukan. Semua soal Simulasi JLPT adalah soal latihan turunan bergaya N5 yang disusun dari kosakata dan pola sampai pelajaran terkait.
+
+**Bisa dipakai untuk Pelajaran 11–25?**
+Belum; rilis ini mencakup Pelajaran 1–10.
+
+## Untuk kontributor
+
+Detail teknis, arsitektur, kriteria mutu, dan riwayat perubahan ada di [`DESIGN.md`](DESIGN.md), [`ARCHITECTURE.md`](ARCHITECTURE.md), [`CRITERIA.md`](CRITERIA.md), [`CHANGELOG.md`](CHANGELOG.md), dan [`PROGRESS.md`](PROGRESS.md). Semua pemeriksaan otomatis:
 
 ```bash
-cd minna-1-10-anki
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/parse_md.py     # source/*.md -> data/lessons-XX.json
-.venv/bin/python src/build.py        # data -> notes.json, CSV, export/minna-1-10.apkg
-.venv/bin/python src/check.py        # verifikasi CRITERIA.md -> checks/latest.json (11/11)
+.venv/bin/python src/build.py        # data -> export/minna-1-10.apkg + CSV
+.venv/bin/python src/check.py        # verifikasi C1–C11 (target 11/11 PASS)
 ```
 
-- `src/content_en.py` — English gloss (urutan = `data/lessons-XX.json` → `vocab`).
-- `src/content_cloze.py` — definisi blank untuk Latihan Grammar.
-- `src/content_jlpt.py` — bank soal Simulasi JLPT tipe Isian (kanji berfurigana).
-- `src/content_jlpt_variants.py` — bank soal Yomi, Hyoki, dan Bunpou 2 ★ (soal bintang).
-- Kartu Latihan type-in memakai field native Anki `{{type:Typed}}` (`#typeans`) agar keyboard HP (AnkiDroid/AnkiMobile) muncul otomatis. Ketik jawaban (hiragana/katakana/romaji) lalu tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan — tanpa tombol Periksa.
-- `src/typein.js` — normalisasi jawaban type-in (hiragana/katakana/romaji → hiragana) yang disematkan ke kartu Latihan.
-- `src/parse_md.py` — parser tabel & grammar + konversi furigana ke ruby.
-- `src/build.py` — perakit note, CSV, `.apkg` (genanki), CSS/tema, kurung siku placeholder, opsi JLPT klik-able.
-- `src/check.py` — 11 pemeriksaan C1–C11.
+## Kredit & hak cipta
 
-## Dokumentasi proyek
-
-`AGENTS.md` · `DESIGN.md` · `CRITERIA.md` · `ARCHITECTURE.md` · `CROSSCHECK.md` · `PROGRESS.md` · `CHANGELOG.md`.
+- Materi kosakata, tata bahasa, dan contoh kalimat bersumber dari *Minna no Nihongo I* (Edisi ke-2, terjemahan Indonesia), 3A Corporation — untuk keperluan belajar pribadi. Jangan menyebarluaskan ulang isi buku tanpa izin pemegang hak cipta.
+- Gloss English, soal Simulasi JLPT, dan susunan latihan merupakan konten turunan buatan pengembang.
+- Rilis dan perubahan dicatat di [`CHANGELOG.md`](CHANGELOG.md).
