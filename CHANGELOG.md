@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Reply lines cleaned)
+- Baris balasan contoh (`……`) tidak lagi tampil mentah: `……` dihapus dari tampilan; baris tanya & balasan dipisah sebagai baris (`.line.reply` diberi panah `→` via CSS, terjemahan Indonesia `.line.id` kecil & muted). Diterapkan di Simulasi JLPT (13 soal dialog), Latihan (Bunpo) depan/belakang, dan contoh di Pola. `source/` tidak diubah. Rebuild + checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Shorter feedback)
 - Teks feedback benar di JLPT & Latihan dipendekkan menjadi `✓ Benar!` (sebelumnya `✓ Benar! Tekan "Tampilkan Jawaban" untuk melihat pembahasan/detail.`). Rebuild + checks 11/11 PASS.
 

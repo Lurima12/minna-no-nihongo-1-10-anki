@@ -209,7 +209,7 @@ def main():
                 bad9.append(f"{x['key']}: latin letters in Term {plain!r}")
         if x["kind"] in ("rumpang",):
             for f in (x["fields"][3], x["fields"][4]):
-                for seg in re.findall(r'<div class="line">(.*?)</div>', f):
+                for seg in re.findall(r'<div class="line[^"]*">(.*?)</div>', f):
                     plain = re.sub(r"<[^>]+>", "", seg)
                     if not re.search(r"[\u3041-\u30ff\u4e00-\u9fff]", plain):
                         continue  # Indonesian translation line
@@ -219,7 +219,7 @@ def main():
                         bad9.append(f"{x['key']}: latin letters in sentence {plain[:40]!r}")
         if x["kind"] == "rumpang":
             for f in (x["fields"][3], x["fields"][4]):
-                for seg in re.findall(r'<div class="line">(.*?)</div>', f):
+                for seg in re.findall(r'<div class="line[^"]*">(.*?)</div>', f):
                     if not re.search(r"[\u3041-\u30ff\u4e00-\u9fff]", re.sub(r"<[^>]+>", "", seg)):
                         continue
                     rest = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
@@ -227,7 +227,7 @@ def main():
                         bad9.append(f"{x['key']}: bare kanji in rumpang sentence")
         if x["kind"] in ("latihan_kosakata", "latihan_grammar"):
             for fi in (3, 4):
-                for seg in re.findall(r'<div class="line">(.*?)</div>', x["fields"][fi]):
+                for seg in re.findall(r'<div class="line[^"]*">(.*?)</div>', x["fields"][fi]):
                     rest = re.sub(r"<ruby>.*?</ruby>", "", seg, flags=re.S)
                     if re.search(f"[{KANJI}]", rest):
                         bad9.append(f"{x['key']}: bare kanji in latihan sentence")

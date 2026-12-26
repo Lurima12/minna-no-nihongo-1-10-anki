@@ -5366,7 +5366,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + は + [Kata Benda₂] + です",
    "<div class=\"line\">わたし<span class=\"blank\">［ ］</span>マイク・ミラーです。</div>",
-   "<div class=\"line\">わたし<span class=\"ans\">は</span>マイク・ミラーです。</div><div class=\"line\">Saya Mike Miller.</div><div class=\"explain\">Partikel は menandai topik kalimat; dibaca わ.</div>",
+   "<div class=\"line\">わたし<span class=\"ans\">は</span>マイク・ミラーです。</div><div class=\"line id\">Saya Mike Miller.</div><div class=\"explain\">Partikel は menandai topik kalimat; dibaca わ.</div>",
    "[\"は\", \"わ\"]"
   ],
   "tags": [
@@ -5416,7 +5416,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + は + [Kata Benda₂] + じゃ(では) ありません",
    "<div class=\"line\">サントスさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">サントスさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line\">Sdr. Santos bukan mahasiswa.</div><div class=\"explain\">じゃ(では) ありません adalah bentuk negatif sopan dari です (では dipakai dalam bahasa resmi/tulis).</div>",
+   "<div class=\"line\">サントスさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line id\">Sdr. Santos bukan mahasiswa.</div><div class=\"explain\">じゃ(では) ありません adalah bentuk negatif sopan dari です (では dipakai dalam bahasa resmi/tulis).</div>",
    "[\"じゃありません\", \"ではありません\", \"でわありません\"]"
   ],
   "tags": [
@@ -5445,7 +5445,7 @@
    "[Kata Benda₁] + は + [Kata Benda₂] + ですか (kalimat tanya)",
    "<p>1) Partikel か</p><p>Partikel か menyatakan perasaan ketidakpastian atau heran si pembicara. Dengan memakai か pada akhir kalimat maka dapat membuat kalimat tanya. Kalimat tanya biasanya menyertai intonasi naik pada akhir kalimat.</p><hr class=\"rule-sep\"><p>2) Kalimat tanya untuk menanyakan \"Ya\" atau \"Tidak\" tentang isi kalimat.</p><p>Tanpa mengubah susunan kata-kata, membuat kalimat dengan membubuhi か pada akhir kalimat. Kalimat tanya ini menanyakan apakah benar atau tidak isi kalimat, dan jika benar menjawab dengan memakai はい, jika salah menjawab dengan いいえ.</p><hr class=\"rule-sep\"><p>3) Kalimat tanya dengan kata tanya</p><p>Bagian isi yang ingin ditanyakan diganti dengan kata tanya, dan dibubuhkan か pada akhir kalimat.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">④ ミラーさんは アメリカ<ruby>人<rt>じん</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller orang Amerika?</div><div class=\"id\">……はい、アメリカ<ruby>人<rt>じん</rt></ruby>です。</div><div class=\"id\">……Ya, orang Amerika.</div></div><div class=\"ex\"><div class=\"jp\">⑤ ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller guru?</div><div class=\"id\">……いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"id\">……Bukan, dia bukan guru.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">④ ミラーさんは アメリカ<ruby>人<rt>じん</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller orang Amerika?</div><div class=\"reply\">はい、アメリカ<ruby>人<rt>じん</rt></ruby>です。</div><div class=\"id\">Ya, orang Amerika.</div></div><div class=\"ex\"><div class=\"jp\">⑤ ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>ですか。</div><div class=\"id\">Apakah Sdr. Miller guru?</div><div class=\"reply\">いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"id\">Bukan, dia bukan guru.</div></div>",
    ""
   ],
   "tags": [
@@ -5467,7 +5467,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + は + [Kata Benda₂] + ですか (kalimat tanya)",
    "<div class=\"line\">ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>です<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>です<span class=\"ans\">か</span>。</div><div class=\"line\">Apakah Sdr. Miller guru?</div><div class=\"line\">……いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"line\">……Bukan, dia bukan guru.</div><div class=\"explain\">Partikel か di akhir kalimat mengubah kalimat menjadi pertanyaan.</div>",
+   "<div class=\"line\">ミラーさんは <ruby>先生<rt>せんせい</rt></ruby>です<span class=\"ans\">か</span>。</div><div class=\"line id\">Apakah Sdr. Miller guru?</div><div class=\"line reply\">いいえ、<ruby>先生<rt>せんせい</rt></ruby>じゃ ありません。</div><div class=\"line id\">Bukan, dia bukan guru.</div><div class=\"explain\">Partikel か di akhir kalimat mengubah kalimat menjadi pertanyaan.</div>",
    "[\"か\"]"
   ],
   "tags": [
@@ -5516,7 +5516,7 @@
    "Latihan Grammar",
    "[Kata Benda] + も",
    "<div class=\"line\">ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさん<span class=\"blank\">［ ］</span><ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div>",
-   "<div class=\"line\">ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさん<span class=\"ans\">も</span><ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"line\">Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.</div><div class=\"explain\">も dipakai bila predikatnya sama dengan predikat sebelumnya ('juga').</div>",
+   "<div class=\"line\">ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。グプタさん<span class=\"ans\">も</span><ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"line id\">Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.</div><div class=\"explain\">も dipakai bila predikatnya sama dengan predikat sebelumnya ('juga').</div>",
    "[\"も\"]"
   ],
   "tags": [
@@ -5565,7 +5565,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">ミラーさんは IMC<span class=\"blank\">［ ］</span><ruby>社員<rt>しゃいん</rt></ruby>です。</div>",
-   "<div class=\"line\">ミラーさんは IMC<span class=\"ans\">の</span><ruby>社員<rt>しゃいん</rt></ruby>です。</div><div class=\"line\">Sdr. Miller pegawai perusahaan IMC.</div><div class=\"explain\">の menghubungkan Kata Benda₁ yang menerangkan Kata Benda₂ (di sini: afiliasi).</div>",
+   "<div class=\"line\">ミラーさんは IMC<span class=\"ans\">の</span><ruby>社員<rt>しゃいん</rt></ruby>です。</div><div class=\"line id\">Sdr. Miller pegawai perusahaan IMC.</div><div class=\"explain\">の menghubungkan Kata Benda₁ yang menerangkan Kata Benda₂ (di sini: afiliasi).</div>",
    "[\"の\"]"
   ],
   "tags": [
@@ -5592,7 +5592,7 @@
    "～さん",
    "<p>Dalam bahasa Jepang memakai さん di belakang marga atau nama lawan bicara atau orang pihak ketiga. Karena さん menunjukkan kesopanan, tidak dipakai untuk marga atau nama si pembicara sendiri. Sebagai gantinya さん, untuk anak kecil dengan rasa akrab dipakai ちゃん.</p><p>Ketika memanggil lawan bicara, jika telah mengenal namanya maka あなた tidak dipakai lagi, tetapi memanggil marga atau namanya yang dibubuhi dengan さん.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑨ あの <ruby>方<rt>かた</rt></ruby>は ミラーさんです。</div><div class=\"id\">Beliau Sdr. Miller.</div></div><div class=\"ex\"><div class=\"jp\">⑩ <ruby>鈴木<rt>すずき</rt></ruby>： ミラーさんは <ruby>学生<rt>がくせい</rt></ruby>ですか。</div><div class=\"id\">Suzuki: Apakah Sdr. Miller mahasiswa?</div><div class=\"id\">ミラー： いいえ、<ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"id\">Miller: Bukan, saya pegawai perusahaan.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑨ あの <ruby>方<rt>かた</rt></ruby>は ミラーさんです。</div><div class=\"id\">Beliau Sdr. Miller.</div></div><div class=\"ex\"><div class=\"jp\">⑩ <ruby>鈴木<rt>すずき</rt></ruby>： ミラーさんは <ruby>学生<rt>がくせい</rt></ruby>ですか。</div><div class=\"id\">Suzuki: Apakah Sdr. Miller mahasiswa?</div><div class=\"jp\">ミラー： いいえ、<ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div><div class=\"id\">Miller: Bukan, saya pegawai perusahaan.</div></div>",
    "<p>[Perhatian] あなた digunakan terhadap orang yang berhubungan sangat dekat (suami istri, pacar dll.). Perlu hati-hati bahwa jika menggunakannya kepada lawan bicara yang hubungan tidak dekat maka akan memberi kesan yang kurang sopan.</p>"
   ],
   "tags": [
@@ -5614,7 +5614,7 @@
    "Latihan Grammar",
    "～さん",
    "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は ミラー<span class=\"blank\">［ ］</span>です。</div>",
-   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は ミラー<span class=\"ans\">さん</span>です。</div><div class=\"line\">Beliau Sdr. Miller.</div><div class=\"explain\">さん dipakai di belakang nama orang lain untuk kesopanan; tidak untuk nama sendiri.</div>",
+   "<div class=\"line\">あの <ruby>方<rt>かた</rt></ruby>は ミラー<span class=\"ans\">さん</span>です。</div><div class=\"line id\">Beliau Sdr. Miller.</div><div class=\"explain\">さん dipakai di belakang nama orang lain untuk kesopanan; tidak untuk nama sendiri.</div>",
    "[\"さん\"]"
   ],
   "tags": [
@@ -5638,11 +5638,11 @@
   "fields": [
    "Pelajaran 01",
    "Pola 1",
-   "わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby>＿＿。",
+   "<div class=\"line\">わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby>＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. じゃ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. か</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. も</button>",
    "A",
    "です",
-   "わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby><span class=\"ans\">です</span>。",
+   "<div class=\"line\">わたしは <ruby>会社員<rt>かいしゃいん</rt></ruby><span class=\"ans\">です</span>。</div>",
    "Kata benda + です membentuk predikat sopan: 会社員です = (saya) karyawan perusahaan."
   ],
   "tags": [
@@ -5663,11 +5663,11 @@
   "fields": [
    "Pelajaran 01",
    "Pola 2",
-   "ミラーさんは <ruby>学生<rt>がくせい</rt></ruby>＿＿ ありません。",
+   "<div class=\"line\">ミラーさんは <ruby>学生<rt>がくせい</rt></ruby>＿＿ ありません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. です</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. では</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. が</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
    "B",
    "では",
-   "ミラーさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"ans\">では</span> ありません。",
+   "<div class=\"line\">ミラーさんは <ruby>学生<rt>がくせい</rt></ruby><span class=\"ans\">では</span> ありません。</div>",
    "Bentuk negatif です adalah じゃ(では) ありません → 学生じゃ(では) ありません."
   ],
   "tags": [
@@ -5688,11 +5688,11 @@
   "fields": [
    "Pelajaran 01",
    "Pola 4",
-   "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。<ruby>佐藤<rt>さとう</rt></ruby>さん＿＿ <ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+   "<div class=\"line\"><ruby>田中<rt>たなか</rt></ruby>さんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。<ruby>佐藤<rt>さとう</rt></ruby>さん＿＿ <ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. も</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. は</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. か</button>",
    "A",
    "も",
-   "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。<ruby>佐藤<rt>さとう</rt></ruby>さん<span class=\"ans\">も</span> <ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+   "<div class=\"line\"><ruby>田中<rt>たなか</rt></ruby>さんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。<ruby>佐藤<rt>さとう</rt></ruby>さん<span class=\"ans\">も</span> <ruby>会社員<rt>かいしゃいん</rt></ruby>です。</div>",
    "も berarti 'juga': predikatnya sama dengan kalimat sebelumnya."
   ],
   "tags": [
@@ -5713,11 +5713,11 @@
   "fields": [
    "Pelajaran 01",
    "Pola 5",
-   "ミラーさんは IMC ＿＿ <ruby>社員<rt>しゃいん</rt></ruby>です。",
+   "<div class=\"line\">ミラーさんは IMC ＿＿ <ruby>社員<rt>しゃいん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. も</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. は</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. か</button>",
    "A",
    "の",
-   "ミラーさんは IMC <span class=\"ans\">の</span> <ruby>社員<rt>しゃいん</rt></ruby>です。",
+   "<div class=\"line\">ミラーさんは IMC <span class=\"ans\">の</span> <ruby>社員<rt>しゃいん</rt></ruby>です。</div>",
    "の menghubungkan Kata Benda₁ (IMC) yang menerangkan Kata Benda₂ (社員): karyawan IMC."
   ],
   "tags": [
@@ -8847,7 +8847,7 @@
    "Latihan Grammar",
    "これ／それ／あれ",
    "<div class=\"line\"><span class=\"blank\">［ ］</span>は <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div>",
-   "<div class=\"line\"><span class=\"ans\">それ</span>は <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line\">Apakah itu kamus?</div><div class=\"explain\">それ menunjuk benda yang dekat dengan lawan bicara; これ dekat pembicara, あれ jauh dari keduanya.</div>",
+   "<div class=\"line\"><span class=\"ans\">それ</span>は <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line id\">Apakah itu kamus?</div><div class=\"explain\">それ menunjuk benda yang dekat dengan lawan bicara; これ dekat pembicara, あれ jauh dari keduanya.</div>",
    "[\"それ\"]"
   ],
   "tags": [
@@ -8896,7 +8896,7 @@
    "Latihan Grammar",
    "この + [Kata Benda]／その + [Kata Benda]／あの + [Kata Benda]",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>本<rt>ほん</rt></ruby>は わたしのです。</div>",
-   "<div class=\"line\"><span class=\"ans\">この</span><ruby>本<rt>ほん</rt></ruby>は わたしのです。</div><div class=\"line\">Buku ini kepunyaan saya.</div><div class=\"explain\">この/その/あの dipakai di depan kata benda (この 本 = buku ini).</div>",
+   "<div class=\"line\"><span class=\"ans\">この</span><ruby>本<rt>ほん</rt></ruby>は わたしのです。</div><div class=\"line id\">Buku ini kepunyaan saya.</div><div class=\"explain\">この/その/あの dipakai di depan kata benda (この 本 = buku ini).</div>",
    "[\"この\"]"
   ],
   "tags": [
@@ -8923,7 +8923,7 @@
    "そうです",
    "<p>Dalam kalimat nominal yang menanyakan positif atau negatif, sering digunakan そう terhadap jawaban positif, dan dapat menjawab dengan kalimat はい、そうです.</p><p>Untuk bentuk negatif, tidak lazim menjawab dengan そう, tetapi sebagai gantinya digunakan ちがいます (bukan), atau menyatakan jawaban yang sebenarnya.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑤ それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"id\">Apakah itu kamus?</div><div class=\"id\">……はい、そうです。</div><div class=\"id\">……Ya, betul.</div></div><div class=\"ex\"><div class=\"jp\">⑥ それは ミラーさんのですか。</div><div class=\"id\">Apakah itu punya Sdr. Miller?</div><div class=\"id\">……いいえ、<ruby>違<rt>ちが</rt></ruby>います。</div><div class=\"id\">……Bukan.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑤ それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"id\">Apakah itu kamus?</div><div class=\"reply\">はい、そうです。</div><div class=\"id\">Ya, betul.</div></div><div class=\"ex\"><div class=\"jp\">⑥ それは ミラーさんのですか。</div><div class=\"id\">Apakah itu punya Sdr. Miller?</div><div class=\"reply\">いいえ、<ruby>違<rt>ちが</rt></ruby>います。</div><div class=\"id\">Bukan.</div></div>",
    ""
   ],
   "tags": [
@@ -8944,8 +8944,8 @@
    "Pelajaran 02",
    "Latihan Grammar",
    "そうです",
-   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line\">Apakah itu kamus?</div><div class=\"line\">……はい、<span class=\"blank\">［ ］</span>です。</div>",
-   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line\">Apakah itu kamus?</div><div class=\"line\">……はい、<span class=\"ans\">そう</span>です。</div><div class=\"line\">……Ya, betul.</div><div class=\"explain\">Jawaban positif: はい、そうです. Jawaban negatif lazimnya ちがいます atau menyebut jawaban yang benar, bukan そう.</div>",
+   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line id\">Apakah itu kamus?</div><div class=\"line reply\">はい、<span class=\"blank\">［ ］</span>です。</div>",
+   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line id\">Apakah itu kamus?</div><div class=\"line reply\">はい、<span class=\"ans\">そう</span>です。</div><div class=\"line id\">Ya, betul.</div><div class=\"explain\">Jawaban positif: はい、そうです. Jawaban negatif lazimnya ちがいます atau menyebut jawaban yang benar, bukan そう.</div>",
    "[\"そう\"]"
   ],
   "tags": [
@@ -8972,7 +8972,7 @@
    "～か、～か",
    "<p>Dengan kalimat tanya ini memberi pilihan yang lebih dari dua, kemudian lawan bicara memilih yang benar. Untuk jawaban, tidak dibubuhi はい、いいえ, tetapi menyatakan langsung kalimat yang dipilih.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑧ これは「9」ですか、「7」ですか。</div><div class=\"id\">Apakah ini \"9\" atau \"7\"?</div><div class=\"id\">……「9」です。</div><div class=\"id\">……\"9\".</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑧ これは「9」ですか、「7」ですか。</div><div class=\"id\">Apakah ini \"9\" atau \"7\"?</div><div class=\"reply\">「9」です。</div><div class=\"id\">\"9\".</div></div>",
    ""
   ],
   "tags": [
@@ -8994,7 +8994,7 @@
    "Latihan Grammar",
    "～か、～か",
    "<div class=\"line\">これは「9」です<span class=\"blank\">［ ］</span>、「7」ですか。</div>",
-   "<div class=\"line\">これは「9」です<span class=\"ans\">か</span>、「7」ですか。</div><div class=\"line\">Apakah ini \"9\" atau \"7\"?</div><div class=\"line\">……「9」です。</div><div class=\"line\">……\"9\".</div><div class=\"explain\">Pola ～か、～か menawarkan pilihan; jawaban langsung menyebut pilihan, tanpa はい/いいえ.</div>",
+   "<div class=\"line\">これは「9」です<span class=\"ans\">か</span>、「7」ですか。</div><div class=\"line id\">Apakah ini \"9\" atau \"7\"?</div><div class=\"line reply\">「9」です。</div><div class=\"line id\">\"9\".</div><div class=\"explain\">Pola ～か、～か menawarkan pilihan; jawaban langsung menyebut pilihan, tanpa はい/いいえ.</div>",
    "[\"か\"]"
   ],
   "tags": [
@@ -9043,7 +9043,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">これは わたし<span class=\"blank\">［ ］</span><ruby>本<rt>ほん</rt></ruby>です。</div>",
-   "<div class=\"line\">これは わたし<span class=\"ans\">の</span><ruby>本<rt>ほん</rt></ruby>です。</div><div class=\"line\">Ini buku saya.</div><div class=\"explain\">の menghubungkan pemilik dengan benda miliknya (わたしの 本 = buku saya).</div>",
+   "<div class=\"line\">これは わたし<span class=\"ans\">の</span><ruby>本<rt>ほん</rt></ruby>です。</div><div class=\"line id\">Ini buku saya.</div><div class=\"explain\">の menghubungkan pemilik dengan benda miliknya (わたしの 本 = buku saya).</div>",
    "[\"の\"]"
   ],
   "tags": [
@@ -9070,7 +9070,7 @@
    "の yang berfungsi sebagai pengganti [Kata Benda]",
    "<p>の ini digunakan untuk mengganti [Kata Benda] yang terdapat sebelumnya (かばん pada contoh ⑪). Seperti contoh ⑪, jika diletakkan di belakang [Kata Benda (さとうさん)], maka bentuk kalimat menjadi sama maknanya dengan dihilangkannya [Kata Benda₂] dari kalimat [Kata Benda₁] の [Kata Benda₂ (さとうさんの かばん)]. の digunakan sebagai pengganti kata benda, tetapi tidak digunakan sebagai pengganti orang.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑪ あれは だれの かばんですか。</div><div class=\"id\">Itu tas siapa?</div><div class=\"id\">……<ruby>佐藤<rt>さとう</rt></ruby>さんのです。</div><div class=\"id\">……Kepunyaan Sdr. Sato.</div></div><div class=\"ex\"><div class=\"jp\">⑫ この かばんは あなたのですか。</div><div class=\"id\">Apakah tas ini tas Anda?</div><div class=\"id\">……いいえ、わたしのじゃ ありません。</div><div class=\"id\">……Bukan, bukan kepunyaan saya.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑪ あれは だれの かばんですか。</div><div class=\"id\">Itu tas siapa?</div><div class=\"reply\"><ruby>佐藤<rt>さとう</rt></ruby>さんのです。</div><div class=\"id\">Kepunyaan Sdr. Sato.</div></div><div class=\"ex\"><div class=\"jp\">⑫ この かばんは あなたのですか。</div><div class=\"id\">Apakah tas ini tas Anda?</div><div class=\"reply\">いいえ、わたしのじゃ ありません。</div><div class=\"id\">Bukan, bukan kepunyaan saya.</div></div>",
    ""
   ],
   "tags": [
@@ -9092,7 +9092,7 @@
    "Latihan Grammar",
    "の yang berfungsi sebagai pengganti [Kata Benda]",
    "<div class=\"line\">あれは だれ<span class=\"blank\">［ ］</span>かばんですか。</div>",
-   "<div class=\"line\">あれは だれ<span class=\"ans\">の</span>かばんですか。</div><div class=\"line\">Itu tas siapa?</div><div class=\"line\">……<ruby>佐藤<rt>さとう</rt></ruby>さんのです。</div><div class=\"line\">……Kepunyaan Sdr. Sato.</div><div class=\"explain\">の menggantikan kata benda yang sudah disebut sebelumnya (さとうさんの かばん → さとうさんのです); tidak dipakai untuk menggantikan orang.</div>",
+   "<div class=\"line\">あれは だれ<span class=\"ans\">の</span>かばんですか。</div><div class=\"line id\">Itu tas siapa?</div><div class=\"line reply\"><ruby>佐藤<rt>さとう</rt></ruby>さんのです。</div><div class=\"line id\">Kepunyaan Sdr. Sato.</div><div class=\"explain\">の menggantikan kata benda yang sudah disebut sebelumnya (さとうさんの かばん → さとうさんのです); tidak dipakai untuk menggantikan orang.</div>",
    "[\"の\"]"
   ],
   "tags": [
@@ -9142,7 +9142,7 @@
    "そうですか",
    "<p>Ketika mendapatkan informasi baru, ekspresi ini digunakan untuk menyatakan telah mengerti. Diucapkan dengan intonasi menurun.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑭ この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"id\">Apakah payung ini punya Anda?</div><div class=\"id\">……いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"id\">……Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"id\">そうですか。</div><div class=\"id\">O, begitu.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑭ この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"id\">Apakah payung ini punya Anda?</div><div class=\"reply\">いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"id\">Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"jp\">そうですか。</div><div class=\"id\">O, begitu.</div></div>",
    ""
   ],
   "tags": [
@@ -9163,8 +9163,8 @@
    "Pelajaran 02",
    "Latihan Grammar",
    "そうですか",
-   "<div class=\"line\">この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"line\">Apakah payung ini punya Anda?</div><div class=\"line\">……いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"line\">……Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"line\"><span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"line\">Apakah payung ini punya Anda?</div><div class=\"line\">……いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"line\">……Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"line\"><span class=\"ans\">そうですか</span>。</div><div class=\"line\">O, begitu.</div><div class=\"explain\">そうですか dengan intonasi menurun = 'oh, begitu' setelah mendapat informasi baru.</div>",
+   "<div class=\"line\">この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"line id\">Apakah payung ini punya Anda?</div><div class=\"line reply\">いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"line id\">Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"line\"><span class=\"blank\">［ ］</span>。</div>",
+   "<div class=\"line\">この <ruby>傘<rt>かさ</rt></ruby>は あなたのですか。</div><div class=\"line id\">Apakah payung ini punya Anda?</div><div class=\"line reply\">いいえ、<ruby>違<rt>ちが</rt></ruby>います。シュミットさんのです。</div><div class=\"line id\">Bukan, salah. Punya Sdr. Schmidt.</div><div class=\"line\"><span class=\"ans\">そうですか</span>。</div><div class=\"line id\">O, begitu.</div><div class=\"explain\">そうですか dengan intonasi menurun = 'oh, begitu' setelah mendapat informasi baru.</div>",
    "[\"そうですか\"]"
   ],
   "tags": [
@@ -9188,11 +9188,11 @@
   "fields": [
    "Pelajaran 02",
    "Pola 2",
-   "＿＿ <ruby>傘<rt>かさ</rt></ruby>は だれの ですか。",
+   "<div class=\"line\">＿＿ <ruby>傘<rt>かさ</rt></ruby>は だれの ですか。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. これ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. この</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ここ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. こちら</button>",
    "B",
    "この",
-   "<span class=\"ans\">この</span> <ruby>傘<rt>かさ</rt></ruby>は だれの ですか。",
+   "<div class=\"line\"><span class=\"ans\">この</span> <ruby>傘<rt>かさ</rt></ruby>は だれの ですか。</div>",
    "この dipakai langsung di depan kata benda (この 傘 = payung ini); これ berdiri sendiri tanpa kata benda."
   ],
   "tags": [
@@ -9213,11 +9213,11 @@
   "fields": [
    "Pelajaran 02",
    "Pola 3",
-   "それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。……いいえ、＿＿。",
+   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line reply\">いいえ、＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. そうです</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ちがいます</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. そうですか</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. いいえです</button>",
    "B",
    "ちがいます",
-   "それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。……いいえ、<span class=\"ans\">ちがいます</span>。",
+   "<div class=\"line\">それは <ruby>辞書<rt>じしょ</rt></ruby>ですか。</div><div class=\"line reply\">いいえ、<span class=\"ans\">ちがいます</span>。</div>",
    "Jawaban negatif untuk pertanyaan ya/tidak: いいえ、違(ちが)います ('bukan'). そう dipakai untuk jawaban positif."
   ],
   "tags": [
@@ -9238,11 +9238,11 @@
   "fields": [
    "Pelajaran 02",
    "Pola kosakata",
-   "それは ＿＿ ですか。……カメラです。",
+   "<div class=\"line\">それは ＿＿ ですか。</div><div class=\"line reply\">カメラです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>何<rt>なん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
    "A",
    "<ruby>何<rt>なん</rt></ruby>",
-   "それは <span class=\"ans\"><ruby>何<rt>なん</rt></ruby></span> ですか。……カメラです。",
+   "<div class=\"line\">それは <span class=\"ans\"><ruby>何<rt>なん</rt></ruby></span> ですか。</div><div class=\"line reply\">カメラです。</div>",
    "何 (di sini dibaca なん) = 'apa', menanyakan nama benda."
   ],
   "tags": [
@@ -9263,11 +9263,11 @@
   "fields": [
    "Pelajaran 02",
    "Pola 6",
-   "ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>ですか。……はい、IMC の ＿＿ です。",
+   "<div class=\"line\">ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>ですか。</div><div class=\"line reply\">はい、IMC の ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>社員<rt>しゃいん</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ひと</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. もの</button>",
    "A",
    "<ruby>社員<rt>しゃいん</rt></ruby>",
-   "ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>ですか。……はい、IMC の <span class=\"ans\"><ruby>社員<rt>しゃいん</rt></ruby></span> です。",
+   "<div class=\"line\">ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>ですか。</div><div class=\"line reply\">はい、IMC の <span class=\"ans\"><ruby>社員<rt>しゃいん</rt></ruby></span> です。</div>",
    "の tidak dipakai untuk menggantikan orang, jadi kata bendanya (社員) harus diulang."
   ],
   "tags": [
@@ -12636,7 +12636,7 @@
    "Latihan Grammar",
    "[Kata Benda] + は + [tempat] + です",
    "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"blank\">［ ］</span>です。</div>",
-   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"ans\">あそこ</span>です。</div><div class=\"line\">Kamar kecil di sana.</div><div class=\"explain\">Pola Kata Benda は tempat です menyatakan tempat keberadaan; あそこ = jauh dari pembicara dan lawan bicara.</div>",
+   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"ans\">あそこ</span>です。</div><div class=\"line id\">Kamar kecil di sana.</div><div class=\"explain\">Pola Kata Benda は tempat です menyatakan tempat keberadaan; あそこ = jauh dari pembicara dan lawan bicara.</div>",
    "[\"あそこ\"]"
   ],
   "tags": [
@@ -12663,7 +12663,7 @@
    "どこ／どちら",
    "<p>どこ adalah [Kata Tanya] untuk tempat, dan どちら adalah [Kata Tanya] untuk bertanya arah. Untuk bertanya tempat, adakalanya digunakan どちら. Dalam hal ini, ungkapan menjadi lebih sopan daripada menggunakan どこ.</p><p>Jika menanyakan nama negara, perusahaan, sekolah dan lain-lain seperti tempat atau organisasi, tidak menggunakan [Kata Tanya] なん melainkan menggunakan どこ, どちら. Dalam hal ini, ungkapan どちら menjadi lebih sopan daripada menggunakan どこ.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">④ お<ruby>手洗<rt>てあら</rt></ruby>いは どこですか。</div><div class=\"id\">Di mana kamar kecil?</div><div class=\"id\">……あそこです。</div><div class=\"id\">……Di sana.</div></div><div class=\"ex\"><div class=\"jp\">⑤ エレベーターは どちらですか。</div><div class=\"id\">Lift di sebelah mana?</div><div class=\"id\">……あちらです。</div><div class=\"id\">……Di sebelah sana.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">④ お<ruby>手洗<rt>てあら</rt></ruby>いは どこですか。</div><div class=\"id\">Di mana kamar kecil?</div><div class=\"reply\">あそこです。</div><div class=\"id\">Di sana.</div></div><div class=\"ex\"><div class=\"jp\">⑤ エレベーターは どちらですか。</div><div class=\"id\">Lift di sebelah mana?</div><div class=\"reply\">あちらです。</div><div class=\"id\">Di sebelah sana.</div></div>",
    ""
   ],
   "tags": [
@@ -12685,7 +12685,7 @@
    "Latihan Grammar",
    "どこ／どちら",
    "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"blank\">［ ］</span>ですか。</div>",
-   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"ans\">どこ</span>ですか。</div><div class=\"line\">Di mana kamar kecil?</div><div class=\"line\">……あそこです。</div><div class=\"line\">……Di sana.</div><div class=\"explain\">どこ menanyakan tempat; どちら lebih sopan dan juga dipakai untuk nama organisasi/perusahaan.</div>",
+   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは<span class=\"ans\">どこ</span>ですか。</div><div class=\"line id\">Di mana kamar kecil?</div><div class=\"line reply\">あそこです。</div><div class=\"line id\">Di sana.</div><div class=\"explain\">どこ menanyakan tempat; どちら lebih sopan dan juga dipakai untuk nama organisasi/perusahaan.</div>",
    "[\"どこ\"]"
   ],
   "tags": [
@@ -12712,7 +12712,7 @@
    "[Kata Benda₁] + の + [Kata Benda₂]",
    "<p>Jika [Kata Benda₁] adalah nama negara dan [Kata Benda₂] adalah produknya, maka [Kata Benda₁] の berarti buatan dari negara tersebut. Kalau [Kata Benda₁] adalah nama perusahaan, dan [Kata Benda₂] adalah produknya, [Kata Benda₁] の berarti buatan perusahaan tersebut. Untuk kedua pertanyaan digunakan [Kata Tanya] どこ.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑧ これは どこの コンピューターですか。</div><div class=\"id\">Ini komputer buatan mana?</div><div class=\"id\">……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"id\">……Komputer buatan Jepang.</div><div class=\"id\">……パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"id\">……Komputer Power Elektronik.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑧ これは どこの コンピューターですか。</div><div class=\"id\">Ini komputer buatan mana?</div><div class=\"reply\"><ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"id\">Komputer buatan Jepang.</div><div class=\"reply\">パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"id\">Komputer Power Elektronik.</div></div>",
    ""
   ],
   "tags": [
@@ -12734,7 +12734,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + の + [Kata Benda₂]",
    "<div class=\"line\">これは<span class=\"blank\">［ ］</span>コンピューターですか。</div>",
-   "<div class=\"line\">これは<span class=\"ans\">どこの</span>コンピューターですか。</div><div class=\"line\">Ini komputer buatan mana?</div><div class=\"line\">……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"line\">……Komputer buatan Jepang.</div><div class=\"line\">……パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"line\">……Komputer Power Elektronik.</div><div class=\"explain\">どこの menanyakan asal pembuat (negara/perusahaan) untuk produk.</div>",
+   "<div class=\"line\">これは<span class=\"ans\">どこの</span>コンピューターですか。</div><div class=\"line id\">Ini komputer buatan mana?</div><div class=\"line reply\"><ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div><div class=\"line id\">Komputer buatan Jepang.</div><div class=\"line reply\">パワー<ruby>電気<rt>でんき</rt></ruby>の コンピューターです。</div><div class=\"line id\">Komputer Power Elektronik.</div><div class=\"explain\">どこの menanyakan asal pembuat (negara/perusahaan) untuk produk.</div>",
    "[\"どこの\"]"
   ],
   "tags": [
@@ -12806,7 +12806,7 @@
    "Latihan Grammar",
    "お～",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>国<rt>くに</rt></ruby>は どちらですか。</div>",
-   "<div class=\"line\"><span class=\"ans\">[お]</span><ruby>国<rt>くに</rt></ruby>は どちらですか。</div><div class=\"line\">Berasal dari mana?</div><div class=\"explain\">Prefiks お pada hal yang berkaitan dengan lawan bicara/orang ketiga menyatakan rasa hormat.</div>",
+   "<div class=\"line\"><span class=\"ans\">[お]</span><ruby>国<rt>くに</rt></ruby>は どちらですか。</div><div class=\"line id\">Berasal dari mana?</div><div class=\"explain\">Prefiks お pada hal yang berkaitan dengan lawan bicara/orang ketiga menyatakan rasa hormat.</div>",
    "[\"お\"]"
   ],
   "tags": [
@@ -12830,11 +12830,11 @@
   "fields": [
    "Pelajaran 03",
    "Pola 3",
-   "お<ruby>手洗<rt>てあら</rt></ruby>いは ＿＿ ですか。……あそこです。",
+   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは ＿＿ ですか。</div><div class=\"line reply\">あそこです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. いつ</button>",
    "A",
    "どこ",
-   "お<ruby>手洗<rt>てあら</rt></ruby>いは <span class=\"ans\">どこ</span> ですか。……あそこです。",
+   "<div class=\"line\">お<ruby>手洗<rt>てあら</rt></ruby>いは <span class=\"ans\">どこ</span> ですか。</div><div class=\"line reply\">あそこです。</div>",
    "どこ menanyakan tempat; jawabannya あそこです ('di sana')."
   ],
   "tags": [
@@ -12855,11 +12855,11 @@
   "fields": [
    "Pelajaran 03",
    "Pola 3",
-   "<ruby>会社<rt>かいしゃ</rt></ruby>は ＿＿ ですか。……あちらです。",
+   "<div class=\"line\"><ruby>会社<rt>かいしゃ</rt></ruby>は ＿＿ ですか。</div><div class=\"line reply\">あちらです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どちら</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どんな</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どなた</button>",
    "B",
    "どちら",
-   "<ruby>会社<rt>かいしゃ</rt></ruby>は <span class=\"ans\">どちら</span> ですか。……あちらです。",
+   "<div class=\"line\"><ruby>会社<rt>かいしゃ</rt></ruby>は <span class=\"ans\">どちら</span> ですか。</div><div class=\"line reply\">あちらです。</div>",
    "どちら adalah bentuk sopan dari どこ dan dipakai untuk menanyakan arah/tempat atau nama perusahaan."
   ],
   "tags": [
@@ -12880,11 +12880,11 @@
   "fields": [
    "Pelajaran 03",
    "Pola 4",
-   "これは ＿＿ コンピューターですか。……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。",
+   "<div class=\"line\">これは ＿＿ コンピューターですか。</div><div class=\"line reply\"><ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どの</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこの</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれの</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
    "B",
    "どこの",
-   "これは <span class=\"ans\">どこの</span> コンピューターですか。……<ruby>日本<rt>にほん</rt></ruby>の コンピューターです。",
+   "<div class=\"line\">これは <span class=\"ans\">どこの</span> コンピューターですか。</div><div class=\"line reply\"><ruby>日本<rt>にほん</rt></ruby>の コンピューターです。</div>",
    "どこの menanyakan asal pembuat (negara/perusahaan): どこの コンピューター = komputer buatan mana."
   ],
   "tags": [
@@ -12905,11 +12905,11 @@
   "fields": [
    "Pelajaran 03",
    "Pola 2",
-   "<ruby>電話<rt>でんわ</rt></ruby> ＿＿ 2<ruby>階<rt>かい</rt></ruby>です。",
+   "<div class=\"line\"><ruby>電話<rt>でんわ</rt></ruby> ＿＿ 2<ruby>階<rt>かい</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. は</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
    "A",
    "は",
-   "<ruby>電話<rt>でんわ</rt></ruby> <span class=\"ans\">は</span> 2<ruby>階<rt>かい</rt></ruby>です。",
+   "<div class=\"line\"><ruby>電話<rt>でんわ</rt></ruby> <span class=\"ans\">は</span> 2<ruby>階<rt>かい</rt></ruby>です。</div>",
    "Pola Kata Benda は tempat です: 電話は 2階です = telepon ada di lantai dua."
   ],
   "tags": [
@@ -16786,7 +16786,7 @@
    "<ruby>今<rt>いま</rt></ruby> ―<ruby>時<rt>じ</rt></ruby>―<ruby>分<rt>ふん</rt></ruby>です",
    "<p>Untuk menyatakan waktu, dibubuhkan [Kata Bantu Bilangan] <ruby>時<rt>じ</rt></ruby>, dan <ruby>分<rt>ふん</rt></ruby> di belakang angka. Jika angka 2,5,7, dan 9 di depan <ruby>分<rt>ふん</rt></ruby>, dibacanya ふん, dan 1,3,4,6,8, dan 10 di depannya maka dibacanya ぷん. Jika angka 1,6,8 dan 10 di depan <ruby>分<rt>ふん</rt></ruby>, masing-masing angka dibacanya いっ, ろっ, はっ, dan じゅっ(じっ) (Lihat Lampiran Buku Induk). Jika menanyakan waktu, なん dibubuhkan di depan じ atau ぷん.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">① <ruby>今<rt>いま</rt></ruby> <ruby>何時<rt>なんじ</rt></ruby>ですか。</div><div class=\"id\">Sekarang pukul berapa?</div><div class=\"id\">……7<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ぷん</rt></ruby>です。</div><div class=\"id\">……Pukul tujuh lewat sepuluh menit.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">① <ruby>今<rt>いま</rt></ruby> <ruby>何時<rt>なんじ</rt></ruby>ですか。</div><div class=\"id\">Sekarang pukul berapa?</div><div class=\"reply\">7<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ぷん</rt></ruby>です。</div><div class=\"id\">Pukul tujuh lewat sepuluh menit.</div></div>",
    ""
   ],
   "tags": [
@@ -16808,7 +16808,7 @@
    "Latihan Grammar",
    "<ruby>今<rt>いま</rt></ruby> ―<ruby>時<rt>じ</rt></ruby>―<ruby>分<rt>ふん</rt></ruby>です",
    "<div class=\"line\"><ruby>今<rt>いま</rt></ruby><span class=\"blank\">［ ］</span>ですか。</div>",
-   "<div class=\"line\"><ruby>今<rt>いま</rt></ruby><span class=\"ans\"><ruby>何時<rt>なんじ</rt></ruby></span>ですか。</div><div class=\"line\">Sekarang pukul berapa?</div><div class=\"line\">……7<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ぷん</rt></ruby>です。</div><div class=\"line\">……Pukul tujuh lewat sepuluh menit.</div><div class=\"explain\">なんじ menanyakan pukul; ～時 dan ～分 adalah kata bantu bilangan waktu.</div>",
+   "<div class=\"line\"><ruby>今<rt>いま</rt></ruby><span class=\"ans\"><ruby>何時<rt>なんじ</rt></ruby></span>ですか。</div><div class=\"line id\">Sekarang pukul berapa?</div><div class=\"line reply\">7<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ぷん</rt></ruby>です。</div><div class=\"line id\">Pukul tujuh lewat sepuluh menit.</div><div class=\"explain\">なんじ menanyakan pukul; ～時 dan ～分 adalah kata bantu bilangan waktu.</div>",
    "[\"なんじ\"]"
   ],
   "tags": [
@@ -16857,7 +16857,7 @@
    "Latihan Grammar",
    "[Kata Kerja] + ます／[Kata Kerja] + ません／[Kata Kerja] + ました／[Kata Kerja] + ませんでした",
    "<div class=\"line\">わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby><span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby><span class=\"ans\">します</span>。</div><div class=\"line\">Saya belajar setiap hari.</div><div class=\"explain\">Bentuk ます = positif non-lampau (kebiasaan sekarang/masa depan). Bentuk lain: ません, ました, ませんでした.</div>",
+   "<div class=\"line\">わたしは <ruby>毎日<rt>まいにち</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby><span class=\"ans\">します</span>。</div><div class=\"line id\">Saya belajar setiap hari.</div><div class=\"explain\">Bentuk ます = positif non-lampau (kebiasaan sekarang/masa depan). Bentuk lain: ません, ました, ませんでした.</div>",
    "[\"します\"]"
   ],
   "tags": [
@@ -16906,7 +16906,7 @@
    "Latihan Grammar",
    "[Kata Benda (waktu)] + に + [Kata Kerja]",
    "<div class=\"line\">6<ruby>時半<rt>じはん</rt></ruby><span class=\"blank\">［ ］</span><ruby>起<rt>お</rt></ruby>きます。</div>",
-   "<div class=\"line\">6<ruby>時半<rt>じはん</rt></ruby><span class=\"ans\">に</span><ruby>起<rt>お</rt></ruby>きます。</div><div class=\"line\">Bangun pukul setengah tujuh.</div><div class=\"explain\">Partikel に dibubuhkan setelah kata benda waktu (6時半に) untuk menunjuk waktu aksi.</div>",
+   "<div class=\"line\">6<ruby>時半<rt>じはん</rt></ruby><span class=\"ans\">に</span><ruby>起<rt>お</rt></ruby>きます。</div><div class=\"line id\">Bangun pukul setengah tujuh.</div><div class=\"explain\">Partikel に dibubuhkan setelah kata benda waktu (6時半に) untuk menunjuk waktu aksi.</div>",
    "[\"に\"]"
   ],
   "tags": [
@@ -16955,7 +16955,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + から + [Kata Benda₂] + まで",
    "<div class=\"line\">9<ruby>時<rt>じ</rt></ruby><span class=\"blank\">［ ］</span>5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div>",
-   "<div class=\"line\">9<ruby>時<rt>じ</rt></ruby><span class=\"ans\">から</span>5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line\">Belajar dari pukul sembilan sampai dengan pukul lima.</div><div class=\"explain\">から = titik awal, まで = titik akhir (waktu atau tempat).</div>",
+   "<div class=\"line\">9<ruby>時<rt>じ</rt></ruby><span class=\"ans\">から</span>5<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line id\">Belajar dari pukul sembilan sampai dengan pukul lima.</div><div class=\"explain\">から = titik awal, まで = titik akhir (waktu atau tempat).</div>",
    "[\"から\"]"
   ],
   "tags": [
@@ -17004,7 +17004,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + と + [Kata Benda₂]",
    "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby><span class=\"blank\">［ ］</span><ruby>日曜日<rt>にちようび</rt></ruby>です。</div>",
-   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby><span class=\"ans\">と</span><ruby>日曜日<rt>にちようび</rt></ruby>です。</div><div class=\"line\">Hari libur bank adalah hari Sabtu dan hari Minggu.</div><div class=\"explain\">と menyambung kata benda setaraf ('dan').</div>",
+   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby><span class=\"ans\">と</span><ruby>日曜日<rt>にちようび</rt></ruby>です。</div><div class=\"line id\">Hari libur bank adalah hari Sabtu dan hari Minggu.</div><div class=\"explain\">と menyambung kata benda setaraf ('dan').</div>",
    "[\"と\"]"
   ],
   "tags": [
@@ -17031,7 +17031,7 @@
    "～ね",
    "<p>Kata Bantu ね dibubuhkan di akhir kalimat, dan digunakan ketika mengharapkan persetujuan dari lawan bicara, menegaskan, atau menekankan.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑱ <ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"id\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"id\">……<ruby>大変<rt>たいへん</rt></ruby>ですね。</div><div class=\"id\">……O, berat ya.</div></div><div class=\"ex\"><div class=\"jp\">⑲ <ruby>山田<rt>やまだ</rt></ruby>さんの <ruby>電話番号<rt>でんわばんごう</rt></ruby>は 871の 6813です。</div><div class=\"id\">Nomor telepon Sdr. Yamada 871-6813.</div><div class=\"id\">……871の 6813ですね。</div><div class=\"id\">……871-6813, ya.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑱ <ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"id\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"reply\"><ruby>大変<rt>たいへん</rt></ruby>ですね。</div><div class=\"id\">O, berat ya.</div></div><div class=\"ex\"><div class=\"jp\">⑲ <ruby>山田<rt>やまだ</rt></ruby>さんの <ruby>電話番号<rt>でんわばんごう</rt></ruby>は 871の 6813です。</div><div class=\"id\">Nomor telepon Sdr. Yamada 871-6813.</div><div class=\"reply\">871の 6813ですね。</div><div class=\"id\">871-6813, ya.</div></div>",
    ""
   ],
   "tags": [
@@ -17052,8 +17052,8 @@
    "Pelajaran 04",
    "Latihan Grammar",
    "～ね",
-   "<div class=\"line\"><ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"line\">……<ruby>大変<rt>たいへん</rt></ruby>です<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\"><ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"line\">……<ruby>大変<rt>たいへん</rt></ruby>です<span class=\"ans\">ね</span>。</div><div class=\"line\">……O, berat ya.</div><div class=\"explain\">ね di akhir kalimat mengharapkan persetujuan/penegasan dari lawan bicara.</div>",
+   "<div class=\"line\"><ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line id\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"line reply\"><ruby>大変<rt>たいへん</rt></ruby>です<span class=\"blank\">［ ］</span>。</div>",
+   "<div class=\"line\"><ruby>毎日<rt>まいにち</rt></ruby> 10<ruby>時<rt>じ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。</div><div class=\"line id\">Setiap hari belajar sampai pukul sepuluh.</div><div class=\"line reply\"><ruby>大変<rt>たいへん</rt></ruby>です<span class=\"ans\">ね</span>。</div><div class=\"line id\">O, berat ya.</div><div class=\"explain\">ね di akhir kalimat mengharapkan persetujuan/penegasan dari lawan bicara.</div>",
    "[\"ね\"]"
   ],
   "tags": [
@@ -17077,11 +17077,11 @@
   "fields": [
    "Pelajaran 04",
    "Pola 3",
-   "わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> ＿＿ <ruby>起<rt>お</rt></ruby>きます。",
+   "<div class=\"line\">わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> ＿＿ <ruby>起<rt>お</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "に",
-   "わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">に</span> <ruby>起<rt>お</rt></ruby>きます。",
+   "<div class=\"line\">わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> 6<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">に</span> <ruby>起<rt>お</rt></ruby>きます。</div>",
    "Kata benda waktu yang spesifik (6時) memakai partikel に."
   ],
   "tags": [
@@ -17102,11 +17102,11 @@
   "fields": [
    "Pelajaran 04",
    "Pola 2",
-   "あした <ruby>勉強<rt>べんきょう</rt></ruby>しますか。……はい、＿＿。",
+   "<div class=\"line\">あした <ruby>勉強<rt>べんきょう</rt></ruby>しますか。</div><div class=\"line reply\">はい、＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. します</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. しました</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. しませんでした</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ません</button>",
    "A",
    "します",
-   "あした <ruby>勉強<rt>べんきょう</rt></ruby>しますか。……はい、<span class=\"ans\">します</span>。",
+   "<div class=\"line\">あした <ruby>勉強<rt>べんきょう</rt></ruby>しますか。</div><div class=\"line reply\">はい、<span class=\"ans\">します</span>。</div>",
    "あした = waktu yang akan datang, jadi dipakai bentuk non-lampau positif します."
   ],
   "tags": [
@@ -17127,11 +17127,11 @@
   "fields": [
    "Pelajaran 04",
    "Pola 4",
-   "<ruby>銀行<rt>ぎんこう</rt></ruby>は 9<ruby>時<rt>じ</rt></ruby> ＿＿ 3<ruby>時<rt>じ</rt></ruby> ＿＿ です。",
+   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>は 9<ruby>時<rt>じ</rt></ruby> ＿＿ 3<ruby>時<rt>じ</rt></ruby> ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. から／まで</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. まで／から</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に／で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で／に</button>",
    "A",
    "から／まで",
-   "<ruby>銀行<rt>ぎんこう</rt></ruby>は 9<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">から／まで</span> 3<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">から／まで</span> です。",
+   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>は 9<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">から／まで</span> 3<ruby>時<rt>じ</rt></ruby> <span class=\"ans\">から／まで</span> です。</div>",
    "から = titik awal, まで = titik akhir: 'dari pukul 9 sampai pukul 3'."
   ],
   "tags": [
@@ -17152,11 +17152,11 @@
   "fields": [
    "Pelajaran 04",
    "Pola 5",
-   "<ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby> ＿＿ <ruby>日曜日<rt>にちようび</rt></ruby>です。",
+   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby> ＿＿ <ruby>日曜日<rt>にちようび</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. と</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "と",
-   "<ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby> <span class=\"ans\">と</span> <ruby>日曜日<rt>にちようび</rt></ruby>です。",
+   "<div class=\"line\"><ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>休<rt>やす</rt></ruby>みは <ruby>土曜日<rt>どようび</rt></ruby> <span class=\"ans\">と</span> <ruby>日曜日<rt>にちようび</rt></ruby>です。</div>",
    "と menyambung kata benda setaraf ('Sabtu dan Minggu')."
   ],
   "tags": [
@@ -21437,7 +21437,7 @@
    "Latihan Grammar",
    "[Kata Benda (tempat)] + へ <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby><span class=\"blank\">［ ］</span><ruby>行<rt>い</rt></ruby>きます。</div>",
-   "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby><span class=\"ans\">へ</span><ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line\">Pergi ke Kyoto.</div><div class=\"explain\">Partikel へ (dibaca え) menunjukkan arah perpindahan dengan 行きます/来ます/帰ります.</div>",
+   "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby><span class=\"ans\">へ</span><ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line id\">Pergi ke Kyoto.</div><div class=\"explain\">Partikel へ (dibaca え) menunjukkan arah perpindahan dengan 行きます/来ます/帰ります.</div>",
    "[\"え\", \"へ\"]"
   ],
   "tags": [
@@ -21487,7 +21487,7 @@
    "Latihan Grammar",
    "どこ[へ]も <ruby>行<rt>い</rt></ruby>きません／<ruby>行<rt>い</rt></ruby>きませんでした",
    "<div class=\"line\">どこ[へ]<span class=\"blank\">［ ］</span><ruby>行<rt>い</rt></ruby>きません。</div>",
-   "<div class=\"line\">どこ[へ]<span class=\"ans\">も</span><ruby>行<rt>い</rt></ruby>きません。</div><div class=\"line\">Tidak pergi ke mana-mana.</div><div class=\"explain\">Kata tanya + も + kata kerja negatif = penyangkalan total (どこへも 行きません = tidak pergi ke mana-mana).</div>",
+   "<div class=\"line\">どこ[へ]<span class=\"ans\">も</span><ruby>行<rt>い</rt></ruby>きません。</div><div class=\"line id\">Tidak pergi ke mana-mana.</div><div class=\"explain\">Kata tanya + も + kata kerja negatif = penyangkalan total (どこへも 行きません = tidak pergi ke mana-mana).</div>",
    "[\"も\"]"
   ],
   "tags": [
@@ -21536,7 +21536,7 @@
    "Latihan Grammar",
    "[Kata Benda (kendaraan)] + で <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります",
    "<div class=\"line\">タクシー<span class=\"blank\">［ ］</span><ruby>来<rt>き</rt></ruby>ました。</div>",
-   "<div class=\"line\">タクシー<span class=\"ans\">で</span><ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line\">Datang dengan taksi.</div><div class=\"explain\">Partikel で menunjukkan sarana/kendaraan; あるいて tidak memakai で.</div>",
+   "<div class=\"line\">タクシー<span class=\"ans\">で</span><ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line id\">Datang dengan taksi.</div><div class=\"explain\">Partikel で menunjukkan sarana/kendaraan; あるいて tidak memakai で.</div>",
    "[\"で\"]"
   ],
   "tags": [
@@ -21585,7 +21585,7 @@
    "Latihan Grammar",
    "[Kata Benda (orang/hewan)] + と + [Kata Kerja]",
    "<div class=\"line\"><ruby>家族<rt>かぞく</rt></ruby><span class=\"blank\">［ ］</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div>",
-   "<div class=\"line\"><ruby>家族<rt>かぞく</rt></ruby><span class=\"ans\">と</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line\">Datang ke Jepang bersama dengan keluarga.</div><div class=\"explain\">Partikel と menunjukkan melakukan sesuatu bersama orang lain; untuk sendirian dipakai ひとりで.</div>",
+   "<div class=\"line\"><ruby>家族<rt>かぞく</rt></ruby><span class=\"ans\">と</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line id\">Datang ke Jepang bersama dengan keluarga.</div><div class=\"explain\">Partikel と menunjukkan melakukan sesuatu bersama orang lain; untuk sendirian dipakai ひとりで.</div>",
    "[\"と\"]"
   ],
   "tags": [
@@ -21612,7 +21612,7 @@
    "いつ",
    "<p>Untuk menanyakan waktu, selain digunakan [Kata Tanya] なん digunakan [Kata Tanya] いつ sebagaimana halnya seperti なんじ, なんようび, なんがつ, なんにち. Kata いつ tidak dapat dibubuhkan partikel に.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑫ いつ <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"id\">Kapan datang ke Jepang?</div><div class=\"id\">……3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">……Datang pada tanggal 25 Maret.</div></div><div class=\"ex\"><div class=\"jp\">⑬ いつ <ruby>広島<rt>ひろしま</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きますか。</div><div class=\"id\">Kapan pergi ke Hiroshima?</div><div class=\"id\">……<ruby>来週<rt>らいしゅう</rt></ruby> <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">……Pergi minggu depan.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑫ いつ <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"id\">Kapan datang ke Jepang?</div><div class=\"reply\">3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"id\">Datang pada tanggal 25 Maret.</div></div><div class=\"ex\"><div class=\"jp\">⑬ いつ <ruby>広島<rt>ひろしま</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きますか。</div><div class=\"id\">Kapan pergi ke Hiroshima?</div><div class=\"reply\"><ruby>来週<rt>らいしゅう</rt></ruby> <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">Pergi minggu depan.</div></div>",
    ""
   ],
   "tags": [
@@ -21634,7 +21634,7 @@
    "Latihan Grammar",
    "いつ",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div>",
-   "<div class=\"line\"><span class=\"ans\">いつ</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"line\">Kapan datang ke Jepang?</div><div class=\"line\">……3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line\">……Datang pada tanggal 25 Maret.</div><div class=\"explain\">いつ menanyakan waktu dan tidak dapat dibubuhi partikel に.</div>",
+   "<div class=\"line\"><span class=\"ans\">いつ</span><ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"line id\">Kapan datang ke Jepang?</div><div class=\"line reply\">3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div><div class=\"line id\">Datang pada tanggal 25 Maret.</div><div class=\"explain\">いつ menanyakan waktu dan tidak dapat dibubuhi partikel に.</div>",
    "[\"いつ\"]"
   ],
   "tags": [
@@ -21661,7 +21661,7 @@
    "～よ",
    "<p>Partikel よ dibubuhkan pada akhir kalimat dan digunakan untuk memberitahukan suatu hal yang belum diketahui oleh lawan bicara, atau menyampaikan tanggapan dan pendapat si pembicara kepada lawan bicaranya.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑭ この <ruby>電車<rt>でんしゃ</rt></ruby>は <ruby>甲子園<rt>こうしえん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きますか。</div><div class=\"id\">……いいえ、<ruby>行<rt>い</rt></ruby>きません。<ruby>次<rt>つぎ</rt></ruby>の「<ruby>普通<rt>ふつう</rt></ruby>」ですよ。</div><div class=\"id\">Apakah kereta rel listrik ini menuju Koshien?</div><div class=\"id\">……Tidak, tidak pergi. Yang \"Biasa\" berikutnya.</div></div><div class=\"ex\"><div class=\"jp\">⑮ <ruby>北海道<rt>ほっかいどう</rt></ruby>に <ruby>馬<rt>うま</rt></ruby>が たくさん いますよ。</div><div class=\"id\">Di Hokkaido ada banyak kuda. (Pel.18)</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑭ この <ruby>電車<rt>でんしゃ</rt></ruby>は <ruby>甲子園<rt>こうしえん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きますか。</div><div class=\"reply\">いいえ、<ruby>行<rt>い</rt></ruby>きません。<ruby>次<rt>つぎ</rt></ruby>の「<ruby>普通<rt>ふつう</rt></ruby>」ですよ。</div><div class=\"id\">Apakah kereta rel listrik ini menuju Koshien?</div><div class=\"id\">Tidak, tidak pergi. Yang \"Biasa\" berikutnya.</div></div><div class=\"ex\"><div class=\"jp\">⑮ <ruby>北海道<rt>ほっかいどう</rt></ruby>に <ruby>馬<rt>うま</rt></ruby>が たくさん いますよ。</div><div class=\"id\">Di Hokkaido ada banyak kuda. (Pel.18)</div></div>",
    ""
   ],
   "tags": [
@@ -21683,7 +21683,7 @@
    "Latihan Grammar",
    "～よ",
    "<div class=\"line\">マリアさん、この アイスクリーム、おいしいです<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">マリアさん、この アイスクリーム、おいしいです<span class=\"ans\">よ</span>。</div><div class=\"line\">Ibu Maria, es krim ini enak. (Pel.19)</div><div class=\"explain\">よ memberitahukan hal yang belum diketahui lawan bicara atau menyampaikan pendapat pembicara.</div>",
+   "<div class=\"line\">マリアさん、この アイスクリーム、おいしいです<span class=\"ans\">よ</span>。</div><div class=\"line id\">Ibu Maria, es krim ini enak. (Pel.19)</div><div class=\"explain\">よ memberitahukan hal yang belum diketahui lawan bicara atau menyampaikan pendapat pembicara.</div>",
    "[\"よ\"]"
   ],
   "tags": [
@@ -21710,7 +21710,7 @@
    "そうですね",
    "<p>そうですね digunakan jika menyetujui atau sependapat dengan hal yang dikatakan oleh lawan bicara. Adapun ungkapan mirip (Lihat Pel.2-8) yaitu そうですか, tetapi そうですか adalah ekspresi ketika mendapat informasi baru yang belum diketahui si pembicara kemudian memahaminya sedangkan そうですね digunakan untuk menunjukkan bahwa si pembicara berpikir hal yang sama, menyetujui hal yang telah dikenal, atau sependapat.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑰ あしたは <ruby>日曜日<rt>にちようび</rt></ruby>ですね。</div><div class=\"id\">Besok hari Minggu, ya.</div><div class=\"id\">……あ、そうですね。</div><div class=\"id\">……O, ya betul.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑰ あしたは <ruby>日曜日<rt>にちようび</rt></ruby>ですね。</div><div class=\"id\">Besok hari Minggu, ya.</div><div class=\"reply\">あ、そうですね。</div><div class=\"id\">O, ya betul.</div></div>",
    ""
   ],
   "tags": [
@@ -21732,7 +21732,7 @@
    "Latihan Grammar",
    "そうですね",
    "<div class=\"line\">あしたは <ruby>日曜日<rt>にちようび</rt></ruby>です<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">あしたは <ruby>日曜日<rt>にちようび</rt></ruby>です<span class=\"ans\">ね</span>。</div><div class=\"line\">Besok hari Minggu, ya.</div><div class=\"line\">……あ、そうですね。</div><div class=\"line\">……O, ya betul.</div><div class=\"explain\">ね di sini menyatakan persetujuan/sependapat dengan hal yang dikatakan lawan bicara.</div>",
+   "<div class=\"line\">あしたは <ruby>日曜日<rt>にちようび</rt></ruby>です<span class=\"ans\">ね</span>。</div><div class=\"line id\">Besok hari Minggu, ya.</div><div class=\"line reply\">あ、そうですね。</div><div class=\"line id\">O, ya betul.</div><div class=\"explain\">ね di sini menyatakan persetujuan/sependapat dengan hal yang dikatakan lawan bicara.</div>",
    "[\"ね\"]"
   ],
   "tags": [
@@ -21756,11 +21756,11 @@
   "fields": [
    "Pelajaran 05",
    "Pola 1",
-   "<ruby>京都<rt>きょうと</rt></ruby> ＿＿ <ruby>行<rt>い</rt></ruby>きます。",
+   "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby> ＿＿ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. へ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
    "A",
    "へ",
-   "<ruby>京都<rt>きょうと</rt></ruby> <span class=\"ans\">へ</span> <ruby>行<rt>い</rt></ruby>きます。",
+   "<div class=\"line\"><ruby>京都<rt>きょうと</rt></ruby> <span class=\"ans\">へ</span> <ruby>行<rt>い</rt></ruby>きます。</div>",
    "Partikel へ (dibaca え) menunjukkan arah perpindahan dengan 行きます."
   ],
   "tags": [
@@ -21781,11 +21781,11 @@
   "fields": [
    "Pelajaran 05",
    "Pola 2",
-   "<ruby>日曜日<rt>にちようび</rt></ruby>は ＿＿ <ruby>行<rt>い</rt></ruby>きませんでした。",
+   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は ＿＿ <ruby>行<rt>い</rt></ruby>きませんでした。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どこへも</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこへ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どこか</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれも</button>",
    "A",
    "どこへも",
-   "<ruby>日曜日<rt>にちようび</rt></ruby>は <span class=\"ans\">どこへも</span> <ruby>行<rt>い</rt></ruby>きませんでした。",
+   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby>は <span class=\"ans\">どこへも</span> <ruby>行<rt>い</rt></ruby>きませんでした。</div>",
    "Kata tanya + も + negatif = penyangkalan total: どこへも 行きませんでした = tidak pergi ke mana-mana."
   ],
   "tags": [
@@ -21806,11 +21806,11 @@
   "fields": [
    "Pelajaran 05",
    "Pola 3",
-   "<ruby>電車<rt>でんしゃ</rt></ruby> ＿＿ <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+   "<div class=\"line\"><ruby>電車<rt>でんしゃ</rt></ruby> ＿＿ <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "で",
-   "<ruby>電車<rt>でんしゃ</rt></ruby> <span class=\"ans\">で</span> <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+   "<div class=\"line\"><ruby>電車<rt>でんしゃ</rt></ruby> <span class=\"ans\">で</span> <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div>",
    "で menunjukkan sarana transportasi: pergi dengan kereta listrik."
   ],
   "tags": [
@@ -21831,11 +21831,11 @@
   "fields": [
    "Pelajaran 05",
    "Pola 5",
-   "＿＿ <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。……3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。",
+   "<div class=\"line\">＿＿ <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"line reply\">3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. いつ</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どこ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. なに</button>",
    "A",
    "いつ",
-   "<span class=\"ans\">いつ</span> <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。……3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。",
+   "<div class=\"line\"><span class=\"ans\">いつ</span> <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。</div><div class=\"line reply\">3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。</div>",
    "いつ = 'kapan', menanyakan waktu dan tidak dibubuhi partikel に."
   ],
   "tags": [
@@ -27164,7 +27164,7 @@
    "Latihan Grammar",
    "[Kata Benda] + を + [Kata Kerja] ([Kata Kerja Transitif])",
    "<div class=\"line\">ジュース<span class=\"blank\">［ ］</span><ruby>飲<rt>の</rt></ruby>みます。</div>",
-   "<div class=\"line\">ジュース<span class=\"ans\">を</span><ruby>飲<rt>の</rt></ruby>みます。</div><div class=\"line\">Minum jus.</div><div class=\"explain\">Partikel を menandai objek kata kerja transitif.</div>",
+   "<div class=\"line\">ジュース<span class=\"ans\">を</span><ruby>飲<rt>の</rt></ruby>みます。</div><div class=\"line id\">Minum jus.</div><div class=\"explain\">Partikel を menandai objek kata kerja transitif.</div>",
    "[\"お\", \"を\"]"
   ],
   "tags": [
@@ -27215,7 +27215,7 @@
    "<ruby>何<rt>なに</rt></ruby>を しますか",
    "<p>Ini adalah pertanyaan untuk menanyakan hal yang dilakukan.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">② <ruby>月曜日<rt>げつようび</rt></ruby> <ruby>何<rt>なに</rt></ruby>を しますか。</div><div class=\"id\">Hari Senin melakukan apa?</div><div class=\"id\">……<ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">……Pergi ke Kyoto.</div></div><div class=\"ex\"><div class=\"jp\">③ きのう <ruby>何<rt>なに</rt></ruby>を しましたか。</div><div class=\"id\">Kemarin melakukan apa?</div><div class=\"id\">……サッカーを しました。</div><div class=\"id\">……Bermain sepak bola.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">② <ruby>月曜日<rt>げつようび</rt></ruby> <ruby>何<rt>なに</rt></ruby>を しますか。</div><div class=\"id\">Hari Senin melakukan apa?</div><div class=\"reply\"><ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"id\">Pergi ke Kyoto.</div></div><div class=\"ex\"><div class=\"jp\">③ きのう <ruby>何<rt>なに</rt></ruby>を しましたか。</div><div class=\"id\">Kemarin melakukan apa?</div><div class=\"reply\">サッカーを しました。</div><div class=\"id\">Bermain sepak bola.</div></div>",
    ""
   ],
   "tags": [
@@ -27237,7 +27237,7 @@
    "Latihan Grammar",
    "<ruby>何<rt>なに</rt></ruby>を しますか",
    "<div class=\"line\"><ruby>月曜日<rt>げつようび</rt></ruby><span class=\"blank\">［ ］</span>を しますか。</div>",
-   "<div class=\"line\"><ruby>月曜日<rt>げつようび</rt></ruby><span class=\"ans\"><ruby>何<rt>なに</rt></ruby></span>を しますか。</div><div class=\"line\">Hari Senin melakukan apa?</div><div class=\"line\">……<ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line\">……Pergi ke Kyoto.</div><div class=\"explain\">何を しますか menanyakan hal yang dilakukan; bentuk lampau: 何を しましたか.</div>",
+   "<div class=\"line\"><ruby>月曜日<rt>げつようび</rt></ruby><span class=\"ans\"><ruby>何<rt>なに</rt></ruby></span>を しますか。</div><div class=\"line id\">Hari Senin melakukan apa?</div><div class=\"line reply\"><ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。</div><div class=\"line id\">Pergi ke Kyoto.</div><div class=\"explain\">何を しますか menanyakan hal yang dilakukan; bentuk lampau: 何を しましたか.</div>",
    "[\"なに\"]"
   ],
   "tags": [
@@ -27286,7 +27286,7 @@
    "Latihan Grammar",
    "なん dan なに",
    "<div class=\"line\">それは<span class=\"blank\">［ ］</span>ですか。</div>",
-   "<div class=\"line\">それは<span class=\"ans\"><ruby>何<rt>なん</rt></ruby></span>ですか。</div><div class=\"line\">Itu apa?</div><div class=\"explain\">なん dipakai sebelum kata berawalan baris た/だ/な dan sebelum kata bantu bilangan; selain itu なに.</div>",
+   "<div class=\"line\">それは<span class=\"ans\"><ruby>何<rt>なん</rt></ruby></span>ですか。</div><div class=\"line id\">Itu apa?</div><div class=\"explain\">なん dipakai sebelum kata berawalan baris た/だ/な dan sebelum kata bantu bilangan; selain itu なに.</div>",
    "[\"なん\"]"
   ],
   "tags": [
@@ -27335,7 +27335,7 @@
    "Latihan Grammar",
    "[Kata Benda (tempat)] + で + [Kata Kerja]",
    "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby><span class=\"blank\">［ ］</span><ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div>",
-   "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby><span class=\"ans\">で</span><ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div><div class=\"line\">Membeli surat kabar di stasiun.</div><div class=\"explain\">Partikel で menunjuk tempat terjadinya aksi.</div>",
+   "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby><span class=\"ans\">で</span><ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div><div class=\"line id\">Membeli surat kabar di stasiun.</div><div class=\"explain\">Partikel で menunjuk tempat terjadinya aksi.</div>",
    "[\"で\"]"
   ],
   "tags": [
@@ -27362,7 +27362,7 @@
    "[Kata Kerja] + ませんか",
    "<p>Ekspresi untuk mengajak lawan bicara.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑫ いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きませんか。</div><div class=\"id\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"id\">……ええ、いいですね。</div><div class=\"id\">……Ya, bagus ya.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑫ いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きませんか。</div><div class=\"id\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"reply\">ええ、いいですね。</div><div class=\"id\">Ya, bagus ya.</div></div>",
    ""
   ],
   "tags": [
@@ -27384,7 +27384,7 @@
    "Latihan Grammar",
    "[Kata Kerja] + ませんか",
    "<div class=\"line\">いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"ans\">ませんか</span>。</div><div class=\"line\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"line\">……ええ、いいですね。</div><div class=\"line\">……Ya, bagus ya.</div><div class=\"explain\">Kata kerja ませんか = ajakan ('bagaimana kalau kita ...?'); lebih menghormati keinginan lawan bicara daripada ましょう.</div>",
+   "<div class=\"line\">いっしょに <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>き<span class=\"ans\">ませんか</span>。</div><div class=\"line id\">Bagaimana kita pergi ke Kyoto bersama-sama?</div><div class=\"line reply\">ええ、いいですね。</div><div class=\"line id\">Ya, bagus ya.</div><div class=\"explain\">Kata kerja ませんか = ajakan ('bagaimana kalau kita ...?'); lebih menghormati keinginan lawan bicara daripada ましょう.</div>",
    "[\"ませんか\"]"
   ],
   "tags": [
@@ -27411,7 +27411,7 @@
    "[Kata Kerja] + ましょう",
    "<p>Ekspresi untuk mengusulkan secara aktif dan mengajak. Dipakai untuk menanggapi usulan atau ajakan secara aktif juga.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑬ ちょっと <ruby>休<rt>やす</rt></ruby>みましょう。</div><div class=\"id\">Mari istirahat sebentar.</div></div><div class=\"ex\"><div class=\"jp\">⑭ いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"id\">Bagaimana kita makan siang bersama-sama?</div><div class=\"id\">……ええ、<ruby>食<rt>た</rt></ruby>べましょう。</div><div class=\"id\">……Ya, ayo kita makan.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑬ ちょっと <ruby>休<rt>やす</rt></ruby>みましょう。</div><div class=\"id\">Mari istirahat sebentar.</div></div><div class=\"ex\"><div class=\"jp\">⑭ いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"id\">Bagaimana kita makan siang bersama-sama?</div><div class=\"reply\">ええ、<ruby>食<rt>た</rt></ruby>べましょう。</div><div class=\"id\">Ya, ayo kita makan.</div></div>",
    "<p>[Perhatian] [Kata Kerja] ませんか dan [Kata Kerja] ましょう kedua-duanya adalah ekspresi untuk mengajak lawan bicara, tetapi [Kata Kerja] ませんか lebih ditunjukkan perasaan yang menghormati keinginan lawan bicara.</p>"
   ],
   "tags": [
@@ -27433,7 +27433,7 @@
    "Latihan Grammar",
    "[Kata Kerja] + ましょう",
    "<div class=\"line\">ちょっと <ruby>休<rt>やす</rt></ruby>み<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">ちょっと <ruby>休<rt>やす</rt></ruby>み<span class=\"ans\">ましょう</span>。</div><div class=\"line\">Mari istirahat sebentar.</div><div class=\"explain\">Kata kerja ましょう = usulan/ajakan aktif ('mari ...').</div>",
+   "<div class=\"line\">ちょっと <ruby>休<rt>やす</rt></ruby>み<span class=\"ans\">ましょう</span>。</div><div class=\"line id\">Mari istirahat sebentar.</div><div class=\"explain\">Kata kerja ましょう = usulan/ajakan aktif ('mari ...').</div>",
    "[\"ましょう\"]"
   ],
   "tags": [
@@ -27460,7 +27460,7 @@
    "～か",
    "<p>か menyatakan hal untuk mendapatkan informasi baru yang belum diketahui oleh lawan bicara sebelumnya, kemudian memahaminya. Ini adalah cara penggunaan yang sama dengan か dari そうですか (Lihat Pel.2-8).</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"id\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"id\">……<ruby>京都<rt>きょうと</rt></ruby>ですか。いいですね。</div><div class=\"id\">……Kyoto? Bagus ya.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"id\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"reply\"><ruby>京都<rt>きょうと</rt></ruby>ですか。いいですね。</div><div class=\"id\">Kyoto? Bagus ya.</div></div>",
    ""
   ],
   "tags": [
@@ -27481,8 +27481,8 @@
    "Pelajaran 06",
    "Latihan Grammar",
    "～か",
-   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"line\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"line\">……<ruby>京都<rt>きょうと</rt></ruby>です<span class=\"blank\">［ ］</span>。いいですね。</div>",
-   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"line\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"line\">……<ruby>京都<rt>きょうと</rt></ruby>です<span class=\"ans\">か</span>。いいですね。</div><div class=\"line\">……Kyoto? Bagus ya.</div><div class=\"explain\">か di akhir kalimat (intonasi tanya) menyatakan pembicara memahami informasi baru; sama seperti そうですか.</div>",
+   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"line id\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"line reply\"><ruby>京都<rt>きょうと</rt></ruby>です<span class=\"blank\">［ ］</span>。いいですね。</div>",
+   "<div class=\"line\"><ruby>日曜日<rt>にちようび</rt></ruby> <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。</div><div class=\"line id\">Hari Minggu yang lalu pergi ke Kyoto.</div><div class=\"line reply\"><ruby>京都<rt>きょうと</rt></ruby>です<span class=\"ans\">か</span>。いいですね。</div><div class=\"line id\">Kyoto? Bagus ya.</div><div class=\"explain\">か di akhir kalimat (intonasi tanya) menyatakan pembicara memahami informasi baru; sama seperti そうですか.</div>",
    "[\"か\"]"
   ],
   "tags": [
@@ -27506,11 +27506,11 @@
   "fields": [
    "Pelajaran 06",
    "Pola 1",
-   "ジュース ＿＿ <ruby>飲<rt>の</rt></ruby>みます。",
+   "<div class=\"line\">ジュース ＿＿ <ruby>飲<rt>の</rt></ruby>みます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. を</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "を",
-   "ジュース <span class=\"ans\">を</span> <ruby>飲<rt>の</rt></ruby>みます。",
+   "<div class=\"line\">ジュース <span class=\"ans\">を</span> <ruby>飲<rt>の</rt></ruby>みます。</div>",
    "を menandai objek kata kerja transitif: ジュースを 飲みます."
   ],
   "tags": [
@@ -27531,11 +27531,11 @@
   "fields": [
    "Pelajaran 06",
    "Pola 5",
-   "<ruby>駅<rt>えき</rt></ruby> ＿＿ <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。",
+   "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby> ＿＿ <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "で",
-   "<ruby>駅<rt>えき</rt></ruby> <span class=\"ans\">で</span> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。",
+   "<div class=\"line\"><ruby>駅<rt>えき</rt></ruby> <span class=\"ans\">で</span> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。</div>",
    "で menunjuk tempat terjadinya aksi: membeli koran di stasiun."
   ],
   "tags": [
@@ -27556,11 +27556,11 @@
   "fields": [
    "Pelajaran 06",
    "Pola 7",
-   "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。……ええ、<ruby>食<rt>た</rt></ruby>べ＿＿。",
+   "<div class=\"line\">いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"line reply\">ええ、<ruby>食<rt>た</rt></ruby>べ＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ましょう</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. ます</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ました</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. ません</button>",
    "A",
    "ましょう",
-   "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。……ええ、<ruby>食<rt>た</rt></ruby>べ<span class=\"ans\">ましょう</span>。",
+   "<div class=\"line\">いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。</div><div class=\"line reply\">ええ、<ruby>食<rt>た</rt></ruby>べ<span class=\"ans\">ましょう</span>。</div>",
    "Menanggapi ajakan ませんか dengan ましょう: 'Ya, ayo kita makan'."
   ],
   "tags": [
@@ -27581,11 +27581,11 @@
   "fields": [
    "Pelajaran 06",
    "Pola 4",
-   "＿＿ <ruby>本<rt>ほん</rt></ruby>ですか。……コンピューターの <ruby>本<rt>ほん</rt></ruby>です。",
+   "<div class=\"line\">＿＿ <ruby>本<rt>ほん</rt></ruby>ですか。</div><div class=\"line reply\">コンピューターの <ruby>本<rt>ほん</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>何<rt>なん</rt></ruby>の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>何<rt>なに</rt></ruby></button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. どれ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. だれの</button>",
    "A",
    "<ruby>何<rt>なん</rt></ruby>の",
-   "<span class=\"ans\"><ruby>何<rt>なん</rt></ruby>の</span> <ruby>本<rt>ほん</rt></ruby>ですか。……コンピューターの <ruby>本<rt>ほん</rt></ruby>です。",
+   "<div class=\"line\"><span class=\"ans\"><ruby>何<rt>なん</rt></ruby>の</span> <ruby>本<rt>ほん</rt></ruby>ですか。</div><div class=\"line reply\">コンピューターの <ruby>本<rt>ほん</rt></ruby>です。</div>",
    "何(なん)の 本ですか = 'buku apa?' (buku tentang apa); なん dipakai sebelum の."
   ],
   "tags": [
@@ -32121,7 +32121,7 @@
    "Latihan Grammar",
    "[Kata Benda (alat/sarana)] + で + [Kata Kerja]",
    "<div class=\"line\">はし<span class=\"blank\">［ ］</span><ruby>食<rt>た</rt></ruby>べます。</div>",
-   "<div class=\"line\">はし<span class=\"ans\">で</span><ruby>食<rt>た</rt></ruby>べます。</div><div class=\"line\">Makan dengan sumpit.</div><div class=\"explain\">Partikel で menunjukkan alat/sarana atau bahasa yang dipakai.</div>",
+   "<div class=\"line\">はし<span class=\"ans\">で</span><ruby>食<rt>た</rt></ruby>べます。</div><div class=\"line id\">Makan dengan sumpit.</div><div class=\"explain\">Partikel で menunjukkan alat/sarana atau bahasa yang dipakai.</div>",
    "[\"で\"]"
   ],
   "tags": [
@@ -32148,7 +32148,7 @@
    "\"Kata/Kalimat\" は ～<ruby>語<rt>ご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか",
    "<p>Pertanyaan ini digunakan ketika menanyakan bagaimana cara mengatakan arti kata atau kalimat dalam bahasa lain.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">③ 「ありがとう」は <ruby>英語<rt>えいご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"id\">Apa bahasa Inggris dari \"*Arigato*\"?</div><div class=\"id\">……「Thank you」です。</div><div class=\"id\">……\"*Thank you*\".</div></div><div class=\"ex\"><div class=\"jp\">④ 「Thank you」は <ruby>日本語<rt>にほんご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"id\">Apa bahasa Jepang dari \"*Thank you*\"?</div><div class=\"id\">……「ありがとう」です。</div><div class=\"id\">……\"*Arigato*\".</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">③ 「ありがとう」は <ruby>英語<rt>えいご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"id\">Apa bahasa Inggris dari \"*Arigato*\"?</div><div class=\"reply\">「Thank you」です。</div><div class=\"id\">\"*Thank you*\".</div></div><div class=\"ex\"><div class=\"jp\">④ 「Thank you」は <ruby>日本語<rt>にほんご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"id\">Apa bahasa Jepang dari \"*Thank you*\"?</div><div class=\"reply\">「ありがとう」です。</div><div class=\"id\">\"*Arigato*\".</div></div>",
    ""
   ],
   "tags": [
@@ -32170,7 +32170,7 @@
    "Latihan Grammar",
    "\"Kata/Kalimat\" は ～<ruby>語<rt>ご</rt></ruby>で <ruby>何<rt>なん</rt></ruby>ですか",
    "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby><span class=\"blank\">［ ］</span><ruby>何<rt>なん</rt></ruby>ですか。</div>",
-   "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby><span class=\"ans\">で</span><ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"line\">Apa bahasa Inggris dari \"*Arigato*\"?</div><div class=\"line\">……「Thank you」です。</div><div class=\"line\">……\"*Thank you*\".</div><div class=\"explain\">Pola 「～」は ～語で 何ですか menanyakan padanan kata/kalimat dalam bahasa lain.</div>",
+   "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby><span class=\"ans\">で</span><ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"line id\">Apa bahasa Inggris dari \"*Arigato*\"?</div><div class=\"line reply\">「Thank you」です。</div><div class=\"line id\">\"*Thank you*\".</div><div class=\"explain\">Pola 「～」は ～語で 何ですか menanyakan padanan kata/kalimat dalam bahasa lain.</div>",
    "[\"で\"]"
   ],
   "tags": [
@@ -32219,7 +32219,7 @@
    "Latihan Grammar",
    "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を あげます dan lain-lain",
    "<div class=\"line\">[わたしは] <ruby>木村<rt>きむら</rt></ruby>さん<span class=\"blank\">［ ］</span><ruby>花<rt>はな</rt></ruby>を あげました。</div>",
-   "<div class=\"line\">[わたしは] <ruby>木村<rt>きむら</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を あげました。</div><div class=\"line\">Saya memberikan Sdr. Kimura bunga.</div><div class=\"explain\">Kata kerja memberi (あげます, かします, おしえます) memakai に untuk menandai penerima.</div>",
+   "<div class=\"line\">[わたしは] <ruby>木村<rt>きむら</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を あげました。</div><div class=\"line id\">Saya memberikan Sdr. Kimura bunga.</div><div class=\"explain\">Kata kerja memberi (あげます, かします, おしえます) memakai に untuk menandai penerima.</div>",
    "[\"に\"]"
   ],
   "tags": [
@@ -32268,7 +32268,7 @@
    "Latihan Grammar",
    "[Kata Benda₁ (orang)] + に + [Kata Benda₂] + を もらいます dan lain-lain",
    "<div class=\"line\">[わたしは] <ruby>山田<rt>やまだ</rt></ruby>さん<span class=\"blank\">［ ］</span><ruby>花<rt>はな</rt></ruby>を もらいました。</div>",
-   "<div class=\"line\">[わたしは] <ruby>山田<rt>やまだ</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を もらいました。</div><div class=\"line\">Saya mendapatkan bunga dari Sdr. Yamada.</div><div class=\"explain\">Kata kerja menerima (もらいます, かります, ならいます) memakai に untuk menandai pemberi; から juga bisa, terutama untuk organisasi.</div>",
+   "<div class=\"line\">[わたしは] <ruby>山田<rt>やまだ</rt></ruby>さん<span class=\"ans\">に</span><ruby>花<rt>はな</rt></ruby>を もらいました。</div><div class=\"line id\">Saya mendapatkan bunga dari Sdr. Yamada.</div><div class=\"explain\">Kata kerja menerima (もらいます, かります, ならいます) memakai に untuk menandai pemberi; から juga bisa, terutama untuk organisasi.</div>",
    "[\"に\"]"
   ],
   "tags": [
@@ -32295,7 +32295,7 @@
    "もう + [Kata Kerja] + ました",
    "<p>もう mempunyai arti sudah dan digunakan dengan kombinasi [Kata Kerja] ました. Dalam hal ini, [Kata Kerja] ました bermaksud bahwa perbuatan telah diselesaikan saat ini.</p><p>Jawaban untuk pertanyaan mengenai apakah perbuatannya telah diselesaikan atau belum yaitu もう [Kata Kerja] ましたか adalah jika telah diselesaikan atau jawaban positif はい、もう [Kata Kerja] ました, sedangkan belum diselesaikan atau jawaban negatif いいえ、[Kata Kerja]て いません (Lihat Pel.31), atau いいえ、まだです. いいえ、[Kata Kerja]ませんでした tidak dapat digunakan sebab mempunyai arti yang tidak dilakukan pada waktu lampau.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑬ もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"id\">Apakah barang sudah dikirim?</div><div class=\"id\">……はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"id\">……Ya, sudah dikirim.</div><div class=\"id\">……いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"id\">……Belum, belum dikirim. (Pel.31)</div><div class=\"id\">……いいえ、まだです。</div><div class=\"id\">……Belum.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑬ もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"id\">Apakah barang sudah dikirim?</div><div class=\"reply\">はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"id\">Ya, sudah dikirim.</div><div class=\"reply\">いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"id\">Belum, belum dikirim. (Pel.31)</div><div class=\"reply\">いいえ、まだです。</div><div class=\"id\">Belum.</div></div>",
    ""
   ],
   "tags": [
@@ -32317,7 +32317,7 @@
    "Latihan Grammar",
    "もう + [Kata Kerja] + ました",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div>",
-   "<div class=\"line\"><span class=\"ans\">もう</span><ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line\">Apakah barang sudah dikirim?</div><div class=\"line\">……はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"line\">……Ya, sudah dikirim.</div><div class=\"line\">……いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"line\">……Belum, belum dikirim. (Pel.31)</div><div class=\"line\">……いいえ、まだです。</div><div class=\"line\">……Belum.</div><div class=\"explain\">もう + kata kerja ました = sudah selesai. Jawaban negatif: いいえ、まだです. ませんでした tidak dipakai untuk 'belum'.</div>",
+   "<div class=\"line\"><span class=\"ans\">もう</span><ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line id\">Apakah barang sudah dikirim?</div><div class=\"line reply\">はい、[もう] <ruby>送<rt>おく</rt></ruby>りました。</div><div class=\"line id\">Ya, sudah dikirim.</div><div class=\"line reply\">いいえ、まだ <ruby>送<rt>おく</rt></ruby>って いません。</div><div class=\"line id\">Belum, belum dikirim. (Pel.31)</div><div class=\"line reply\">いいえ、まだです。</div><div class=\"line id\">Belum.</div><div class=\"explain\">もう + kata kerja ました = sudah selesai. Jawaban negatif: いいえ、まだです. ませんでした tidak dipakai untuk 'belum'.</div>",
    "[\"もう\"]"
   ],
   "tags": [
@@ -32366,7 +32366,7 @@
    "Latihan Grammar",
    "Menghilangkan partikel",
    "<div class=\"line\">この スプーン[<span class=\"blank\">［ ］</span>]、すてきですね。</div>",
-   "<div class=\"line\">この スプーン[<span class=\"ans\">は</span>]、すてきですね。</div><div class=\"line\">Sendok ini bagus ya.</div><div class=\"explain\">Partikel dapat dihilangkan dalam percakapan bila hubungan kalimat sudah jelas.</div>",
+   "<div class=\"line\">この スプーン[<span class=\"ans\">は</span>]、すてきですね。</div><div class=\"line id\">Sendok ini bagus ya.</div><div class=\"explain\">Partikel dapat dihilangkan dalam percakapan bila hubungan kalimat sudah jelas.</div>",
    "[\"は\", \"わ\"]"
   ],
   "tags": [
@@ -32391,11 +32391,11 @@
   "fields": [
    "Pelajaran 07",
    "Pola 1",
-   "はし ＿＿ <ruby>食<rt>た</rt></ruby>べます。",
+   "<div class=\"line\">はし ＿＿ <ruby>食<rt>た</rt></ruby>べます。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. と</button>",
    "A",
    "で",
-   "はし <span class=\"ans\">で</span> <ruby>食<rt>た</rt></ruby>べます。",
+   "<div class=\"line\">はし <span class=\"ans\">で</span> <ruby>食<rt>た</rt></ruby>べます。</div>",
    "で menunjukkan alat yang dipakai: makan dengan sumpit."
   ],
   "tags": [
@@ -32416,11 +32416,11 @@
   "fields": [
    "Pelajaran 07",
    "Pola 3",
-   "わたしは <ruby>木村<rt>きむら</rt></ruby>さん ＿＿ <ruby>花<rt>はな</rt></ruby>を あげました。",
+   "<div class=\"line\">わたしは <ruby>木村<rt>きむら</rt></ruby>さん ＿＿ <ruby>花<rt>はな</rt></ruby>を あげました。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. で</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. と</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
    "A",
    "に",
-   "わたしは <ruby>木村<rt>きむら</rt></ruby>さん <span class=\"ans\">に</span> <ruby>花<rt>はな</rt></ruby>を あげました。",
+   "<div class=\"line\">わたしは <ruby>木村<rt>きむら</rt></ruby>さん <span class=\"ans\">に</span> <ruby>花<rt>はな</rt></ruby>を あげました。</div>",
    "Kata kerja memberi (あげます) memakai に untuk menandai orang yang menerima."
   ],
   "tags": [
@@ -32441,11 +32441,11 @@
   "fields": [
    "Pelajaran 07",
    "Pola 5",
-   "もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。……はい、もう ＿＿。",
+   "<div class=\"line\">もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line reply\">はい、もう ＿＿。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. <ruby>送<rt>おく</rt></ruby>りました</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. <ruby>送<rt>おく</rt></ruby>ります</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. <ruby>送<rt>おく</rt></ruby>りません</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. <ruby>送<rt>おく</rt></ruby>りませんでした</button>",
    "A",
    "<ruby>送<rt>おく</rt></ruby>りました",
-   "もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。……はい、もう <span class=\"ans\"><ruby>送<rt>おく</rt></ruby>りました</span>。",
+   "<div class=\"line\">もう <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>送<rt>おく</rt></ruby>りましたか。</div><div class=\"line reply\">はい、もう <span class=\"ans\"><ruby>送<rt>おく</rt></ruby>りました</span>。</div>",
    "Pertanyaan もう ～ましたか ('sudah ...?') dijawab positif dengan はい、もう ～ました."
   ],
   "tags": [
@@ -32466,11 +32466,11 @@
   "fields": [
    "Pelajaran 07",
    "Pola 2",
-   "「ありがとう」は <ruby>英語<rt>えいご</rt></ruby> ＿＿ <ruby>何<rt>なん</rt></ruby>ですか。……「Thank you」です。",
+   "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby> ＿＿ <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"line reply\">「Thank you」です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. で</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. の</button>",
    "A",
    "で",
-   "「ありがとう」は <ruby>英語<rt>えいご</rt></ruby> <span class=\"ans\">で</span> <ruby>何<rt>なん</rt></ruby>ですか。……「Thank you」です。",
+   "<div class=\"line\">「ありがとう」は <ruby>英語<rt>えいご</rt></ruby> <span class=\"ans\">で</span> <ruby>何<rt>なん</rt></ruby>ですか。</div><div class=\"line reply\">「Thank you」です。</div>",
    "Pola 「～」は ～語で 何ですか: で menunjukkan bahasa yang dipakai."
   ],
   "tags": [
@@ -37232,7 +37232,7 @@
    "Latihan Grammar",
    "[Kata Benda] + は + [Kata Sifat] + な[な]です／[Kata Benda] + は + [Kata Sifat] + い(～い)です",
    "<div class=\"line\">あそこは <ruby>静<rt>しず</rt></ruby>か<span class=\"blank\">［ ］</span>。</div>",
-   "<div class=\"line\">あそこは <ruby>静<rt>しず</rt></ruby>か<span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line\">Di sana tidak sunyi.</div><div class=\"explain\">Negatif kata sifat な: buang な lalu + じゃ(では) ありません. Negatif kata sifat い: ～い → ～くないです (いいです → よくないです).</div>",
+   "<div class=\"line\">あそこは <ruby>静<rt>しず</rt></ruby>か<span class=\"ans\">じゃ(では) ありません</span>。</div><div class=\"line id\">Di sana tidak sunyi.</div><div class=\"explain\">Negatif kata sifat な: buang な lalu + じゃ(では) ありません. Negatif kata sifat い: ～い → ～くないです (いいです → よくないです).</div>",
    "[\"じゃありません\", \"ではありません\", \"でわありません\"]"
   ],
   "tags": [
@@ -37283,7 +37283,7 @@
    "Latihan Grammar",
    "[Kata Sifat] + な[な] + [Kata Benda]／[Kata Sifat] + い(～い) + [Kata Benda]",
    "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby><span class=\"blank\">［ ］</span><ruby>先生<rt>せんせい</rt></ruby>です。</div>",
-   "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby><span class=\"ans\">な</span><ruby>先生<rt>せんせい</rt></ruby>です。</div><div class=\"line\">Bapak Watt adalah guru yang baik hati.</div><div class=\"explain\">Kata sifat な memakai な sebelum menerangkan kata benda (親切な 先生); kata sifat い langsung di depan kata benda.</div>",
+   "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby><span class=\"ans\">な</span><ruby>先生<rt>せんせい</rt></ruby>です。</div><div class=\"line id\">Bapak Watt adalah guru yang baik hati.</div><div class=\"explain\">Kata sifat な memakai な sebelum menerangkan kata benda (親切な 先生); kata sifat い langsung di depan kata benda.</div>",
    "[\"な\"]"
   ],
   "tags": [
@@ -37332,7 +37332,7 @@
    "Latihan Grammar",
    "～が、～",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです<span class=\"blank\">［ ］</span>、<ruby>高<rt>たか</rt></ruby>いです。</div>",
-   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです<span class=\"ans\">が</span>、<ruby>高<rt>たか</rt></ruby>いです。</div><div class=\"line\">Makanan Jepang enak, tetapi mahal.</div><div class=\"explain\">～が、～ menyambung dua hal yang bertentangan ('tetapi').</div>",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです<span class=\"ans\">が</span>、<ruby>高<rt>たか</rt></ruby>いです。</div><div class=\"line id\">Makanan Jepang enak, tetapi mahal.</div><div class=\"explain\">～が、～ menyambung dua hal yang bertentangan ('tetapi').</div>",
    "[\"が\"]"
   ],
   "tags": [
@@ -37381,7 +37381,7 @@
    "Latihan Grammar",
    "とても／あまり",
    "<div class=\"line\">シャンハイは<span class=\"blank\">［ ］</span><ruby>寒<rt>さむ</rt></ruby>くないです。</div>",
-   "<div class=\"line\">シャンハイは<span class=\"ans\">あまり</span><ruby>寒<rt>さむ</rt></ruby>くないです。</div><div class=\"line\">Shanghai tidak begitu dingin.</div><div class=\"explain\">あまり + bentuk negatif = 'tidak begitu'; とても dipakai pada kalimat positif ('sangat').</div>",
+   "<div class=\"line\">シャンハイは<span class=\"ans\">あまり</span><ruby>寒<rt>さむ</rt></ruby>くないです。</div><div class=\"line id\">Shanghai tidak begitu dingin.</div><div class=\"explain\">あまり + bentuk negatif = 'tidak begitu'; とても dipakai pada kalimat positif ('sangat').</div>",
    "[\"あまり\"]"
   ],
   "tags": [
@@ -37408,7 +37408,7 @@
    "[Kata Benda] + は どうですか",
    "<p>[Kata Benda] は どうですか menanyakan citra, pendapat, dan kesan mengenai hal yang dialami tentang tempat yang telah dikunjungi atau orang yang pernah dijumpai dan lain-lainnya oleh lawan bicara.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑭ <ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は どうですか。</div><div class=\"id\">Bagaimana kehidupan di Jepang?</div><div class=\"id\">……<ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"id\">……Senang.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑭ <ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は どうですか。</div><div class=\"id\">Bagaimana kehidupan di Jepang?</div><div class=\"reply\"><ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"id\">Senang.</div></div>",
    ""
   ],
   "tags": [
@@ -37430,7 +37430,7 @@
    "Latihan Grammar",
    "[Kata Benda] + は どうですか",
    "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は<span class=\"blank\">［ ］</span>ですか。</div>",
-   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は<span class=\"ans\">どう</span>ですか。</div><div class=\"line\">Bagaimana kehidupan di Jepang?</div><div class=\"line\">……<ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"line\">……Senang.</div><div class=\"explain\">Kata Benda は どうですか menanyakan kesan/pendapat tentang hal yang dialami lawan bicara.</div>",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は<span class=\"ans\">どう</span>ですか。</div><div class=\"line id\">Bagaimana kehidupan di Jepang?</div><div class=\"line reply\"><ruby>楽<rt>たの</rt></ruby>しいです。</div><div class=\"line id\">Senang.</div><div class=\"explain\">Kata Benda は どうですか menanyakan kesan/pendapat tentang hal yang dialami lawan bicara.</div>",
    "[\"どう\"]"
   ],
   "tags": [
@@ -37457,7 +37457,7 @@
    "[Kata Benda₁] + は どんな + [Kata Benda₂] + ですか",
    "<p>どんな adalah [Kata Tanya] untuk menanyakan keadaan atau sifat orang dan benda, kemudian digunakan untuk menerangkan [Kata Benda].</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>奈良<rt>なら</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"id\">Nara kota bagaimana?</div><div class=\"id\">……<ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"id\">……Kota yang lama.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑮ <ruby>奈良<rt>なら</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"id\">Nara kota bagaimana?</div><div class=\"reply\"><ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"id\">Kota yang lama.</div></div>",
    ""
   ],
   "tags": [
@@ -37479,7 +37479,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + は どんな + [Kata Benda₂] + ですか",
    "<div class=\"line\"><ruby>奈良<rt>なら</rt></ruby>は<span class=\"blank\">［ ］</span><ruby>町<rt>まち</rt></ruby>ですか。</div>",
-   "<div class=\"line\"><ruby>奈良<rt>なら</rt></ruby>は<span class=\"ans\">どんな</span><ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"line\">Nara kota bagaimana?</div><div class=\"line\">……<ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"line\">……Kota yang lama.</div><div class=\"explain\">どんな + kata benda menanyakan sifat/keadaan orang atau benda.</div>",
+   "<div class=\"line\"><ruby>奈良<rt>なら</rt></ruby>は<span class=\"ans\">どんな</span><ruby>町<rt>まち</rt></ruby>ですか。</div><div class=\"line id\">Nara kota bagaimana?</div><div class=\"line reply\"><ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。</div><div class=\"line id\">Kota yang lama.</div><div class=\"explain\">どんな + kata benda menanyakan sifat/keadaan orang atau benda.</div>",
    "[\"どんな\"]"
   ],
   "tags": [
@@ -37506,7 +37506,7 @@
    "そうですね",
    "<p>Pada Pelajaran 5 telah dipelajari そうですね yang menyatakan persetujuan atau perasaan yang sama. Pada pelajaran ini terdapat そうですね menunjukkan sikap dari lawan bicaranya yang sedang berpikir seperti pada percakapan ⑯.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑯ お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"id\">Bagaimana pekerjaannya?</div><div class=\"id\">……そうですね。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div><div class=\"id\">……Ya... Sibuk, tetapi menyenangkan.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑯ お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"id\">Bagaimana pekerjaannya?</div><div class=\"reply\">そうですね。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div><div class=\"id\">Ya... Sibuk, tetapi menyenangkan.</div></div>",
    ""
   ],
   "tags": [
@@ -37527,8 +37527,8 @@
    "Pelajaran 08",
    "Latihan Grammar",
    "そうですね",
-   "<div class=\"line\">お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"line\">Bagaimana pekerjaannya?</div><div class=\"line\">……<span class=\"blank\">［ ］</span>。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div>",
-   "<div class=\"line\">お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"line\">Bagaimana pekerjaannya?</div><div class=\"line\">……<span class=\"ans\">そうですね</span>。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div><div class=\"line\">……Ya... Sibuk, tetapi menyenangkan.</div><div class=\"explain\">そうですね di sini menunjukkan pembicara sedang berpikir ('bagaimana ya...') sebelum menjawab.</div>",
+   "<div class=\"line\">お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"line id\">Bagaimana pekerjaannya?</div><div class=\"line reply\"><span class=\"blank\">［ ］</span>。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div>",
+   "<div class=\"line\">お<ruby>仕事<rt>しごと</rt></ruby>は どうですか。</div><div class=\"line id\">Bagaimana pekerjaannya?</div><div class=\"line reply\"><span class=\"ans\">そうですね</span>。<ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。</div><div class=\"line id\">Ya... Sibuk, tetapi menyenangkan.</div><div class=\"explain\">そうですね di sini menunjukkan pembicara sedang berpikir ('bagaimana ya...') sebelum menjawab.</div>",
    "[\"そうですね\"]"
   ],
   "tags": [
@@ -37552,11 +37552,11 @@
   "fields": [
    "Pelajaran 08",
    "Pola 2",
-   "この <ruby>本<rt>ほん</rt></ruby>は おもしろく ＿＿ です。",
+   "<div class=\"line\">この <ruby>本<rt>ほん</rt></ruby>は おもしろく ＿＿ です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ない</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. じゃ</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. く</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
    "A",
    "ない",
-   "この <ruby>本<rt>ほん</rt></ruby>は おもしろく <span class=\"ans\">ない</span> です。",
+   "<div class=\"line\">この <ruby>本<rt>ほん</rt></ruby>は おもしろく <span class=\"ans\">ない</span> です。</div>",
    "Negatif kata sifat い: buang い lalu + くないです → おもしろくないです."
   ],
   "tags": [
@@ -37577,11 +37577,11 @@
   "fields": [
    "Pelajaran 08",
    "Pola 3",
-   "ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby> ＿＿ <ruby>先生<rt>せんせい</rt></ruby>です。",
+   "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby> ＿＿ <ruby>先生<rt>せんせい</rt></ruby>です。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. な</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. い</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. の</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
    "A",
    "な",
-   "ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby> <span class=\"ans\">な</span> <ruby>先生<rt>せんせい</rt></ruby>です。",
+   "<div class=\"line\">ワット<ruby>先生<rt>せんせい</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby> <span class=\"ans\">な</span> <ruby>先生<rt>せんせい</rt></ruby>です。</div>",
    "Kata sifat な memakai な sebelum menerangkan kata benda: 親切な 先生."
   ],
   "tags": [
@@ -37602,11 +37602,11 @@
   "fields": [
    "Pelajaran 08",
    "Pola 4",
-   "<ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです ＿＿、<ruby>高<rt>たか</rt></ruby>いです。",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです ＿＿、<ruby>高<rt>たか</rt></ruby>いです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. から</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. ね</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. よ</button>",
    "A",
    "が",
-   "<ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです <span class=\"ans\">が</span>、<ruby>高<rt>たか</rt></ruby>いです。",
+   "<div class=\"line\"><ruby>日本<rt>にほん</rt></ruby>の <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は おいしいです <span class=\"ans\">が</span>、<ruby>高<rt>たか</rt></ruby>いです。</div>",
    "～が、～ menyambung dua hal yang bertentangan: 'enak, tetapi mahal'."
   ],
   "tags": [
@@ -37627,11 +37627,11 @@
   "fields": [
    "Pelajaran 08",
    "Pola 5",
-   "シャンハイは ＿＿ <ruby>寒<rt>さむ</rt></ruby>くないです。",
+   "<div class=\"line\">シャンハイは ＿＿ <ruby>寒<rt>さむ</rt></ruby>くないです。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. とても</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. あまり</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. たくさん</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. だいたい</button>",
    "B",
    "あまり",
-   "シャンハイは <span class=\"ans\">あまり</span> <ruby>寒<rt>さむ</rt></ruby>くないです。",
+   "<div class=\"line\">シャンハイは <span class=\"ans\">あまり</span> <ruby>寒<rt>さむ</rt></ruby>くないです。</div>",
    "あまり + bentuk negatif = 'tidak begitu dingin'; とても dipakai pada kalimat positif."
   ],
   "tags": [
@@ -42248,7 +42248,7 @@
    "Latihan Grammar",
    "[Kata Benda] + が あります／わかります／[Kata Benda] + が <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です",
    "<div class=\"line\">わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby><span class=\"blank\">［ ］</span><ruby>好<rt>す</rt></ruby>きです。</div>",
-   "<div class=\"line\">わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby><span class=\"ans\">が</span><ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line\">Saya suka masakan Italia.</div><div class=\"explain\">Kata kerja/sifat tertentu (あります, わかります, 好きです, 嫌いです, 上手です, 下手です) menandai objeknya dengan が.</div>",
+   "<div class=\"line\">わたしは イタリア<ruby>料理<rt>りょうり</rt></ruby><span class=\"ans\">が</span><ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line id\">Saya suka masakan Italia.</div><div class=\"explain\">Kata kerja/sifat tertentu (あります, わかります, 好きです, 嫌いです, 上手です, 下手です) menandai objeknya dengan が.</div>",
    "[\"が\"]"
   ],
   "tags": [
@@ -42275,7 +42275,7 @@
    "どんな + [Kata Benda]",
    "<p>Cara menjawab untuk kalimat tanya dengan menggunakan どんな, selain cara menjawab yang telah dipelajari pada Pelajaran 8, dapat dijawab juga dengan memberikan nama secara kongkret.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">④ どんな スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"id\">Suka olahraga apa?</div><div class=\"id\">……サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"id\">……Suka sepak bola.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">④ どんな スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"id\">Suka olahraga apa?</div><div class=\"reply\">サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"id\">Suka sepak bola.</div></div>",
    ""
   ],
   "tags": [
@@ -42297,7 +42297,7 @@
    "Latihan Grammar",
    "どんな + [Kata Benda]",
    "<div class=\"line\"><span class=\"blank\">［ ］</span>スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div>",
-   "<div class=\"line\"><span class=\"ans\">どんな</span>スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"line\">Suka olahraga apa?</div><div class=\"line\">……サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line\">……Suka sepak bola.</div><div class=\"explain\">Pertanyaan どんな Kata Benda dapat dijawab dengan nama konkret (contoh: サッカーが 好きです).</div>",
+   "<div class=\"line\"><span class=\"ans\">どんな</span>スポーツが <ruby>好<rt>す</rt></ruby>きですか。</div><div class=\"line id\">Suka olahraga apa?</div><div class=\"line reply\">サッカーが <ruby>好<rt>す</rt></ruby>きです。</div><div class=\"line id\">Suka sepak bola.</div><div class=\"explain\">Pertanyaan どんな Kata Benda dapat dijawab dengan nama konkret (contoh: サッカーが 好きです).</div>",
    "[\"どんな\"]"
   ],
   "tags": [
@@ -42346,7 +42346,7 @@
    "Latihan Grammar",
    "よく／だいたい／たくさん／<ruby>少<rt>すこ</rt></ruby>し／あまり／<ruby>全然<rt>ぜんぜん</rt></ruby>",
    "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が<span class=\"blank\">［ ］</span>わかりません。</div>",
-   "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が<span class=\"ans\">あまり</span>わかりません。</div><div class=\"line\">Tidak begitu mengerti bahasa Inggris.</div><div class=\"explain\">あまり + negatif = tidak begitu; ぜんぜん + negatif = sama sekali tidak; よく/だいたい/すこし dipakai pada kalimat positif.</div>",
+   "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が<span class=\"ans\">あまり</span>わかりません。</div><div class=\"line id\">Tidak begitu mengerti bahasa Inggris.</div><div class=\"explain\">あまり + negatif = tidak begitu; ぜんぜん + negatif = sama sekali tidak; よく/だいたい/すこし dipakai pada kalimat positif.</div>",
    "[\"あまり\"]"
   ],
   "tags": [
@@ -42373,7 +42373,7 @@
    "～から、～",
    "<p>Hal yang dinyatakan di depan から merupakan alasan dari kalimat yang dinyatakan di belakangnya.</p><p>Digunakan juga untuk menyatakan suatu hal dan alasan dengan memasukkan ～から.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑫ <ruby>時間<rt>じかん</rt></ruby>が ありませんから、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div><div class=\"id\">Karena tidak ada waktu, tidak membaca surat kabar.</div></div><div class=\"ex\"><div class=\"jp\">⑬ <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みますか。</div><div class=\"id\">……いいえ、<ruby>読<rt>よ</rt></ruby>みません。<ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"id\">Apakah membaca surat kabar setiap pagi?</div><div class=\"id\">……Tidak, tidak membaca. Karena tidak ada waktu.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑫ <ruby>時間<rt>じかん</rt></ruby>が ありませんから、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div><div class=\"id\">Karena tidak ada waktu, tidak membaca surat kabar.</div></div><div class=\"ex\"><div class=\"jp\">⑬ <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みますか。</div><div class=\"reply\">いいえ、<ruby>読<rt>よ</rt></ruby>みません。<ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"id\">Apakah membaca surat kabar setiap pagi?</div><div class=\"id\">Tidak, tidak membaca. Karena tidak ada waktu.</div></div>",
    ""
   ],
   "tags": [
@@ -42395,7 +42395,7 @@
    "Latihan Grammar",
    "～から、～",
    "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません<span class=\"blank\">［ ］</span>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div>",
-   "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません<span class=\"ans\">から</span>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div><div class=\"line\">Karena tidak ada waktu, tidak membaca surat kabar.</div><div class=\"explain\">～から、～ menyatakan sebab/alasan; から juga dapat diletakkan di akhir kalimat.</div>",
+   "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません<span class=\"ans\">から</span>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div><div class=\"line id\">Karena tidak ada waktu, tidak membaca surat kabar.</div><div class=\"explain\">～から、～ menyatakan sebab/alasan; から juga dapat diletakkan di akhir kalimat.</div>",
    "[\"から\"]"
   ],
   "tags": [
@@ -42422,7 +42422,7 @@
    "どうして",
    "<p>どうして adalah [Kata Tanya] untuk menanyakan alasan. Pada akhir kalimat dibubuhkan から untuk menyatakan alasannya.</p><p>Jika menanyakan alasan yang dikatakan oleh lawan bicara, dapat mengatakan どうしてですか untuk tidak menanyakan kata-kata yang dikatakan oleh lawan bicara.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">⑭ どうして <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"id\">……<ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"id\">Mengapa pada pagi hari tidak membaca surat kabar?</div><div class=\"id\">……Sebab tidak ada waktu.</div></div><div class=\"ex\"><div class=\"jp\">⑮ きょうは <ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ります。</div><div class=\"id\">Hari ini cepat pulang.</div><div class=\"id\">……どうしてですか。</div><div class=\"id\">……Mengapa?</div><div class=\"id\"><ruby>子<rt>こ</rt></ruby>どもの <ruby>誕生日<rt>たんじょうび</rt></ruby>ですから。</div><div class=\"id\">Sebab hari ulang tahun anak.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">⑭ どうして <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"reply\"><ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"id\">Mengapa pada pagi hari tidak membaca surat kabar?</div><div class=\"id\">Sebab tidak ada waktu.</div></div><div class=\"ex\"><div class=\"jp\">⑮ きょうは <ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ります。</div><div class=\"id\">Hari ini cepat pulang.</div><div class=\"reply\">どうしてですか。</div><div class=\"id\">Mengapa?</div><div class=\"jp\"><ruby>子<rt>こ</rt></ruby>どもの <ruby>誕生日<rt>たんじょうび</rt></ruby>ですから。</div><div class=\"id\">Sebab hari ulang tahun anak.</div></div>",
    ""
   ],
   "tags": [
@@ -42444,7 +42444,7 @@
    "Latihan Grammar",
    "どうして",
    "<div class=\"line\"><span class=\"blank\">［ ］</span><ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div>",
-   "<div class=\"line\"><span class=\"ans\">どうして</span><ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"line\">……<ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"line\">Mengapa pada pagi hari tidak membaca surat kabar?</div><div class=\"line\">……Sebab tidak ada waktu.</div><div class=\"explain\">どうして menanyakan alasan; jawabannya diakhiri から.</div>",
+   "<div class=\"line\"><span class=\"ans\">どうして</span><ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"line reply\"><ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div><div class=\"line id\">Mengapa pada pagi hari tidak membaca surat kabar?</div><div class=\"line id\">Sebab tidak ada waktu.</div><div class=\"explain\">どうして menanyakan alasan; jawabannya diakhiri から.</div>",
    "[\"どうして\"]"
   ],
   "tags": [
@@ -42468,11 +42468,11 @@
   "fields": [
    "Pelajaran 09",
    "Pola 1",
-   "わたしは <ruby>日本語<rt>にほんご</rt></ruby> ＿＿ わかります。",
+   "<div class=\"line\">わたしは <ruby>日本語<rt>にほんご</rt></ruby> ＿＿ わかります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
    "A",
    "が",
-   "わたしは <ruby>日本語<rt>にほんご</rt></ruby> <span class=\"ans\">が</span> わかります。",
+   "<div class=\"line\">わたしは <ruby>日本語<rt>にほんご</rt></ruby> <span class=\"ans\">が</span> わかります。</div>",
    "わかります menandai objek yang dipahami dengan partikel が."
   ],
   "tags": [
@@ -42493,11 +42493,11 @@
   "fields": [
    "Pelajaran 09",
    "Pola 3",
-   "<ruby>英語<rt>えいご</rt></ruby>が ＿＿ わかりません。",
+   "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が ＿＿ わかりません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. ぜんぜん</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. たくさん</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. だいたい</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. すこし</button>",
    "A",
    "ぜんぜん",
-   "<ruby>英語<rt>えいご</rt></ruby>が <span class=\"ans\">ぜんぜん</span> わかりません。",
+   "<div class=\"line\"><ruby>英語<rt>えいご</rt></ruby>が <span class=\"ans\">ぜんぜん</span> わかりません。</div>",
    "ぜんぜん + bentuk negatif = 'sama sekali tidak paham'. たくさん/だいたい/すこし tidak cocok untuk menyatakan 'sama sekali tidak'."
   ],
   "tags": [
@@ -42518,11 +42518,11 @@
   "fields": [
    "Pelajaran 09",
    "Pola 5",
-   "＿＿ <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。……<ruby>時間<rt>じかん</rt></ruby>が ありませんから。",
+   "<div class=\"line\">＿＿ <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"line reply\"><ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. どうして</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. どんな</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. いつ</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. どれ</button>",
    "A",
    "どうして",
-   "<span class=\"ans\">どうして</span> <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。……<ruby>時間<rt>じかん</rt></ruby>が ありませんから。",
+   "<div class=\"line\"><span class=\"ans\">どうして</span> <ruby>朝<rt>あさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんか。</div><div class=\"line reply\"><ruby>時間<rt>じかん</rt></ruby>が ありませんから。</div>",
    "どうして menanyakan alasan; jawabannya diakhiri から."
   ],
   "tags": [
@@ -42543,11 +42543,11 @@
   "fields": [
    "Pelajaran 09",
    "Pola 4",
-   "<ruby>時間<rt>じかん</rt></ruby>が ありません ＿＿、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。",
+   "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません ＿＿、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. から</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. まで</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. より</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. など</button>",
    "A",
    "から",
-   "<ruby>時間<rt>じかん</rt></ruby>が ありません <span class=\"ans\">から</span>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。",
+   "<div class=\"line\"><ruby>時間<rt>じかん</rt></ruby>が ありません <span class=\"ans\">から</span>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みません。</div>",
    "～から、～ menyatakan sebab/alasan: 'karena tidak ada waktu'."
   ],
   "tags": [
@@ -45812,7 +45812,7 @@
    "Latihan Grammar",
    "[Kata Benda] + が あります／います",
    "<div class=\"line\">コンピューター<span class=\"blank\">［ ］</span>あります。</div>",
-   "<div class=\"line\">コンピューター<span class=\"ans\">が</span>あります。</div><div class=\"line\">Ada komputer.</div><div class=\"explain\">あります (benda mati) dan います (makhluk hidup) menyatakan keberadaan; kata bendanya ditandai partikel が.</div>",
+   "<div class=\"line\">コンピューター<span class=\"ans\">が</span>あります。</div><div class=\"line id\">Ada komputer.</div><div class=\"explain\">あります (benda mati) dan います (makhluk hidup) menyatakan keberadaan; kata bendanya ditandai partikel が.</div>",
    "[\"が\"]"
   ],
   "tags": [
@@ -45861,7 +45861,7 @@
    "Latihan Grammar",
    "[Tempat] + に + [Kata Benda] + が あります／います",
    "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby><span class=\"blank\">［ ］</span><ruby>机<rt>つくえ</rt></ruby>が あります。</div>",
-   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby><span class=\"ans\">に</span><ruby>机<rt>つくえ</rt></ruby>が あります。</div><div class=\"line\">Di kamar saya ada meja.</div><div class=\"explain\">Pola Tempat に Kata Benda が あります/います: partikel に menandai tempat keberadaan.</div>",
+   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby><span class=\"ans\">に</span><ruby>机<rt>つくえ</rt></ruby>が あります。</div><div class=\"line id\">Di kamar saya ada meja.</div><div class=\"explain\">Pola Tempat に Kata Benda が あります/います: partikel に menandai tempat keberadaan.</div>",
    "[\"に\"]"
   ],
   "tags": [
@@ -45910,7 +45910,7 @@
    "Latihan Grammar",
    "[Kata Benda] + は + [tempat] + に あります／います",
    "<div class=\"line\"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby><span class=\"blank\">［ ］</span>あります。</div>",
-   "<div class=\"line\"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby><span class=\"ans\">に</span>あります。</div><div class=\"line\">Tokyo Disneyland terletak di prefektur Chiba.</div><div class=\"explain\">Pola Kata Benda は tempat に あります/います menempatkan kata benda yang sudah dikenal sebagai topik di depan.</div>",
+   "<div class=\"line\"><ruby>東京<rt>とうきょう</rt></ruby>ディズニーランドは <ruby>千葉県<rt>ちばけん</rt></ruby><span class=\"ans\">に</span>あります。</div><div class=\"line id\">Tokyo Disneyland terletak di prefektur Chiba.</div><div class=\"explain\">Pola Kata Benda は tempat に あります/います menempatkan kata benda yang sudah dikenal sebagai topik di depan.</div>",
    "[\"に\"]"
   ],
   "tags": [
@@ -45959,7 +45959,7 @@
    "Latihan Grammar",
    "[Kata Benda₁ (benda/orang/tempat)] + の + [Kata Benda₂ (posisi)]",
    "<div class=\"line\"><ruby>机<rt>つくえ</rt></ruby><span class=\"blank\">［ ］</span><ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div>",
-   "<div class=\"line\"><ruby>机<rt>つくえ</rt></ruby><span class=\"ans\">の</span><ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line\">Di atas meja ada foto.</div><div class=\"explain\">Kata Benda₁ の Kata Benda₂ (posisi): の menghubungkan benda dengan posisi (うえ, した, となり, あいだ, dll.).</div>",
+   "<div class=\"line\"><ruby>机<rt>つくえ</rt></ruby><span class=\"ans\">の</span><ruby>上<rt>うえ</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line id\">Di atas meja ada foto.</div><div class=\"explain\">Kata Benda₁ の Kata Benda₂ (posisi): の menghubungkan benda dengan posisi (うえ, した, となり, あいだ, dll.).</div>",
    "[\"の\"]"
   ],
   "tags": [
@@ -46008,7 +46008,7 @@
    "Latihan Grammar",
    "[Kata Benda₁] + や + [Kata Benda₂]",
    "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby><span class=\"blank\">［ ］</span><ruby>写真<rt>しゃしん</rt></ruby>が あります。</div>",
-   "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby><span class=\"ans\">や</span><ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line\">Di dalam kotak ada surat dan foto.</div><div class=\"explain\">や menyebut beberapa hal yang mewakili (masih ada yang lain); など dapat ditambahkan di belakang.</div>",
+   "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby><span class=\"ans\">や</span><ruby>写真<rt>しゃしん</rt></ruby>が あります。</div><div class=\"line id\">Di dalam kotak ada surat dan foto.</div><div class=\"explain\">や menyebut beberapa hal yang mewakili (masih ada yang lain); など dapat ditambahkan di belakang.</div>",
    "[\"や\"]"
   ],
   "tags": [
@@ -46035,7 +46035,7 @@
    "アジアストアですか",
    "<p>Pada bagian awal percakapan di pelajaran ini terdapat percakapan sebagai berikut:</p><p>Dalam percakapan praktek sering kali lawan bicara tidak langsung menjawab terhadap pertanyaan, tetapi menjawab setelah menegaskan inti pertanyaan si pembicara.</p>",
    "",
-   "<div class=\"ex\"><div class=\"jp\">㉑ すみません。アジアストアは どこですか。</div><div class=\"id\">……アジアストアですか。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div><div class=\"id\">Maaf. Di mana Asia Store?</div><div class=\"id\">……Asia Store? (disingkat) Di dalam gedung itu.</div></div>",
+   "<div class=\"ex\"><div class=\"jp\">㉑ すみません。アジアストアは どこですか。</div><div class=\"reply\">アジアストアですか。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div><div class=\"id\">Maaf. Di mana Asia Store?</div><div class=\"id\">Asia Store? (disingkat) Di dalam gedung itu.</div></div>",
    ""
   ],
   "tags": [
@@ -46056,8 +46056,8 @@
    "Pelajaran 10",
    "Latihan Grammar",
    "アジアストアですか",
-   "<div class=\"line\">すみません。アジアストアは どこですか。</div><div class=\"line\">……<span class=\"blank\">［ ］</span>。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div>",
-   "<div class=\"line\">すみません。アジアストアは どこですか。</div><div class=\"line\">……<span class=\"ans\">アジアストアですか</span>。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div><div class=\"line\">Maaf. Di mana Asia Store?</div><div class=\"line\">……Asia Store? (disingkat) Di dalam gedung itu.</div><div class=\"explain\">Dalam percakapan, lawan bicara sering mengulang inti pertanyaan (アジアストアですか) untuk menegaskan sebelum menjawab.</div>",
+   "<div class=\"line\">すみません。アジアストアは どこですか。</div><div class=\"line reply\"><span class=\"blank\">［ ］</span>。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div>",
+   "<div class=\"line\">すみません。アジアストアは どこですか。</div><div class=\"line reply\"><span class=\"ans\">アジアストアですか</span>。(<ruby>中略<rt>ちゅうりゃく</rt></ruby>) あの ビルの <ruby>中<rt>なか</rt></ruby>です。</div><div class=\"line id\">Maaf. Di mana Asia Store?</div><div class=\"line id\">Asia Store? (disingkat) Di dalam gedung itu.</div><div class=\"explain\">Dalam percakapan, lawan bicara sering mengulang inti pertanyaan (アジアストアですか) untuk menegaskan sebelum menjawab.</div>",
    "[\"あじあすとあですか\"]"
   ],
   "tags": [
@@ -46081,11 +46081,11 @@
   "fields": [
    "Pelajaran 10",
    "Pola 2",
-   "<ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさん ＿＿ います。",
+   "<div class=\"line\"><ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさん ＿＿ います。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. が</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. は</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. に</button>",
    "A",
    "が",
-   "<ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさん <span class=\"ans\">が</span> います。",
+   "<div class=\"line\"><ruby>事務所<rt>じむしょ</rt></ruby>に ミラーさん <span class=\"ans\">が</span> います。</div>",
    "Pola Tempat に Kata Benda が います: kata benda yang berada ditandai が."
   ],
   "tags": [
@@ -46106,11 +46106,11 @@
   "fields": [
    "Pelajaran 10",
    "Pola 2",
-   "わたしの <ruby>部屋<rt>へや</rt></ruby> ＿＿ <ruby>机<rt>つくえ</rt></ruby>が あります。",
+   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby> ＿＿ <ruby>机<rt>つくえ</rt></ruby>が あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. に</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. を</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. で</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. へ</button>",
    "A",
    "に",
-   "わたしの <ruby>部屋<rt>へや</rt></ruby> <span class=\"ans\">に</span> <ruby>机<rt>つくえ</rt></ruby>が あります。",
+   "<div class=\"line\">わたしの <ruby>部屋<rt>へや</rt></ruby> <span class=\"ans\">に</span> <ruby>机<rt>つくえ</rt></ruby>が あります。</div>",
    "Partikel に menandai tempat keberadaan pada pola Tempat に Kata Benda が あります."
   ],
   "tags": [
@@ -46131,11 +46131,11 @@
   "fields": [
    "Pelajaran 10",
    "Pola 5",
-   "<ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby> ＿＿ <ruby>写真<rt>しゃしん</rt></ruby>などがあります。",
+   "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby> ＿＿ <ruby>写真<rt>しゃしん</rt></ruby>などがあります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. や</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. の</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. に</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. を</button>",
    "A",
    "や",
-   "<ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby> <span class=\"ans\">や</span> <ruby>写真<rt>しゃしん</rt></ruby>などがあります。",
+   "<div class=\"line\"><ruby>箱<rt>はこ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>に <ruby>手紙<rt>てがみ</rt></ruby> <span class=\"ans\">や</span> <ruby>写真<rt>しゃしん</rt></ruby>などがあります。</div>",
    "や menyebut beberapa hal yang mewakili; など ('dan lain-lain') menegaskan masih ada yang lain."
   ],
   "tags": [
@@ -46156,11 +46156,11 @@
   "fields": [
    "Pelajaran 10",
    "Pola 4",
-   "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby> ＿＿ <ruby>隣<rt>となり</rt></ruby>に あります。",
+   "<div class=\"line\"><ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby> ＿＿ <ruby>隣<rt>となり</rt></ruby>に あります。</div>",
    "<button type=\"button\" class=\"opt\" data-letter=\"A\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">A. の</button><button type=\"button\" class=\"opt\" data-letter=\"B\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">B. に</button><button type=\"button\" class=\"opt\" data-letter=\"C\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">C. を</button><button type=\"button\" class=\"opt\" data-letter=\"D\" onclick=\"window.__jlptPick&&window.__jlptPick(this)\">D. で</button>",
    "A",
    "の",
-   "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby> <span class=\"ans\">の</span> <ruby>隣<rt>となり</rt></ruby>に あります。",
+   "<div class=\"line\"><ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby> <span class=\"ans\">の</span> <ruby>隣<rt>となり</rt></ruby>に あります。</div>",
    "Pola Kata Benda₁ の Kata Benda₂ (posisi): 銀行の 隣 = sebelah bank."
   ],
   "tags": [

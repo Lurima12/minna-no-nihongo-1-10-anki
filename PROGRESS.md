@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Feedback benar dipersingkat jadi '✓ Benar!' (JLPT & Latihan); rebuild 11/11 PASS
+last_change:    Baris balasan '……' dirapikan: dihapus dari tampilan, baris balasan pakai panah →, terjemahan muted; JLPT/Latihan/Pola; 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -84,6 +84,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — CR-7 rebuild: `Pelajaran 01` → Grammar 6, Kosakata 196, Latihan 101 (95 Kotoba + 6 Bunpo), Simulasi JLPT 4; `Pelajaran 07` → Latihan 87; deck rows 52; 1.692 note / 2.449 kartu; `check.py` 11/11 PASS.
 
 - 2026-12-26 — CR-8 rebuild: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan::Bunpo 6, Latihan::Kotoba 95, Simulasi JLPT 4; Latihan parent ada tanpa kartu langsung; deck rows 72; `check.py` 11/11 PASS.
+
+- 2026-12-26 — Reply lines: `clean_example_line` + `format_dialogue_html` di `build.py`; JLPT q/full jadi `<div class="line">` + `.line.reply`; Latihan/Pola memakai pembersih yang sama; CSS `.line.id` muted, `.line.reply::before` panah; `check.py` regex line disesuaikan; 11/11 PASS.
 
 ## Verification log
 

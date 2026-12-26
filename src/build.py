@@ -73,10 +73,16 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .tables td:first-child, .tables th:first-child { border-left:none; }
 .examples { margin:16px auto; max-width:680px; }
 .examples .ex { background:var(--accent-soft); border-radius:14px; padding:10px 18px; margin:12px auto; }
-.examples .jp { font-size:21px; line-height:2.05; }
+.examples .jp, .examples .reply { font-size:21px; line-height:2.05; }
+.examples .reply { margin-top:6px; }
+.examples .reply::before { content:"→ "; color:var(--accent); font-weight:700; }
 .examples .id { font-size:15.5px; color:var(--muted); margin-top:2px; }
 .sentence { font-size:27px; line-height:2.25; }
-.sentence .line { margin:2px 0; }
+.sentence .line, .prompt-block .line, .answer-block .line { margin:2px 0; }
+.prompt-block .line, .answer-block .line { font-size:24px; line-height:2.15; }
+.line.id { font-size:16px !important; color:var(--muted); margin-top:-4px; line-height:1.65 !important; }
+.line.reply { margin-top:10px; }
+.line.reply::before { content:"→ "; color:var(--accent); font-weight:700; }
 .blank { display:inline-block; min-width:2.6em; padding:0 .5em; border-radius:9px; border:1.5px dashed var(--accent); background:var(--accent-soft); color:var(--accent); font-weight:700; line-height:1.5; }
 .ans { font-weight:700; color:var(--accent); background:var(--accent-soft); border-radius:7px; padding:0 .28em; }
 .explain { display:inline-block; max-width:640px; margin:16px auto 0; font-size:16.5px; line-height:1.75; color:var(--ink); background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:12px; padding:10px 18px; text-align:center; }
@@ -348,6 +354,39 @@ MODELS = {"kosakata": (MODEL_VOCAB, VOCAB_FIELDS), "kosakata1": (MODEL_VOCAB1, V
           "jlpt": (MODEL_JLPT, JLPT_FIELDS), "latihan": (MODEL_LATIHAN, LATIHAN_FIELDS)}
 
 
+
+_JP_CHAR_RE = re.compile(r"[\u3041-\u30ff\u4e00-\u9fff]")
+
+
+def clean_example_line(raw):
+    """Return (clean_text, cls) for an example line. A leading '……' is the book's
+    reply marker: drop it and mark the line as a reply (arrow via CSS). Lines
+    without Japanese characters are Indonesian translations (class id)."""
+    raw = raw.strip()
+    is_reply = raw.startswith("……")
+    c = raw[2:].strip() if is_reply else raw
+    has_jp = _JP_CHAR_RE.search(c) is not None
+    cls = "line"
+    if is_reply and has_jp:
+        cls += " reply"
+    if not has_jp:
+        cls += " id"
+    return c, cls
+
+
+def format_dialogue_html(md_text, ans_span=None):
+    """Split 'Q……A' into <div class="line">Q</div><div class="line reply">A</div>."""
+    parts = [p.strip() for p in md_text.split("……") if p.strip()]
+    out = []
+    for k, p in enumerate(parts):
+        html = to_ruby_html(p)
+        if ans_span is not None:
+            html = html.replace("＿＿", ans_span)
+        cls = "line reply" if k > 0 else "line"
+        out.append(f'<div class="{cls}">{html}</div>')
+    return "".join(out)
+
+
 def render_lines_html(lines):
     return "".join(f'<div class="line">{to_ruby_html(l)}</div>' for l in lines)
 
@@ -389,37 +428,47 @@ def render_examples_html(g, limit=2):
     out = []
     for ex in g["examples"][:limit]:
         jp = f'<div class="jp">{to_ruby_html(ex["no"])} {to_ruby_html(ex["jp_md"])}</div>'
-        rest = "".join(f'<div class="id">{to_ruby_html(l)}</div>' for l in ex["rest"])
-        out.append(f'<div class="ex">{jp}{rest}</div>')
+        bits = []
+        for l in ex["rest"]:
+            c, cls = clean_example_line(l)
+            if cls.endswith("id"):
+                bits.append(f'<div class="id">{to_ruby_html(c)}</div>')
+            elif "reply" in cls:
+                bits.append(f'<div class="reply">{to_ruby_html(c)}</div>')
+            else:
+                bits.append(f'<div class="jp">{to_ruby_html(c)}</div>')
+        out.append(f'<div class="ex">{jp}{"".join(bits)}</div>')
     return "".join(out)
 
 
 def build_cloze_fields(lesson, g, spec):
     ex = g["examples"][spec["ex"]]
-    lines = example_lines(ex)
+    raw_lines = example_lines(ex)
+    cleaned = [clean_example_line(l) for l in raw_lines]
     blank = spec["blank"]
     hit = None
-    for idx, l in enumerate(lines):
-        pos = l.find(blank)
+    for idx, (text, cls) in enumerate(cleaned):
+        pos = text.find(blank)
         if pos >= 0:
             hit = (idx, pos)
             break
     if hit is None:
-        raise ValueError(f"L{lesson} §{g['num']}: blank {blank!r} not found in example {spec['ex']}: {lines}")
+        raise ValueError(f"L{lesson} §{g['num']}: blank {blank!r} not found in example {spec['ex']}: {raw_lines}")
     idx, pos = hit
-    before_raw, after_raw = lines[idx][:pos], lines[idx][pos + len(blank):]
+    text, cls = cleaned[idx]
+    before_raw, after_raw = text[:pos], text[pos + len(blank):]
     blank_span = '<span class="blank">［ ］</span>'
     ans_span = f'<span class="ans">{to_ruby_html(blank)}</span>'
 
     def line_variant(i, span):
+        text_i, cls_i = cleaned[i]
         if i == idx:
-            return f'<div class="line">{to_ruby_html(before_raw)}{span}{to_ruby_html(after_raw)}</div>'
-        return f'<div class="line">{to_ruby_html(lines[i])}</div>'
+            return f'<div class="{cls_i}">{to_ruby_html(before_raw)}{span}{to_ruby_html(after_raw)}</div>'
+        return f'<div class="{cls_i}">{to_ruby_html(text_i)}</div>'
 
     front = "".join(line_variant(i, blank_span) for i in range(0, idx + 1))
-    back = "".join(line_variant(i, ans_span) for i in range(len(lines)))
+    back = "".join(line_variant(i, ans_span) for i in range(len(cleaned)))
     return front, back
-
 
 
 def mask_answer_text(text, acc):
@@ -437,7 +486,6 @@ def mask_answer_text(text, acc):
         pat = re.compile(r"\s*".join(re.escape(ch) for ch in form))
         out = pat.sub("…", out)
     return out
-
 
 
 def _split_top(text, sep):
@@ -604,8 +652,9 @@ def main():
                 f'<button type="button" class="opt" data-letter="{letters[j]}" onclick="window.__jlptPick&&window.__jlptPick(this)">{letters[j]}. {to_ruby_html(o)}</button>'
                 for j, o in enumerate(it["opts"]))
             ans_text = to_ruby_html(it["opts"][it["ans"]])
-            full = to_ruby_html(it["q"]).replace("＿＿", f'<span class="ans">{ans_text}</span>')
-            fields = [f"Pelajaran {n:02d}", f"Pola {it['ref']}", to_ruby_html(it["q"]), opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
+            q_html = format_dialogue_html(it["q"])
+            full = format_dialogue_html(it["q"], f'<span class="ans">{ans_text}</span>')
+            fields = [f"Pelajaran {n:02d}", f"Pola {it['ref']}", q_html, opts_html, letters[it["ans"]], ans_text, full, it["exp"]]
             notes.append({
                 "guid": guid_for(f"jlpt-L{n:02d}-{k}"), "model": "jlpt", "fields": fields,
                 "tags": [f"pelajaran-{n:02d}", "jlpt", "derived"],
