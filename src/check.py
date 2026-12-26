@@ -136,7 +136,7 @@ def main():
         names = sorted(v["name"] for v in decks.values())
         expected = ([manifest["root_deck"]] + [f"{manifest['root_deck']}::Pelajaran {n:02d}" for n in range(1, 11)]
                     + [f"{manifest['root_deck']}::Pelajaran {n:02d}::{sub}" for n in range(1, 11)
-                       for sub in ("Grammar", "Kosakata", "Latihan", "Simulasi JLPT")])
+                       for sub in ("Grammar", "Kosakata", "Latihan", "Latihan::Bunpo", "Latihan::Kotoba", "Simulasi JLPT")])
         missing = [e for e in expected if e not in names]
         guids = [g for (g,) in cur.execute("select guid from notes").fetchall()]
         # per-note field count matches model
@@ -274,7 +274,8 @@ def main():
         want_tag = "latihan-kotoba" if x["kind"] == "latihan_kosakata" else "latihan-bunpo"
         if want_tag not in x["tags"]:
             lat_bad.append(f"{x['key']}: missing {want_tag} tag")
-        if x["deck"] != f"{manifest['root_deck']}::Pelajaran {x['lesson']:02d}::Latihan":
+        want_deck = f"{manifest['root_deck']}::Pelajaran {x['lesson']:02d}::Latihan::" + ("Kotoba" if x["kind"] == "latihan_kosakata" else "Bunpo")
+        if x["deck"] != want_deck:
             lat_bad.append(f"{x['key']}: wrong deck {x['deck']}")
     expected_latg = {f"latihan-grammar-L{n:02d}-{g['num']}" for n in range(1, 11) for g in lessons[n]["grammar"] if g["examples"]}
     latg_keys = {x["key"] for x in lat_g}

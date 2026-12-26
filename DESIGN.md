@@ -36,7 +36,9 @@ Minna no Nihongo I (1–10)
 └── Pelajaran 01 … Pelajaran 10
     ├── Grammar            (Pola: teori/penjelasan tata bahasa)
     ├── Kosakata           (vocab, expressions, reference tables)
-    ├── Latihan            (type-in gabungan: Bunpo isi rumpang + Kotoba arti → kata Jepang)
+    ├── Latihan            (parent; klik = campur Bunpo + Kotoba)
+    │   ├── Bunpo          (type-in: isi rumpang ［ ］)
+    │   └── Kotoba         (type-in: arti → kata Jepang)
     └── Simulasi JLPT      (clickable multiple-choice)
 ```
 
@@ -81,18 +83,19 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 ## Build result (2026-12-26)
 
 - **1.692 note → 2.449 kartu**: Kosakata 779 (757 dua arah = 1.514 kartu; 22 satu arah = 22 kartu), Grammar Pola 66, Simulasi JLPT 40, Latihan Kosakata 746, Latihan Grammar 61.
-- **Deck (CR-7, menggantikan CR-5):** 1 root + 10 Pelajaran + 10 × 4 subdeck (`Grammar`, `Kosakata`, `Latihan`, `Simulasi JLPT`) = 51 deck (+ Anki Default = 52 baris di DB). CSV 55 file. Di dalam `Latihan` per pelajaran: note Bunpo (tag `latihan-bunpo`, chip `Latihan Bunpo`) dan Kotoba (tag `latihan-kotoba`, chip `Latihan Kotoba`) tercampur; filter via tag bila ingin fokus salah satu.
+- **Deck (CR-8, menggantikan CR-7):** 1 root + 10 Pelajaran + per pelajaran 6 baris (`Grammar`, `Kosakata`, `Latihan`, `Latihan::Bunpo`, `Latihan::Kotoba`, `Simulasi JLPT`) = 71 deck (+ Anki Default = 72 baris di DB). CSV 55 file. `Latihan` adalah parent tanpa kartu langsung; `Latihan::Bunpo` = note `latihan_grammar` (tag `latihan-bunpo`, chip `Latihan Bunpo`); `Latihan::Kotoba` = note `latihan_kosakata` (tag `latihan-kotoba`, chip `Latihan Kotoba`).
 - **CR-1:** 5 bagian tanpa contoh bernomor (L2 §7, L3 §1, L3 §5, L6 §2, L8 §1) tidak punya Latihan Grammar; hanya Pola.
 - **CR-2:** Simulasi JLPT tetap subdeck sendiri per pelajaran.
 - **CR-3 (2026-12-26):** klarifikasi user — deck Grammar hanya penjelasan/teori; kartu isian (rumpang) dipindah seluruhnya ke Latihan Grammar sebagai type-in; tipe `Grammar — Rumpang` dihapus dari deck Grammar.
 - **CR-4:** opsi JLPT bisa diklik; mode terang/gelap; warna aksen per kategori; furigana lebih kecil + berjarak; kurung siku peran di Grammar; deck Latihan type-in.
 - **CR-6 (2026-12-26):** mekanisme furigana: default tidak tampil; klik kanji → furigana muncul (toggle). Diterapkan ke semua template (semua deck) lewat `FURIGANA_JS` di `build.py`.
-- **CR-7 (2026-12-26):** klarifikasi user — Latihan Bunpo + Kotoba digabung menjadi SATU subdeck `Latihan` per pelajaran (bukan global, bukan dua subdeck terpisah). Tag `latihan-bunpo`/`latihan-kotoba` dipertahankan untuk filtered deck; chip menandai jenisnya.
+- **CR-8 (2026-12-26):** user memilih kompromi — parent `Latihan` dengan dua subdeck anak `Bunpo` & `Kotoba` per pelajaran (klik `Latihan` = campur, klik anak = fokus).
+- **CR-7 (2026-12-26):** (digantikan CR-8) klarifikasi user — Latihan Bunpo + Kotoba digabung menjadi SATU subdeck `Latihan` per pelajaran (bukan global, bukan dua subdeck terpisah). Tag `latihan-bunpo`/`latihan-kotoba` dipertahankan untuk filtered deck; chip menandai jenisnya.
 - **CR-5 (2026-12-26):** (digantikan CR-7) Latihan masuk ke tiap deck pelajaran: `Pelajaran XX::Latihan (Bunpo)` (61 type-in grammar) dan `Pelajaran XX::Latihan (Kotoba)` (746 type-in kosakata); cabang `Latihan` di root dihapus. Nama pelajaran tetap `Pelajaran 01 … 10` (zero-padded) agar urutan rapi.
 
 ## Acceptance checklist
 
-- [x] R1 deck tree as above: each `Pelajaran XX` has Grammar, Kosakata, Latihan, Simulasi JLPT
+- [x] R1 deck tree as above: each `Pelajaran XX` has Grammar, Kosakata, Latihan::{Bunpo, Kotoba}, Simulasi JLPT
 - [x] R2 two-way vocab with ID + EN; 22 one-way notes for shared clues
 - [x] R3 coverage 779/779 parsed rows
 - [x] R4 expressions present (tag `ungkapan`)

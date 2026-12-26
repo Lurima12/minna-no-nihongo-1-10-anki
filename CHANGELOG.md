@@ -12,6 +12,10 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (CR-8: parent Latihan + subdeck Bunpo/Kotoba)
+- Per pelajaran: `Latihan` menjadi parent tanpa kartu langsung; anaknya `Latihan::Bunpo` (61 type-in grammar) dan `Latihan::Kotoba` (746 type-in kosakata). Klik `Latihan` = campur keduanya; klik anak = fokus.
+- Deck rows 52 → 72 (71 + Default). Jumlah tetap 1.692 note / 2.449 kartu / 55 CSV; checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (CR-7: Latihan digabung per pelajaran)
 - Latihan Bunpo + Kotoba digabung menjadi satu subdeck `Pelajaran XX::Latihan`; subdeck `Latihan (Bunpo)` dan `Latihan (Kotoba)` dihapus.
 - Chip membedakan jenis: `Latihan Bunpo` / `Latihan Kotoba`; tag `latihan-bunpo` / `latihan-kotoba` tetap ada untuk filtered deck.

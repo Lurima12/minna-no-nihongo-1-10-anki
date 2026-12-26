@@ -107,3 +107,8 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 - `Pelajaran XX::Latihan` sekarang menampung DUA jenis note: `latihan_kosakata` (chip `Latihan Kotoba`, tag `latihan-kotoba`) dan `latihan_grammar` (chip `Latihan Bunpo`, tag `latihan-bunpo`). Subdeck `Latihan (Bunpo)`/`Latihan (Kotoba)` dihapus.
 - Per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck). Total 51 deck (+Default = 52 baris).
 - Filter untuk fokus: cari tag `latihan-bunpo` atau `latihan-kotoba` di Browse → Custom Study / filtered deck.
+
+## Latihan tree (CR-8, final)
+
+- Per pelajaran: `Pelajaran XX::Latihan` (parent, 0 kartu langsung) dengan anak `::Latihan::Bunpo` (latihan_grammar, 61 total) dan `::Latihan::Kotoba` (latihan_kosakata, 746 total). Klik parent = queue campuran kedua anak; klik anak = fokus.
+- Deck rows: 1 root + 10 pelajaran + 10×6 = 71 (+ Default = 72 di DB). `check.py` C7 expected list & C11 deck check updated.
