@@ -152,7 +152,7 @@ def main():
         css_ok = all(all(k in m["css"] for k in (".nightMode", ".cat-kosakata", ".cat-grammar", ".cat-jlpt", ".cat-latihan", "ruby rt", ".furi-hidden", ".show-rt", ".mn-dark", "@media (max-width: 560px)")) for m in models.values())
         furi_ok = all("__minnaFuriClick" in t["qfmt"] and "__minnaFuriClick" in t["afmt"] and "mn-dark" in t["qfmt"] and "mn-dark" in t["afmt"] for m in models.values() for t in m["tmpls"])
         lat_model = [m for m in models.values() if m["name"] == "Minna Latihan (Type-in)"]
-        lat_js_ok = bool(lat_model) and all("minnaNormalize" in t["qfmt"] and "typein" in t["qfmt"] for t in lat_model[0]["tmpls"])
+        lat_js_ok = bool(lat_model) and all("minnaNormalize" in t["qfmt"] and "{{type:Typed}}" in t["qfmt"] and "typeans" in t["qfmt"] and 'id="typein"' not in t["qfmt"] for t in lat_model[0]["tmpls"])
         lat_pure = bool(lat_model) and all("{{Meta}}" not in t["qfmt"] and "{{Meta}}" in t["afmt"] for t in lat_model[0]["tmpls"])
         jlpt_model = [m for m in models.values() if m["name"] == "Minna JLPT Simulasi"]
         jlpt_js_ok = bool(jlpt_model) and all("__jlptPick" in t["qfmt"] for t in jlpt_model[0]["tmpls"])

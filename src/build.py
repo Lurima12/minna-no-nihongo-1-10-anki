@@ -98,8 +98,9 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .feedback.ok { color:var(--ok); }
 .feedback.no { color:var(--bad); }
 .typebox { display:flex; flex-direction:column; align-items:center; gap:10px; max-width:480px; margin:18px auto 0; }
-.typebox input#typein { width:100%; font:inherit; font-size:24px; text-align:center; padding:9px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
-.typebox input#typein:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
+.typefield { width:100%; }
+input#typeans { display:block; width:100%; font:inherit; font-size:24px; text-align:center; padding:9px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
+input#typeans:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
 .typebox button { width:100%; font:inherit; font-size:17px; font-weight:700; padding:9px 18px; color:#fff; background:var(--accent); border:none; border-radius:12px; cursor:pointer; }
 .typebox button:hover { filter:brightness(1.06); }
 .typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
@@ -138,7 +139,7 @@ html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs
   .note { font-size:14.5px; padding:7px 12px; }
   .tables table { font-size:15px; }
   .tables th, .tables td { padding:5px 8px; }
-  .typebox input#typein { font-size:21px; padding:8px 10px; }
+  input#typeans { font-size:21px !important; padding:8px 10px; }
   .typebox button { font-size:15.5px; padding:8px 14px; }
   .typehint { font-size:12.5px; }
   .feedback { font-size:15.5px; }
@@ -345,40 +346,23 @@ JLPT_A = ('<div class="mn cat-jlpt">\n' + JLPT_FRONT_INNER +
 MODEL_JLPT = genanki.Model(did("model:jlpt-simulasi"), "Minna JLPT Simulasi", fields=[{'name': f} for f in JLPT_FIELDS], templates=[
     {"name": "Simulasi JLPT", "qfmt": furi(JLPT_Q), "afmt": furi(JLPT_A)}], css=CSS)
 
-LATIHAN_FIELDS = ["Lesson", "Kind", "Meta", "Front", "Back", "Accepted"]
+LATIHAN_FIELDS = ["Lesson", "Kind", "Meta", "Front", "Back", "Accepted", "Typed"]
 LATIHAN_JS_SETUP = """
 (function(){
   var acc = [];
   try { acc = JSON.parse(document.getElementById('accepted').textContent || '[]'); } catch (e) { acc = []; }
+  var input = document.getElementById('typeans');
   window.__typeCheck = function(){
-    var inp = document.getElementById('typein');
     var fb = document.getElementById('feedback');
-    if (!inp || !fb) return;
-    var val = minnaNormalize(inp.value);
+    if (!input || !fb) return;
+    var val = minnaNormalize(input.value);
     if (!val) { fb.textContent = 'Ketik dulu jawabanmu.'; fb.className = 'feedback no'; return; }
     for (var i = 0; i < acc.length; i++) {
-      if (acc[i] === val) { fb.textContent = '\\u2713 Benar!'; fb.className = 'feedback ok'; return; }
+      if (acc[i] === val) { fb.textContent = '\u2713 Benar!'; fb.className = 'feedback ok'; return; }
     }
-    fb.textContent = '\\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
+    fb.textContent = '\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
   };
-  var input = document.getElementById('typein');
-  function openTypeKeyboard(e) {
-    if (!input) return;
-    if (e && e.type === 'touchend' && e.cancelable) e.preventDefault();
-    try {
-      if (document.activeElement === input && e && e.type === 'touchend') {
-        input.blur();
-        setTimeout(function () { try { input.focus(); } catch (err) {} }, 30);
-      } else {
-        input.focus();
-      }
-    } catch (err) {}
-  }
   if (input) {
-    var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
-    if (!isTouch) { input.focus(); }
-    input.addEventListener('click', openTypeKeyboard);
-    input.addEventListener('touchend', openTypeKeyboard, { passive: false });
     input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.__typeCheck(); } });
   }
   var btn = document.getElementById('checkBtn');
@@ -388,7 +372,7 @@ LATIHAN_JS_SETUP = """
 LATIHAN_FRONT_INNER = """<div class="chip">{{Lesson}} · {{Kind}}</div>
 <div class="prompt-block">{{Front}}</div>
 <div class="typebox">
-<input id="typein" type="text" inputmode="text" enterkeyhint="done" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban…">
+<div class="typefield">{{type:Typed}}</div>
 <button type="button" id="checkBtn">Periksa</button>
 </div>
 <div id="feedback" class="feedback"></div>
@@ -650,7 +634,7 @@ def main():
                         lat_back += f'<div class="note">{v["note"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-vocab-{v['id']}"), "model": "latihan",
-                        "fields": [f"Pelajaran {n:02d}", "Latihan Kotoba", "", lat_front, lat_back, json.dumps([acc], ensure_ascii=False)],
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Kotoba", "", lat_front, lat_back, json.dumps([acc], ensure_ascii=False), acc],
                         "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-kotoba", "derived-en"],
                         "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan::Kotoba", "kind": "latihan_kosakata", "lesson": n,
                         "key": f"latihan-vocab-{v['id']}", "cards": 1, "accepted": [acc],
@@ -686,7 +670,7 @@ def main():
                     lat_back = back + f'<div class="explain">{spec["exp"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
-                        "fields": [f"Pelajaran {n:02d}", "Latihan Grammar", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False)],
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Bunpo", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False), acc_list[0]],
                         "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-bunpo", "grammar"],
                         "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan::Bunpo", "kind": "latihan_grammar", "lesson": n,
                         "key": f"latihan-grammar-L{n:02d}-{sec}", "cards": 1, "accepted": acc_list,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:32:33+00:00",
+ "generated_at": "2026-12-26T07:41:10+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -81,6 +81,6 @@
    "latihan_grammar": 61,
    "jlpt": 40
   },
-  "apkg_bytes": 1315034
+  "apkg_bytes": 1323226
  }
 }

@@ -68,6 +68,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - `src/content_en.py` — English gloss (urutan = `data/lessons-XX.json` → `vocab`).
 - `src/content_cloze.py` — definisi blank untuk Latihan Grammar.
 - `src/content_jlpt.py` — bank soal Simulasi JLPT (kanji berfurigana).
+- Kartu Latihan type-in memakai field native Anki `{{type:Typed}}` (`#typeans`) agar keyboard HP (AnkiDroid/AnkiMobile) muncul otomatis; pemeriksaan hiragana/katakana/romaji tetap oleh `src/typein.js`.
 - `src/typein.js` — normalisasi jawaban type-in (hiragana/katakana/romaji → hiragana) yang disematkan ke kartu Latihan.
 - `src/parse_md.py` — parser tabel & grammar + konversi furigana ke ruby.
 - `src/build.py` — perakit note, CSV, `.apkg` (genanki), CSS/tema, kurung siku placeholder, opsi JLPT klik-able.

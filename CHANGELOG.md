@@ -12,6 +12,12 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Fixed — 2026-12-26 (AnkiDroid type-in keyboard, native typeans)
+- Setelah membandingkan dengan deck WaniKani (yang keyboard-nya muncul di AnkiDroid): input kustom `<input id="typein">` diganti dengan field type-in native Anki `{{type:Typed}}` (`<input id="typeans">`) di depan kartu Latihan. AnkiDroid hanya membuka keyboard untuk type-in native ini.
+- Field baru `Typed` (= jawaban kana kanonik) di model `Minna Latihan (Type-in)`; tidak ditampilkan di belakang (tanpa diff native). Pemeriksaan jawaban tetap milik kita: JS membaca `#typeans`, normalisasi hiragana/katakana/romaji (`minnaNormalize`), tombol Periksa/Enter → feedback `✓ Benar!` / `✗ Belum tepat, coba lagi.`.
+- CSS: `input#typeans` distyling seperti kotak input sebelumnya (centered, panel, focus ring); `.typefield` wrapper. Check C7 kini memverifikasi `{{type:Typed}}` + `typeans` ada dan tidak ada `id="typein"`.
+- Rebuild + checks 11/11 PASS; tetap 1.692 note / 2.449 kartu (55 CSV; kolom Latihan +1 `Typed`).
+
 ### Fixed — 2026-12-26 (AnkiDroid type-in keyboard)
 - Latihan type-in: di perangkat sentuh, input tidak lagi di-autofocus saat kartu dibuka (menghindari kondisi sudah-fokus tapi keyboard IME tidak muncul di AnkiDroid); ditambahkan handler `click` & `touchend` (preventDefault, fokus di dalam gesture; blur+refocus 30ms bila sudah fokus) + atribut `inputmode="text"` & `enterkeyhint="done"`. Desktop tetap autofocus.
 
