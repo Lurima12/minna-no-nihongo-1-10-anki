@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Judul pola diberi tanda '+' antar komponen ([Kata Benda (waktu)] + に + [Kata Kerja]); semua kartu Pola & Meta Latihan (Bunpo); 11/11 PASS
+last_change:    CR-7 — Latihan Bunpo + Kotoba digabung jadi satu subdeck Pelajaran XX::Latihan (chip Latihan Bunpo/Kotoba, tag tetap); deck rows 52; 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -44,6 +44,7 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tanpa contoh = CR-1 (hanya Pola). `Latihan Kosakata` = 746 dari 757 note dua arah (bacaan kana bersih; 11 dilewati karena kanonik mengandung Latin/angka). `1 arah` = 20 marga + `たまご` + `毎日屋`.
 
 - 2026-12-26 — **CR-6:** furigana default tidak tampil; klik kanji (`<ruby>`) = toggle `.show-rt`. `.mn.furi-hidden` ditambahkan oleh JS di setiap render; tanpa JS furigana tetap tampil. Tidak mengubah jumlah note/kartu.
+- 2026-12-26 — **CR-7:** klarifikasi user — satu deck `Latihan` per pelajaran menggabungkan Bunpo (61) + Kotoba (746); chip `Latihan Bunpo`/`Latihan Kotoba`; tag `latihan-bunpo`/`latihan-kotoba` tetap. Struktur per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck); 51 deck (+Default=52).
 - 2026-12-26 — **CR-5:** struktur akhir per pelajaran: `Pelajaran XX` → `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`; cabang `Latihan` root dihapus. 61 deck (+Default = 62 baris); note/kartu tetap 1.692/2.449.
 
 ## Key decisions
@@ -78,6 +79,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — Separator aturan Pola: `render_rule_html` menyisipkan `<hr class="rule-sep">` sebelum sub-poin bernomor berikutnya; CSS garis pendek centered warna aksen; 10 kartu Pola ber-separator; check 11/11 PASS.
 
 - 2026-12-26 — Judul pola `+`: `plus_pattern_md` di `build.py` dipakai di `bracket_title` (Pola qfmt/afmt + Latihan Grammar Meta); contoh L4-3 → `[Kata Benda (waktu)] + に + [Kata Kerja]`; rebuild + check 11/11 PASS.
+
+- 2026-12-26 — CR-7 rebuild: `Pelajaran 01` → Grammar 6, Kosakata 196, Latihan 101 (95 Kotoba + 6 Bunpo), Simulasi JLPT 4; `Pelajaran 07` → Latihan 87; deck rows 52; 1.692 note / 2.449 kartu; `check.py` 11/11 PASS.
 
 ## Verification log
 

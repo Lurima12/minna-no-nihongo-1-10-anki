@@ -545,9 +545,9 @@ def main():
                         lat_back += f'<div class="note">{v["note"]}</div>'
                     notes.append({
                         "guid": guid_for(f"latihan-vocab-{v['id']}"), "model": "latihan",
-                        "fields": [f"Pelajaran {n:02d}", "Latihan Kosakata", "", lat_front, lat_back, json.dumps([acc], ensure_ascii=False)],
+                        "fields": [f"Pelajaran {n:02d}", "Latihan Kotoba", "", lat_front, lat_back, json.dumps([acc], ensure_ascii=False)],
                         "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-kotoba", "derived-en"],
-                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan (Kotoba)", "kind": "latihan_kosakata", "lesson": n,
+                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan", "kind": "latihan_kosakata", "lesson": n,
                         "key": f"latihan-vocab-{v['id']}", "cards": 1, "accepted": [acc],
                     })
 
@@ -583,7 +583,7 @@ def main():
                         "guid": guid_for(f"latihan-grammar-L{n:02d}-{sec}"), "model": "latihan",
                         "fields": [f"Pelajaran {n:02d}", "Latihan Grammar", t_html, front, lat_back, json.dumps(acc_list, ensure_ascii=False)],
                         "tags": [f"pelajaran-{n:02d}", "latihan", "latihan-bunpo", "grammar"],
-                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan (Bunpo)", "kind": "latihan_grammar", "lesson": n,
+                        "deck": f"{ROOT_DECK_NAME}::Pelajaran {n:02d}::Latihan", "kind": "latihan_grammar", "lesson": n,
                         "key": f"latihan-grammar-L{n:02d}-{sec}", "cards": 1, "accepted": acc_list,
                     })
             elif (n, sec) not in NO_CLOZE_SECTIONS:
@@ -656,13 +656,12 @@ def main():
     all_decks = [root_deck]
     for n in range(1, 11):
         pel = f"{ROOT_DECK_NAME}::Pelajaran {n:02d}"
-        d_pel = genanki.Deck(did(pel), pel, description=f"Pelajaran {n:02d} — Kosakata, Grammar, Latihan (Bunpo), Latihan (Kotoba), Simulasi JLPT.")
+        d_pel = genanki.Deck(did(pel), pel, description=f"Pelajaran {n:02d} — Kosakata, Grammar, Latihan, Simulasi JLPT.")
         all_decks.append(d_pel)
         deck_objs[pel] = d_pel
         for sub, desc in (("Kosakata", f"Pelajaran {n:02d} — Kosakata & ungkapan & tabel referensi (dua arah, JP↔ID, + English)."),
-                          ("Grammar", f"Pelajaran {n:02d} — penjelasan/teori pola tata bahasa (Pola); kartu isian ada di Latihan (Bunpo)."),
-                          ("Latihan (Bunpo)", f"Pelajaran {n:02d} — latihan type-in grammar: isi bagian rumpang ［ ］; jawaban hiragana/katakana/romaji."),
-                          ("Latihan (Kotoba)", f"Pelajaran {n:02d} — latihan type-in kosakata: arti → ketik kata Jepang; jawaban hiragana/katakana/romaji."),
+                          ("Grammar", f"Pelajaran {n:02d} — penjelasan/teori pola tata bahasa (Pola); kartu isian ada di Latihan."),
+                          ("Latihan", f"Pelajaran {n:02d} — latihan type-in: Bunpo (isi rumpang ［ ］, tag latihan-bunpo) + Kotoba (arti → kata Jepang, tag latihan-kotoba); jawaban hiragana/katakana/romaji."),
                           ("Simulasi JLPT", f"Pelajaran {n:02d} — soal pilihan ganda gaya JLPT N5; opsi A–D bisa diklik (turunan, bukan soal asli).")):
             name = f"{pel}::{sub}"
             deck_objs[name] = genanki.Deck(did(name), name, description=desc)

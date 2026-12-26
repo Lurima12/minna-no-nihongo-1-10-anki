@@ -101,3 +101,9 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 - `FURIGANA_JS` (in `build.py`) is appended inside every template (qfmt & afmt, all models) via `furi(html)`: it adds `furi-hidden` to each `.mn`, and binds one guarded document click handler (`window.__minnaFuriClick`) that walks up from `e.target` to the nearest `<ruby>` and toggles `show-rt`.
 - CSS: `.mn.furi-hidden ruby { cursor:pointer }`, `.mn.furi-hidden ruby rt { visibility:hidden; opacity:0 }`, `.mn.furi-hidden ruby.show-rt rt { visibility:visible; opacity:1 }` (rt keeps layout space so no jump). Without JS, `rt` is visible.
 - State resets when the card side changes (Anki re-renders templates).
+
+## Latihan merge (CR-7)
+
+- `Pelajaran XX::Latihan` sekarang menampung DUA jenis note: `latihan_kosakata` (chip `Latihan Kotoba`, tag `latihan-kotoba`) dan `latihan_grammar` (chip `Latihan Bunpo`, tag `latihan-bunpo`). Subdeck `Latihan (Bunpo)`/`Latihan (Kotoba)` dihapus.
+- Per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck). Total 51 deck (+Default = 52 baris).
+- Filter untuk fokus: cari tag `latihan-bunpo` atau `latihan-kotoba` di Browse → Custom Study / filtered deck.

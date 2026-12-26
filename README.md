@@ -16,7 +16,7 @@ Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **S
 1. Buka Anki → **File → Import…** → pilih `export/minna-1-10.apkg`.
 2. Biarkan opsi bawaan; klik **Import**.
 3. Impor ulang file yang sama memperbarui catatan lama (GUID stabil), bukan menggandakan. Jika sebelumnya sudah impor versi lama, hapus deck lama dulu agar tipe kartu & CSS ikut terbarui.
-4. Untuk Latihan type-in: ketik jawaban (hiragana / katakana / romaji) → klik **Periksa** atau Enter → tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan. Untuk Simulasi JLPT: opsi A–D bisa diklik langsung.
+4. Untuk Latihan type-in (satu deck per pelajaran berisi Bunpo + Kotoba): ketik jawaban (hiragana / katakana / romaji) → klik **Periksa** atau Enter → tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan. Untuk Simulasi JLPT: opsi A–D bisa diklik langsung.
 
 ## Struktur & isi deck
 
@@ -25,8 +25,7 @@ Minna no Nihongo I (1–10)
 └── Pelajaran 01 … Pelajaran 10
     ├── Grammar            → penjelasan/teori pola tata bahasa saja (Pola)
     ├── Kosakata           → menghafal daftar kosakata (dua arah JP↔ID + English)
-    ├── Latihan (Bunpo)    → type-in grammar: isi rumpang ［ ］
-    ├── Latihan (Kotoba)   → type-in kosakata: arti → ketik kata Jepang
+    ├── Latihan            → type-in gabungan: Bunpo (isi rumpang ［ ］) + Kotoba (arti → kata Jepang)
     └── Simulasi JLPT      → pilihan ganda standar JLPT (opsi A–D bisa diklik)
 ```
 
@@ -36,8 +35,8 @@ Minna no Nihongo I (1–10)
 | Kosakata satu arah | 22 | 22 | 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) — hanya JP→ID |
 | Grammar — Pola | 66 | 66 | Subdeck `Pelajaran XX::Grammar`; 1 per bagian `IV. Keterangan Tata Bahasa`; label peran ditulis dalam kurung siku: `[Kata Benda₁] は [Kata Benda₂] です` |
 | Simulasi JLPT | 40 | 40 | 4 soal/pelajaran; semua opsi bisa diklik (hijau = benar, merah = salah); kanji berfurigana; turunan, bukan soal asli |
-| Latihan (Kotoba) — type-in | 746 | 746 | Subdeck `Pelajaran XX::Latihan (Kotoba)`; arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
-| Latihan (Bunpo) — type-in | 61 | 61 | Subdeck `Pelajaran XX::Latihan (Bunpo)`; kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
+| Latihan — Kotoba (type-in) | 746 | 746 | Di dalam subdeck `Pelajaran XX::Latihan` (tag `latihan-kotoba`, chip `Latihan Kotoba`); arti (ID + EN) → ketik kata Jepang; jawaban hiragana, katakana, atau romaji |
+| Latihan — Bunpo (type-in) | 61 | 61 | Di dalam subdeck `Pelajaran XX::Latihan` (tag `latihan-bunpo`, chip `Latihan Bunpo`); kalimat contoh buku dengan rumpang ［ ］; jawaban hiragana/katakana/romaji |
 | **Total** | **1.692** | **2.449** | |
 
 ### Tampilan

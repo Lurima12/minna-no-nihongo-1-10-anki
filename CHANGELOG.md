@@ -12,6 +12,11 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (CR-7: Latihan digabung per pelajaran)
+- Latihan Bunpo + Kotoba digabung menjadi satu subdeck `Pelajaran XX::Latihan`; subdeck `Latihan (Bunpo)` dan `Latihan (Kotoba)` dihapus.
+- Chip membedakan jenis: `Latihan Bunpo` / `Latihan Kotoba`; tag `latihan-bunpo` / `latihan-kotoba` tetap ada untuk filtered deck.
+- Struktur per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT. Deck rows 62 → 52 (51 + Default). Jumlah tetap 1.692 note / 2.449 kartu / 55 CSV; checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Pattern plus signs)
 - Judul pola grammar kini memakai tanda `+` di antara komponen berpola: contoh `[Kata Benda (waktu)] に [Kata Kerja]` → `[Kata Benda (waktu)] + に + [Kata Kerja]`; berlaku di kartu Pola (depan & belakang) dan Meta Latihan (Bunpo). Alternatif `／` dipisah per segmen; teks penjelasan Latin (`dan lain-lain`, `(kalimat tanya)`, `yang berfungsi…`) tidak diberi `+`. Rebuild + checks 11/11 PASS.
 
