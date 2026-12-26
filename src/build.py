@@ -27,7 +27,6 @@ CSVDIR = os.path.join(EXPORT, "csv")
 ROOT_DECK_NAME = "Minna no Nihongo I (Pelajaran 1 - 10)"
 NO_CLOZE_SECTIONS = {(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)}  # CR-1: sections without example sentences
 
-TYPEIN_JS = open(os.path.join(ROOT, "src", "typein.js"), encoding="utf-8").read()
 
 CSS = """
 .card {
@@ -101,8 +100,6 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .typefield { width:100%; }
 input#typeans { display:block; width:100%; font:inherit; font-size:24px; text-align:center; padding:9px 14px; color:var(--ink); background:var(--panel); border:1.5px solid var(--line); border-radius:12px; outline:none; }
 input#typeans:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
-.typebox button { width:100%; font:inherit; font-size:17px; font-weight:700; padding:9px 18px; color:#fff; background:var(--accent); border:none; border-radius:12px; cursor:pointer; }
-.typebox button:hover { filter:brightness(1.06); }
 .typehint { font-size:13.5px; color:var(--muted); margin-top:10px; }
 .answer-block { margin-top:4px; }
 .nightMode .card, .nightMode.card, .night_mode .card, .night_mode.card, body.nightMode, body.night_mode, html.nightMode .card, html.night_mode .card, .night-mode .card, .night-mode.card,
@@ -113,7 +110,6 @@ html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs
 }
 .nightMode .options .opt.correct, .night_mode .options .opt.correct, .night-mode .options .opt.correct { border-color:#5fbf8a; background:#1d3327; color:#a6e6c0; }
 .nightMode .options .opt.wrong, .night_mode .options .opt.wrong, .night-mode .options .opt.wrong { border-color:#e07065; background:#3a2020; color:#f3b1a8; }
-.nightMode .typebox button, .night_mode .typebox button, .night-mode .typebox button { color:#191b20; }
 
 @media (max-width: 560px) {
   .card { padding:10px 8px 22px; font-size:20px; }
@@ -140,7 +136,6 @@ html.mn-dark .card, html.mn-dark .mn, .mn-dark .card, .mn-dark .mn, html[data-bs
   .tables table { font-size:15px; }
   .tables th, .tables td { padding:5px 8px; }
   input#typeans { font-size:21px !important; padding:8px 10px; }
-  .typebox button { font-size:15.5px; padding:8px 14px; }
   .typehint { font-size:12.5px; }
   .feedback { font-size:15.5px; }
 }
@@ -347,39 +342,12 @@ MODEL_JLPT = genanki.Model(did("model:jlpt-simulasi"), "Minna JLPT Simulasi", fi
     {"name": "Simulasi JLPT", "qfmt": furi(JLPT_Q), "afmt": furi(JLPT_A)}], css=CSS)
 
 LATIHAN_FIELDS = ["Lesson", "Kind", "Meta", "Front", "Back", "Accepted", "Typed"]
-LATIHAN_JS_SETUP = """
-(function(){
-  var acc = [];
-  try { acc = JSON.parse(document.getElementById('accepted').textContent || '[]'); } catch (e) { acc = []; }
-  var input = document.getElementById('typeans');
-  window.__typeCheck = function(){
-    var fb = document.getElementById('feedback');
-    if (!input || !fb) return;
-    var val = minnaNormalize(input.value);
-    if (!val) { fb.textContent = 'Ketik dulu jawabanmu.'; fb.className = 'feedback no'; return; }
-    for (var i = 0; i < acc.length; i++) {
-      if (acc[i] === val) { fb.textContent = '\u2713 Benar!'; fb.className = 'feedback ok'; return; }
-    }
-    fb.textContent = '\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
-  };
-  if (input) {
-    input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.__typeCheck(); } });
-  }
-  var btn = document.getElementById('checkBtn');
-  if (btn) { btn.addEventListener('click', function(e){ e.preventDefault(); window.__typeCheck(); }); }
-})();
-"""
 LATIHAN_FRONT_INNER = """<div class="chip">{{Lesson}} · {{Kind}}</div>
 <div class="prompt-block">{{Front}}</div>
 <div class="typebox">
 <div class="typefield">{{type:Typed}}</div>
-<button type="button" id="checkBtn">Periksa</button>
 </div>
-<div id="feedback" class="feedback"></div>
-<div class="typehint">Bisa ditulis dalam hiragana, katakana, atau romaji.</div>
-<div id="accepted" style="display:none">{{Accepted}}</div>
-<script>
-""" + TYPEIN_JS + LATIHAN_JS_SETUP + """</script>"""
+<div class="typehint">Bisa ditulis dalam hiragana, katakana, atau romaji.</div>"""
 LATIHAN_Q = '<div class="mn cat-latihan">\n' + LATIHAN_FRONT_INNER + '\n</div>'
 LATIHAN_A = """<div class="mn cat-latihan">
 <div class="chip">{{Lesson}} · {{Kind}}</div>

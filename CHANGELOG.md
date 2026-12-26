@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Remove Periksa button)
+- Tombol Periksa, blok feedback, dan script pengecekan kustom di kartu Latihan dihapus (tidak berfungsi di AnkiDroid). Kartu Latihan kini murni type-in native `{{type:Typed}}`: ketik jawaban (hiragana/katakana/romaji) lalu tekan Tampilkan Jawaban untuk melihat kunci + penjelasan. Petunjuk teks tetap ada. Field `Accepted` dan `src/typein.js` disimpan sebagai data referensi. Rebuild + checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Deck rename)
 - Root deck di-rename menjadi `Minna no Nihongo I (Pelajaran 1 - 10)` (sebelumnya `Minna no Nihongo I (1–10)`); semua subdeck, GUID, jumlah note/kartu tidak berubah. Rebuild + checks 11/11 PASS.
 

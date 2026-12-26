@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:44:42+00:00",
+ "generated_at": "2026-12-26T07:51:59+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -44,7 +44,7 @@
    "id": "C7",
    "name": "Deck integrity + CSV mirror",
    "pass": true,
-   "detail": "zip_ok notes=1692 cards=2449 decks=72 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_js=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
+   "detail": "zip_ok notes=1692 cards=2449 decks=72 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_native=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
   },
   {
    "id": "C8",
@@ -81,6 +81,6 @@
    "latihan_grammar": 61,
    "jlpt": 40
   },
-  "apkg_bytes": 1327322
+  "apkg_bytes": 1294554
  }
 }

@@ -52,8 +52,8 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 | **Kosakata 1 arah** (`Minna Kosakata (JP → ID)`) | 1 | Term ber-ruby | Reading, meaning, English, note. Dipakai 22 note: 20 marga Jepang (Pel. 2) + `たまご`, `毎日屋` (petunjuk ID sama) |
 | **Grammar — Pola** | 1 | Chip `Pelajaran XX · Pola N` + judul pola dengan kurung siku peran (`[Kata Benda₁] は [Kata Benda₂] です`) + prompt | Aturan (teks buku + kurung siku), tabel bentuk, 2 contoh, catatan |
 | **Simulasi JLPT** | 1 | Chip indigo, soal ber-ruby, 4 tombol opsi A–D (klik → hijau benar / merah salah + feedback) | Umpan balik tetap, jawaban + kalimat lengkap + pembahasan |
-| **Latihan (Type-in)** — Kosakata | 1 | Chip plum `Pelajaran XX · Latihan Kosakata`, arti ID (+ Hint) + English (bacaan kana di catatan arti di-mask `…`), kotak input + tombol **Periksa** di bawahnya | Detail kata ber-ruby, reading, arti, English, catatan |
-| **Latihan (Type-in)** — Grammar | 1 | Chip `Pelajaran XX · Latihan Grammar`, kalimat buku dengan ［ ］ (tanpa judul pola — judul `Meta` hanya di belakang), kotak input + **Periksa** di bawahnya | Judul pola, kalimat lengkap dengan jawaban disorot, terjemahan, pembahasan |
+| **Latihan (Type-in)** — Kosakata | 1 | Chip plum `Pelajaran XX · Latihan Kosakata`, arti ID (+ Hint) + English (bacaan kana di catatan arti di-mask `…`), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Detail kata ber-ruby, reading, arti, English, catatan |
+| **Latihan (Type-in)** — Grammar | 1 | Chip `Pelajaran XX · Latihan Grammar`, kalimat buku dengan ［ ］ (tanpa judul pola — judul `Meta` hanya di belakang), kotak input native `{{type:Typed}}` (tanpa tombol Periksa) | Judul pola, kalimat lengkap dengan jawaban disorot, terjemahan, pembahasan |
 
 ### Type-in rules (Latihan)
 

@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    Root deck di-rename jadi 'Minna no Nihongo I (Pelajaran 1 - 10)'; rebuild 11/11 PASS
+last_change:    Tombol Periksa + feedback JS di Latihan dihapus; type-in native murni; rebuild 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -92,6 +92,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - 2026-12-26 — AnkiDroid type-in: template input diberi `inputmode=text`/`enterkeyhint=done`; JS hanya autofocus di non-touch; listener `click` + `touchend` memanggil fokus (preventDefault, blur+focus 30ms saat sudah fokus); `node --check` semua script OK; rebuild + check 11/11 PASS.
 
 - 2026-12-26 — Native type-in: bandingkan `wanikani-anki-deck/src/models.py` (pakai `{{type:...}}` → `input#typeans`; AnkiDroid hanya mendukung yang native). Latihan diubah ke `{{type:Typed}}`; field `Typed` ditambah; JS `getElementById('typeans')`; CSS `input#typeans`; CSV Latihan + kolom Typed; `node --check` 0 error; rebuild + check 11/11 PASS; total tetap 1.692 note / 2.449 kartu.
+
+- 2026-12-26 — Latihan tanpa tombol Periksa: `LATIHAN_FRONT_INNER` hanya chip + prompt + `{{type:Typed}}` + typehint; script/feedback/`TYPEIN_JS` dihapus dari template; CSS tombol dihapus; check C7 `latihan_native=True`; 11/11 PASS.
 
 ## Verification log
 

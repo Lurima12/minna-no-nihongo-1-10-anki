@@ -16,7 +16,7 @@ Deck Anki untuk **Kosakata**, **Bunpou (Grammar)**, **Latihan type-in**, dan **S
 1. Buka Anki → **File → Import…** → pilih `export/minna-1-10.apkg`.
 2. Biarkan opsi bawaan; klik **Import**.
 3. Impor ulang file yang sama memperbarui catatan lama (GUID stabil), bukan menggandakan. Jika sebelumnya sudah impor versi lama, hapus deck lama dulu agar tipe kartu & CSS ikut terbarui.
-4. Untuk Latihan type-in (parent `Latihan` = campur Bunpo + Kotoba; pilih subdeck `Bunpo`/`Kotoba` untuk fokus): ketik jawaban (hiragana / katakana / romaji) → klik **Periksa** atau Enter → tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan. Untuk Simulasi JLPT: opsi A–D bisa diklik langsung.
+4. Untuk Latihan type-in (parent `Latihan` = campur Bunpo + Kotoba; pilih subdeck `Bunpo`/`Kotoba` untuk fokus): ketik jawaban (hiragana / katakana / romaji) lalu tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan. Untuk Simulasi JLPT: opsi A–D bisa diklik langsung.
 
 ## Struktur & isi deck
 
@@ -68,7 +68,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - `src/content_en.py` — English gloss (urutan = `data/lessons-XX.json` → `vocab`).
 - `src/content_cloze.py` — definisi blank untuk Latihan Grammar.
 - `src/content_jlpt.py` — bank soal Simulasi JLPT (kanji berfurigana).
-- Kartu Latihan type-in memakai field native Anki `{{type:Typed}}` (`#typeans`) agar keyboard HP (AnkiDroid/AnkiMobile) muncul otomatis; pemeriksaan hiragana/katakana/romaji tetap oleh `src/typein.js`.
+- Kartu Latihan type-in memakai field native Anki `{{type:Typed}}` (`#typeans`) agar keyboard HP (AnkiDroid/AnkiMobile) muncul otomatis. Ketik jawaban (hiragana/katakana/romaji) lalu tekan **Tampilkan Jawaban** untuk melihat kunci + penjelasan — tanpa tombol Periksa.
 - `src/typein.js` — normalisasi jawaban type-in (hiragana/katakana/romaji → hiragana) yang disematkan ke kartu Latihan.
 - `src/parse_md.py` — parser tabel & grammar + konversi furigana ke ruby.
 - `src/build.py` — perakit note, CSV, `.apkg` (genanki), CSS/tema, kurung siku placeholder, opsi JLPT klik-able.
