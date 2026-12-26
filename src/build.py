@@ -279,7 +279,7 @@ JLPT_JS = """
       o.classList.remove('correct', 'wrong');
       if (o.getAttribute('data-letter') === key) o.classList.add('correct');
     }
-    if (picked === key) { btn.classList.add('correct'); if (fb) { fb.textContent = '\\u2713 Benar! Tekan "Tampilkan Jawaban" untuk melihat pembahasan.'; fb.className = 'feedback ok'; } }
+    if (picked === key) { btn.classList.add('correct'); if (fb) { fb.textContent = '\\u2713 Benar!'; fb.className = 'feedback ok'; } }
     else { btn.classList.add('wrong'); if (fb) { fb.textContent = '\\u2717 Belum tepat. Jawaban benar ditandai hijau.'; fb.className = 'feedback no'; } }
   };
 })();
@@ -309,7 +309,7 @@ LATIHAN_JS_SETUP = """
     var val = minnaNormalize(inp.value);
     if (!val) { fb.textContent = 'Ketik dulu jawabanmu.'; fb.className = 'feedback no'; return; }
     for (var i = 0; i < acc.length; i++) {
-      if (acc[i] === val) { fb.textContent = '\\u2713 Benar! Tekan "Tampilkan Jawaban" untuk melihat detail.'; fb.className = 'feedback ok'; return; }
+      if (acc[i] === val) { fb.textContent = '\\u2713 Benar!'; fb.className = 'feedback ok'; return; }
     }
     fb.textContent = '\\u2717 Belum tepat, coba lagi.'; fb.className = 'feedback no';
   };

@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    CR-8 — parent Pelajaran XX::Latihan dengan anak ::Latihan::Bunpo dan ::Latihan::Kotoba; deck rows 72; 11/11 PASS
+last_change:    Feedback benar dipersingkat jadi '✓ Benar!' (JLPT & Latihan); rebuild 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
