@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Fixed — 2026-12-26 (Pola label)
+- Chip kartu Grammar tidak lagi dobel: `Pelajaran 01 · Pola Pola 1` → `Pelajaran 01 · Pola 1` (template `{{Lesson}} · {{PolaNo}}`; `PolaNo` sudah berisi `Pola N`). Rebuild + checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (Follow app theme + mobile layout)
 - Latar kartu memakai `var(--canvas, var(--bg))`: di Anki modern (mis. 26.11) `--canvas` adalah warna kanvas aplikasi sehingga latar otomatis mengikuti tema terang/gelap Anki; fallback `--bg` untuk klien lama. Panel `.mn` tetap putih (terang) / abu gelap (gelap).
 - Deteksi gelap ditambah via JS: cek `html.night-mode` / `nightMode` / `night_mode` / `data-bs-theme=dark` / body `nightMode`/`night_mode` → menambah kelas `mn-dark` di `<html>`; CSS memakai `.mn-dark` + `[data-bs-theme="dark"]` + kelas night bawaan.

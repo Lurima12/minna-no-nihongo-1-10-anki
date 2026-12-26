@@ -295,12 +295,12 @@ MODEL_VOCAB1 = genanki.Model(did("model:kosakata-satu-arah"), "Minna Kosakata (J
 
 POLA_FIELDS = ["Lesson", "PolaNo", "Title", "Rule", "Tables", "Examples", "Note"]
 POLA_Q = """<div class="mn cat-grammar">
-<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
+<div class="chip">{{Lesson}} · {{PolaNo}}</div>
 <div class="pattern">{{Title}}</div>
 <div class="prompt">Jelaskan aturan pola ini dan berikan contohnya.</div>
 </div>"""
 POLA_A = """<div class="mn cat-grammar">
-<div class="chip">{{Lesson}} · Pola {{PolaNo}}</div>
+<div class="chip">{{Lesson}} · {{PolaNo}}</div>
 <div class="pattern">{{Title}}</div>
 <div class="prompt">Jelaskan aturan pola ini dan berikan contohnya.</div>
 <hr id=answer>
