@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:07:24+00:00",
+ "generated_at": "2026-12-26T06:12:45+00:00",
  "passed": 11,
  "total": 11,
  "all_pass": true,
@@ -44,7 +44,7 @@
    "id": "C7",
    "name": "Deck integrity + CSV mirror",
    "pass": true,
-   "detail": "zip_ok notes=1692 cards=2449 decks=62 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_js=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
+   "detail": "zip_ok notes=1692 cards=2449 decks=62 missing_decks=0 notes_with_wrong_field_count=0 wrapped=True css=True latihan_js=True latihan_front_pure=True jlpt_js=True furi_js=True | csv: kosakata_all.csv=779, pola_all.csv=66, jlpt_all.csv=40, latihan_kosakata_all.csv=746, latihan_grammar_all.csv=61 | csv_files=55"
   },
   {
    "id": "C8",
@@ -66,9 +66,9 @@
   },
   {
    "id": "C11",
-   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty)",
+   "name": "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty; no answer leak in Kotoba prompt)",
    "pass": true,
-   "detail": "latihan_kosakata=746 latihan_grammar=61 bad=0 "
+   "detail": "latihan_kosakata=746 latihan_grammar=61 leaks=0 bad=0 "
   }
  ],
  "headline": {

@@ -12,6 +12,11 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (Latihan: pure question front)
+- Latihan (Bunpo): judul pola (`Meta`) dihapus dari sisi depan — hanya tampil di belakang; depan kini murni kalimat rumpang.
+- Latihan (Kotoba): bacaan kana yang muncul di catatan arti (mis. `なんさい`, `あの ひと`, `しゃいん`) di-mask jadi `…` pada prompt depan (`mask_answer_text`), sehingga jawaban tidak terlihat; `check.py` C11 memverifikasi 0 kebocoran (whitespace-insensitive) dan C7 memverifikasi `{{Meta}}` tidak ada di qfmt Latihan.
+- Rebuild + checks 11/11 PASS; tetap 1.692 note / 2.449 kartu.
+
 ### Changed — 2026-12-26 (Latihan button placement)
 - Latihan type-in: tombol **Periksa** dipindah ke bawah kolom input (`.typebox` jadi kolom vertikal, input & tombol selebar 480px, centered). Rebuild + checks 11/11 PASS.
 

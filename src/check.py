@@ -153,10 +153,11 @@ def main():
         furi_ok = all("__minnaFuriClick" in t["qfmt"] and "__minnaFuriClick" in t["afmt"] for m in models.values() for t in m["tmpls"])
         lat_model = [m for m in models.values() if m["name"] == "Minna Latihan (Type-in)"]
         lat_js_ok = bool(lat_model) and all("minnaNormalize" in t["qfmt"] and "typein" in t["qfmt"] for t in lat_model[0]["tmpls"])
+        lat_pure = bool(lat_model) and all("{{Meta}}" not in t["qfmt"] and "{{Meta}}" in t["afmt"] for t in lat_model[0]["tmpls"])
         jlpt_model = [m for m in models.values() if m["name"] == "Minna JLPT Simulasi"]
         jlpt_js_ok = bool(jlpt_model) and all("__jlptPick" in t["qfmt"] for t in jlpt_model[0]["tmpls"])
-        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad} wrapped={wrapped} css={css_ok} latihan_js={lat_js_ok} jlpt_js={jlpt_js_ok} furi_js={furi_ok}"
-        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0 and wrapped and css_ok and lat_js_ok and jlpt_js_ok and furi_ok)
+        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad} wrapped={wrapped} css={css_ok} latihan_js={lat_js_ok} latihan_front_pure={lat_pure} jlpt_js={jlpt_js_ok} furi_js={furi_ok}"
+        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0 and wrapped and css_ok and lat_js_ok and lat_pure and jlpt_js_ok and furi_ok)
         if missing:
             det7 += " missing=" + str(missing[:3])
     except Exception as e:  # noqa
@@ -282,7 +283,18 @@ def main():
         lat_bad.append(f"latihan grammar does not match sections with examples: {len(latg_keys)} vs {len(expected_latg)}")
     if len(lat_k) < 700:
         lat_bad.append(f"latihan kosakata too few: {len(lat_k)}")
-    add("C11", "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty)", not lat_bad, f"latihan_kosakata={len(lat_k)} latihan_grammar={len(lat_g)} bad={len(lat_bad)} " + "; ".join(lat_bad[:6]))
+    # no answer leakage in Latihan Kosakata prompts (accepted kana must not appear on the front)
+    leak_k = []
+    for x in lat_k:
+        acc = json.loads(x["fields"][5])
+        plain = re.sub(r"<[^>]+>", "", x["fields"][3])
+        plain_nw = re.sub(r"\s+", "", plain)
+        for a in acc:
+            if len(a) >= 2 and a in plain_nw:
+                leak_k.append(f"{x['key']}: answer {a!r} visible in prompt")
+    if leak_k:
+        lat_bad.extend(leak_k[:5])
+    add("C11", "Latihan type-in deck (Kosakata + Grammar; accepted answers kana-normalized, non-empty; no answer leak in Kotoba prompt)", not lat_bad, f"latihan_kosakata={len(lat_k)} latihan_grammar={len(lat_g)} leaks={len(leak_k)} bad={len(lat_bad)} " + "; ".join(lat_bad[:6]))
 
     passed = sum(1 for r in results if r["pass"])
     out = {

@@ -322,7 +322,6 @@ LATIHAN_JS_SETUP = """
 })();
 """
 LATIHAN_FRONT_INNER = """<div class="chip">{{Lesson}} · {{Kind}}</div>
-{{#Meta}}<div class="pattern small">{{Meta}}</div>{{/Meta}}
 <div class="prompt-block">{{Front}}</div>
 <div class="typebox">
 <input id="typein" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban…">
@@ -415,6 +414,24 @@ def build_cloze_fields(lesson, g, spec):
     return front, back
 
 
+
+def mask_answer_text(text, acc):
+    """Hide the accepted kana answer wherever it appears inside the Indonesian prompt
+    (e.g. usage notes containing the reading) -> replace with ellipsis."""
+    out = text
+    forms = set()
+    for a in acc:
+        if not a:
+            continue
+        forms.add(a)
+        forms.add("".join(chr(ord(c) + 0x60) if "\u3041" <= c <= "\u3096" else c for c in a))
+    for form in sorted(forms, key=len, reverse=True):
+        # tolerate optional spaces inside the reading (e.g. あの ひと vs あのひと)
+        pat = re.compile(r"\s*".join(re.escape(ch) for ch in form))
+        out = pat.sub("…", out)
+    return out
+
+
 def bracket_title(g):
     return to_ruby_html(bracket_terms_md(g["title_md"], title=True))
 
@@ -456,7 +473,8 @@ def main():
                 acc = norm_kana(v["reading"].split(" (")[0])
                 if acc and KANA_ONLY_RE.match(acc):
                     hint_html = f' <span class="hint">({v["hint"]})</span>' if v.get("hint") else ""
-                    lat_front = f'<div class="meaning big">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
+                    prompt_id = mask_answer_text(v["meaning_id"], [acc])
+                    lat_front = f'<div class="meaning big">{prompt_id}{hint_html}</div><div class="en">{en}</div>'
                     lat_back = f'<div class="term">{v["term"]}</div><div class="reading">{v["reading"]}</div><div class="meaning">{v["meaning_id"]}{hint_html}</div><div class="en">{en}</div>'
                     if v["note"]:
                         lat_back += f'<div class="note">{v["note"]}</div>'
