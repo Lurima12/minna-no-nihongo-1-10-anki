@@ -70,7 +70,7 @@ Tags on every note: `pelajaran-XX`, plus `kosakata`/`ungkapan`/`referensi` (voca
 ### Grammar presentation
 
 - **Kurung siku pemisah peran:** `Kata Benda₁` → `[Kata Benda₁]`, `Kata Benda₂` → `[Kata Benda₂]`, `Kata Benda (waktu)` → `[Kata Benda (waktu)]`, `Kata Kerja` → `[Kata Kerja]`, `Kata Kerja Transitif` → `[Kata Kerja Transitif]`, `Kata Sifat` → `[Kata Sifat]`, `Kata Tanya`, `Kata Keterangan`, `Kata Bantu Bilangan`, dan di judul pola `tempat`/`Tempat` → `[tempat]`/`[Tempat]`. Diterapkan di judul Pola, judul di Latihan Grammar, paragraf aturan, catatan, dan sel tabel; **tidak** pada kalimat contoh asli.
-- **Furigana:** ruby HTML; `rt` 0.45em (sebelumnya 0.55em) digeser ke atas (`top:-.25em`) agar ada jarak dari kanji, di semua deck.
+- **Furigana (CR-6):** ruby HTML; `rt` 0.45em digeser ke atas (`top:-.25em`). **Default tersembunyi:** JS menambahkan kelas `furi-hidden` ke `.mn` (CSS `ruby rt { visibility:hidden; opacity:0 }`), klik pada `<ruby>` men-toggle kelas `show-rt` sehingga furigana muncul/hilang. Tanpa JS, furigana tetap tampil (progressive enhancement).
 - **Warna aksen kategori:** Kosakata terakota `#b4532a`, Grammar teal `#1f6b66`, Simulasi JLPT indigo `#4946a5`, Latihan plum `#973c72` (versi gelap: `#f2a36f`, `#7fd4cb`, `#aaa6ff`, `#f09ac8`). Tiap kartu dibungkus panel `.mn` dengan garis aksen atas, sudut membulat, dan latar panel.
 - **Mode terang/gelap:** CSS variabel di `.card`; override pada `.nightMode .card`, `.nightMode.card`, `body.nightMode`, `body.night_mode`, `.night_mode .card`, `html.nightMode .card`, `.night-mode .card`, dst. Aksen kategori otomatis memakai varian gelap.
 
@@ -86,6 +86,7 @@ Semua baris pada: `## I. Kosa Kata` (tabel utama + katakana), `### 練習 C`, `#
 - **CR-2:** Simulasi JLPT tetap subdeck sendiri per pelajaran.
 - **CR-3 (2026-12-26):** klarifikasi user — deck Grammar hanya penjelasan/teori; kartu isian (rumpang) dipindah seluruhnya ke Latihan Grammar sebagai type-in; tipe `Grammar — Rumpang` dihapus dari deck Grammar.
 - **CR-4:** opsi JLPT bisa diklik; mode terang/gelap; warna aksen per kategori; furigana lebih kecil + berjarak; kurung siku peran di Grammar; deck Latihan type-in.
+- **CR-6 (2026-12-26):** mekanisme furigana: default tidak tampil; klik kanji → furigana muncul (toggle). Diterapkan ke semua template (semua deck) lewat `FURIGANA_JS` di `build.py`.
 - **CR-5 (2026-12-26):** Latihan masuk ke tiap deck pelajaran: `Pelajaran XX::Latihan (Bunpo)` (61 type-in grammar) dan `Pelajaran XX::Latihan (Kotoba)` (746 type-in kosakata); cabang `Latihan` di root dihapus. Nama pelajaran tetap `Pelajaran 01 … 10` (zero-padded) agar urutan rapi.
 
 ## Acceptance checklist

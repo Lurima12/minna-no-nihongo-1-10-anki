@@ -44,11 +44,11 @@ Minna no Nihongo I (1–10)
 
 - **Mode terang & gelap** (dukungan kelas `nightMode`, `night_mode`, `night-mode`)
 - **Warna aksen per kategori:** Kosakata = terakota, Grammar = teal, Simulasi JLPT = indigo, Latihan = plum; panel kartu terpusat (centered) dengan garis aksen atas
-- **Furigana** ruby lebih kecil (`0.45em`) dengan jarak di atas kanji; jawaban rumpang/blank bergaya dashed; opsi JLPT berupa tombol
+- **Furigana klik:** tersembunyi secara default; klik kanji (elemen `<ruby>`) untuk memunculkan/menyembunyikan furigana-nya. Ukuran ruby `0.45em` dengan jarak di atas kanji; jawaban rumpang/blank bergaya dashed; opsi JLPT berupa tombol
 
 ### Catatan penting
 
-- **Furigana** setiap kanji memakai ruby HTML (termasuk seluruh soal & opsi Simulasi JLPT); tanpa romaji di konten Jepang.
+- **Furigana** setiap kanji memakai ruby HTML (termasuk seluruh soal & opsi Simulasi JLPT) dan **muncul saat kanji diklik** (default tersembunyi); tanpa romaji di konten Jepang. Jika JavaScript tidak tersedia, furigana tampil biasa.
 - **English gloss** dan **Simulasi JLPT** adalah konten turunan (tag `derived-en` / `derived`).
 - **5 bagian grammar tanpa Latihan type-in (CR-1):** Pelajaran 2 §7 `お～`, Pelajaran 3 §1, Pelajaran 3 §5, Pelajaran 6 §2, Pelajaran 8 §1 — buku tidak memberi contoh bernomor; bagian ini tetap punya kartu Pola (teori).
 - **Sumber:** `source/pelajaran-01..10.md` (sudah dikoreksi). Naskah asli di `source/original/` + `SHA256SUMS`; 26 koreksi tercatat di `CROSSCHECK.md` (2 typo md + 24 typo buku; 1 dibiarkan sesuai buku).

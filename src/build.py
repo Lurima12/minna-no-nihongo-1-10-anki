@@ -45,7 +45,10 @@ CSS = """
 .mn.cat-jlpt     { --accent:#4946a5; --accent-soft:#ebe9fb; --accent-d:#aaa6ff; --accent-soft-d:#242247; }
 .mn.cat-latihan  { --accent:#973c72; --accent-soft:#f8e7f1; --accent-d:#f09ac8; --accent-soft-d:#34202e; }
 .nightMode .mn, .night_mode .mn, .night-mode .mn, html.nightMode .mn, html.night_mode .mn { --accent:var(--accent-d); --accent-soft:var(--accent-soft-d); }
-ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; color:var(--muted); position:relative; top:-.25em; }
+ruby rt { font-size:.45em; line-height:1; font-weight:400; letter-spacing:0; color:var(--muted); position:relative; top:-.25em; transition:opacity .12s ease; }
+.mn.furi-hidden ruby { cursor:pointer; }
+.mn.furi-hidden ruby rt { visibility:hidden; opacity:0; }
+.mn.furi-hidden ruby.show-rt rt { visibility:visible; opacity:1; }
 .chip { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 14px; margin-bottom:14px; }
 .term { font-size:44px; font-weight:700; line-height:1.8; letter-spacing:.02em; }
 .reading { display:inline-block; font-size:19px; color:var(--teal); background:var(--teal-soft); border-radius:999px; padding:2px 16px; margin:4px 0 10px; letter-spacing:.06em; }
@@ -173,6 +176,34 @@ def latihan_accepted_for_blank(blank):
     return sorted(set(acc))
 
 
+# Click-to-reveal furigana: hidden by default (JS adds .furi-hidden to .mn),
+# a click on any <ruby> toggles .show-rt on it. Without JS, furigana stay visible.
+FURIGANA_JS = """
+(function(){
+  var roots = document.querySelectorAll('.mn');
+  for (var i = 0; i < roots.length; i++) roots[i].classList.add('furi-hidden');
+  if (!window.__minnaFuriClick) {
+    window.__minnaFuriClick = function(e){
+      var el = e.target;
+      while (el && el !== document) {
+        if (el.tagName && el.tagName.toLowerCase() === 'ruby') { el.classList.toggle('show-rt'); return; }
+        el = el.parentNode;
+      }
+    };
+    document.addEventListener('click', window.__minnaFuriClick);
+  }
+})();
+"""
+FURIGANA_BLOCK = "\n<script>" + FURIGANA_JS + "</script>"
+
+
+def furi(s):
+    s = s.rstrip()
+    if s.endswith("</div>"):
+        return s[:-6] + FURIGANA_BLOCK + "\n</div>"
+    return s + FURIGANA_BLOCK
+
+
 # ---------------- models ----------------
 VOCAB_FIELDS = ["Term", "Reading", "MeaningID", "MeaningEN", "Note", "Hint", "Kanji", "Lesson", "Section", "SourceRow"]
 
@@ -205,11 +236,11 @@ VOCAB_A2 = """<div class="mn cat-kosakata">
 </div>"""
 
 MODEL_VOCAB = genanki.Model(did("model:kosakata-dua-arah"), "Minna Kosakata (2 arah)", fields=[{'name': f} for f in VOCAB_FIELDS], templates=[
-    {"name": "JP → ID", "qfmt": VOCAB_Q1, "afmt": VOCAB_A1},
-    {"name": "ID → JP", "qfmt": VOCAB_Q2, "afmt": VOCAB_A2},
+    {"name": "JP → ID", "qfmt": furi(VOCAB_Q1), "afmt": furi(VOCAB_A1)},
+    {"name": "ID → JP", "qfmt": furi(VOCAB_Q2), "afmt": furi(VOCAB_A2)},
 ], css=CSS)
 MODEL_VOCAB1 = genanki.Model(did("model:kosakata-satu-arah"), "Minna Kosakata (JP → ID)", fields=[{'name': f} for f in VOCAB_FIELDS], templates=[
-    {"name": "JP → ID", "qfmt": VOCAB_Q1, "afmt": VOCAB_A1},
+    {"name": "JP → ID", "qfmt": furi(VOCAB_Q1), "afmt": furi(VOCAB_A1)},
 ], css=CSS)
 
 POLA_FIELDS = ["Lesson", "PolaNo", "Title", "Rule", "Tables", "Examples", "Note"]
@@ -229,7 +260,7 @@ POLA_A = """<div class="mn cat-grammar">
 {{#Note}}<div class="note">{{Note}}</div>{{/Note}}
 </div>"""
 MODEL_POLA = genanki.Model(did("model:grammar-pola"), "Minna Grammar — Pola", fields=[{'name': f} for f in POLA_FIELDS], templates=[
-    {"name": "Pola", "qfmt": POLA_Q, "afmt": POLA_A}], css=CSS)
+    {"name": "Pola", "qfmt": furi(POLA_Q), "afmt": furi(POLA_A)}], css=CSS)
 
 JLPT_FIELDS = ["Lesson", "Ref", "Question", "Options", "Answer", "AnswerText", "Full", "Explanation"]
 JLPT_JS = """
@@ -262,7 +293,7 @@ JLPT_A = ('<div class="mn cat-jlpt">\n' + JLPT_FRONT_INNER +
           '\n<hr id=answer>\n<div class="answer">Jawaban: {{Answer}} — {{AnswerText}}</div>\n'
           '<div class="full">{{Full}}</div>\n<div class="explain">{{Explanation}}</div>\n</div>')
 MODEL_JLPT = genanki.Model(did("model:jlpt-simulasi"), "Minna JLPT Simulasi", fields=[{'name': f} for f in JLPT_FIELDS], templates=[
-    {"name": "Simulasi JLPT", "qfmt": JLPT_Q, "afmt": JLPT_A}], css=CSS)
+    {"name": "Simulasi JLPT", "qfmt": furi(JLPT_Q), "afmt": furi(JLPT_A)}], css=CSS)
 
 LATIHAN_FIELDS = ["Lesson", "Kind", "Meta", "Front", "Back", "Accepted"]
 LATIHAN_JS_SETUP = """
@@ -310,7 +341,7 @@ LATIHAN_A = """<div class="mn cat-latihan">
 <div class="answer-block">{{Back}}</div>
 </div>"""
 MODEL_LATIHAN = genanki.Model(did("model:latihan-typein"), "Minna Latihan (Type-in)", fields=[{'name': f} for f in LATIHAN_FIELDS], templates=[
-    {"name": "Type-in", "qfmt": LATIHAN_Q, "afmt": LATIHAN_A}], css=CSS)
+    {"name": "Type-in", "qfmt": furi(LATIHAN_Q), "afmt": furi(LATIHAN_A)}], css=CSS)
 
 MODELS = {"kosakata": (MODEL_VOCAB, VOCAB_FIELDS), "kosakata1": (MODEL_VOCAB1, VOCAB_FIELDS), "pola": (MODEL_POLA, POLA_FIELDS),
           "jlpt": (MODEL_JLPT, JLPT_FIELDS), "latihan": (MODEL_LATIHAN, LATIHAN_FIELDS)}

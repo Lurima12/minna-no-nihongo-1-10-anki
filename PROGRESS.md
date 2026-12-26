@@ -5,7 +5,7 @@ STATE
 milestone:      M4 — Handoff (final deck v2)     updated: 2026-12-26 (UTC+7)   by: agent
 done:           M0 crosscheck; M1 parse; M2 content; M3 build; CR-3 deck purposes; CR-4 theme/furigana/Latihan type-in/clickable JLPT/grammar brackets
 in flight:      none
-last_change:    CR-5 — Latihan pindah ke tiap Pelajaran::Latihan (Bunpo) / Latihan (Kotoba); deck rows 62; 11/11 PASS
+last_change:    CR-6 — furigana default tersembunyi, klik kanji untuk toggle; semua template (qfmt & afmt) + CSS; 11/11 PASS
 next:           user imports export/minna-1-10.apkg (1.692 notes / 2.449 cards); optional D9 sync corrected md back to Downloads
 blocked by:     none; GUI import/visual screenshot not run (no display/browser in shell)
 ```
@@ -43,6 +43,7 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 
 Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tanpa contoh = CR-1 (hanya Pola). `Latihan Kosakata` = 746 dari 757 note dua arah (bacaan kana bersih; 11 dilewati karena kanonik mengandung Latin/angka). `1 arah` = 20 marga + `たまご` + `毎日屋`.
 
+- 2026-12-26 — **CR-6:** furigana default tidak tampil; klik kanji (`<ruby>`) = toggle `.show-rt`. `.mn.furi-hidden` ditambahkan oleh JS di setiap render; tanpa JS furigana tetap tampil. Tidak mengubah jumlah note/kartu.
 - 2026-12-26 — **CR-5:** struktur akhir per pelajaran: `Pelajaran XX` → `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`; cabang `Latihan` root dihapus. 61 deck (+Default = 62 baris); note/kartu tetap 1.692/2.449.
 
 ## Key decisions
@@ -67,6 +68,8 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - Scratch (gitignored): `work/`, `.venv/`
 
 - 2026-12-26 — CR-5 rebuild: `build.py` OK (1.692 note / 2.449 kartu); apkg `collection.anki2`: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan (Bunpo) 6, Latihan (Kotoba) 95, Simulasi JLPT 4; deck rows 62. `check.py`: **11/11 PASS**.
+
+- 2026-12-26 — CR-6 rebuild: `src/build.py` menambahkan `FURIGANA_JS` ke 9 template (5 model, qfmt+afmt); `node --check` 0 error; `check.py` **11/11 PASS** (C7 furi_js=True, css `.furi-hidden`/`.show-rt` ada); 1.692 note / 2.449 kartu tetap.
 
 ## Verification log
 

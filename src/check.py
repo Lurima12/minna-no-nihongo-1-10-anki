@@ -149,13 +149,14 @@ def main():
         # per deck counts
         deck_counts = dict(cur.execute("select did, count(*) from cards group by did").fetchall())
         wrapped = all(t["qfmt"].lstrip().startswith('<div class="mn cat-') and t["afmt"].lstrip().startswith('<div class="mn cat-') for m in models.values() for t in m["tmpls"])
-        css_ok = all(all(k in m["css"] for k in (".nightMode", ".cat-kosakata", ".cat-grammar", ".cat-jlpt", ".cat-latihan", "ruby rt")) for m in models.values())
+        css_ok = all(all(k in m["css"] for k in (".nightMode", ".cat-kosakata", ".cat-grammar", ".cat-jlpt", ".cat-latihan", "ruby rt", ".furi-hidden", ".show-rt")) for m in models.values())
+        furi_ok = all("__minnaFuriClick" in t["qfmt"] and "__minnaFuriClick" in t["afmt"] for m in models.values() for t in m["tmpls"])
         lat_model = [m for m in models.values() if m["name"] == "Minna Latihan (Type-in)"]
         lat_js_ok = bool(lat_model) and all("minnaNormalize" in t["qfmt"] and "typein" in t["qfmt"] for t in lat_model[0]["tmpls"])
         jlpt_model = [m for m in models.values() if m["name"] == "Minna JLPT Simulasi"]
         jlpt_js_ok = bool(jlpt_model) and all("__jlptPick" in t["qfmt"] for t in jlpt_model[0]["tmpls"])
-        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad} wrapped={wrapped} css={css_ok} latihan_js={lat_js_ok} jlpt_js={jlpt_js_ok}"
-        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0 and wrapped and css_ok and lat_js_ok and jlpt_js_ok)
+        det7 = f"zip_ok notes={nn} cards={nc} decks={len(names)} missing_decks={len(missing)} notes_with_wrong_field_count={fbad} wrapped={wrapped} css={css_ok} latihan_js={lat_js_ok} jlpt_js={jlpt_js_ok} furi_js={furi_ok}"
+        ok7 = (nn == manifest["notes_total"] and nc == manifest["cards_total"] and not missing and len(set(guids)) == len(guids) and fbad == 0 and wrapped and css_ok and lat_js_ok and jlpt_js_ok and furi_ok)
         if missing:
             det7 += " missing=" + str(missing[:3])
     except Exception as e:  # noqa

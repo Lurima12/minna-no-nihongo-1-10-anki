@@ -95,3 +95,9 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 
 - Setiap `Pelajaran XX` punya 5 subdeck: `Grammar` (Pola), `Kosakata`, `Latihan (Bunpo)` (type-in grammar), `Latihan (Kotoba)` (type-in kosakata), `Simulasi JLPT`. Tidak ada cabang `Latihan` di root.
 - Tags Latihan: `latihan` + `latihan-bunpo` / `latihan-kotoba`. `build.py` membuat 5 subdeck per pelajaran di loop yang sama; `check.py` C7 mencocokkan 61 nama deck (62 baris DB dgn Default) dan C11 mencocokkan deck/tag tiap note Latihan.
+
+## Furigana click interaction (CR-6)
+
+- `FURIGANA_JS` (in `build.py`) is appended inside every template (qfmt & afmt, all models) via `furi(html)`: it adds `furi-hidden` to each `.mn`, and binds one guarded document click handler (`window.__minnaFuriClick`) that walks up from `e.target` to the nearest `<ruby>` and toggles `show-rt`.
+- CSS: `.mn.furi-hidden ruby { cursor:pointer }`, `.mn.furi-hidden ruby rt { visibility:hidden; opacity:0 }`, `.mn.furi-hidden ruby.show-rt rt { visibility:visible; opacity:1 }` (rt keeps layout space so no jump). Without JS, `rt` is visible.
+- State resets when the card side changes (Anki re-renders templates).

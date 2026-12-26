@@ -12,6 +12,9 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Changed — 2026-12-26 (CR-6: click-to-reveal furigana)
+- Furigana now hidden by default; clicking any kanji (`<ruby>`) toggles its furigana on/off. Implemented via `FURIGANA_JS` + `.furi-hidden`/`.show-rt` CSS applied to every template (all decks, front & back). Without JS, furigana still show. JS syntax checked with `node --check`; checks 11/11 PASS.
+
 ### Changed — 2026-12-26 (CR-5: Latihan per pelajaran)
 - Deck `Latihan` di root dihapus; tiap `Pelajaran XX` kini berisi: `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`.
 - Note Latihan Kosakata → `Pelajaran XX::Latihan (Kotoba)` (tag `latihan-kotoba`); Latihan Grammar → `Pelajaran XX::Latihan (Bunpo)` (tag `latihan-bunpo`).
