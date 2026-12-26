@@ -50,7 +50,7 @@
 | インド | India |
 | インドネシア | Indonesia |
 | 韓国(かんこく) | Korea Selatan |
-| タイ | Thailan |
+| タイ | Thailand |
 | 中国(ちゅうごく) | Cina |
 | ドイツ | Jerman |
 | 日本(にほん) | Jepang |

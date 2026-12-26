@@ -215,7 +215,7 @@ Negatif waktu non lampau dari Kata Sifat い dibuat dengan dibubuhkan くない�
 | | Kata Sifat な | Kata Sifat い |
 |---|---|---|
 | Positif waktu non lampau | しんせつです | たかいです |
-| Negaif waktu non lampau | しんせつじゃ(では) ありません | たかくないです |
+| Negatif waktu non lampau | しんせつじゃ(では) ありません | たかくないです |
 
 4) Cara membuat kalimat tanya dari kalimat adjektival sama seperti kalimat nominal (Lihat Pel.1) dan kalimat verbal (Lihat Pel.4). Untuk jawabannya digunakan Kata Sifat, dan tidak dapat menjawab dengan menggunakan そうです atau ちがいます.
 

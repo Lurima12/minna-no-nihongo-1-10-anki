@@ -12,5 +12,8 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
-### Fixed
-- (pending M0) source md corrections — see `CROSSCHECK.md`.
+### Fixed — 2026-12-26 (M0 crosscheck)
+- Pel. 5 md-errors: `Perusahan-perusahan` → `Perusahaan-perusahaan`; `pembentukkan` → `pembentukan`.
+- 24 book typos/misprints corrected in `source/pelajaran-XX.md` (originals preserved in `source/original/`): Thailand ×2, Apakah itu kamus?, basement, barang elektronik, menunjukkan, lawan bicara, berkaitan, Los Angeles, di bagian, pekerjaan, buah-buahan, stapler, Terima kasih, partikel ×2, Negatif, baseball (…), melakukan, dengan cepat, tradisional, Tokyo Disneyland ×3.
+- Left as printed: `Pramuniaga B: Berapa?` (Pel. 3, l.117) — documented in `CROSSCHECK.md`.
+- `CROSSCHECK.md` filled: sign-off 10/10 lessons, 26 findings, refuted suspicions, non-material differences, internet secondary-source policy.

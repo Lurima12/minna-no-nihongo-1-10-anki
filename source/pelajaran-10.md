@@ -109,7 +109,7 @@
 
 - **Miller:** A... ada kecap ikan?
 - **Pramuniaga:** Ya.
-  Di sana ada bagian masakan Thailan.
+  Di sana ada bagian masakan Thailand.
   Kecap ikan paling di bawah.
 - **Miller:** Baik. Terima kasih.
 
@@ -202,13 +202,13 @@ Dengan menggunakan pola kalimat ini menyatakan keberadaan benda atau orang di su
 Ini adalah kalimat yang menyatakan keberadaan suatu benda dari 2.tempat に Kata Benda が あります／います yang dijadikan topik. Di belakang Kata Benda digunakan は yang diletakkan di paling depan dalam kalimat. Kata Benda adalah hal yang telah diakui oleh kedua belah pihak yaitu si pembicara dan lawan bicara.
 
 ⑩ 東京(とうきょう)ディズニーランドは 千葉県(ちばけん)に あります。
-　Tokyo Diseneyland terletak di prefektur Chiba.
+　Tokyo Disneyland terletak di prefektur Chiba.
 
 ⑪ ミラーさんは 事務所(じむしょ)に います。
 　Sdr. Miller ada di kantor.
 
 ⑫ 東京(とうきょう)ディズニーランドは どこに ありますか。
-　Tokyo Diseneyland terletak di mana?
+　Tokyo Disneyland terletak di mana?
 　……千葉県(ちばけん)に あります。
 　……Terletak di prefektur Chiba.
 
@@ -220,7 +220,7 @@ Ini adalah kalimat yang menyatakan keberadaan suatu benda dari 2.tempat に Kata
 [Perhatian] Pola kalimat ini dapat diganti dengan Kata Benda は tempat です (Pel.3). Untuk ini, perlu hati-hati bahwa di belakang Kata Tanya yang menunjukkan tempat (どこ) dan Kata Benda (ちばけん) tidak dibubuhkan に.
 
 ⑭ 東京(とうきょう)ディズニーランドは どこですか。
-　Di mana Tokyo Diseneyland?
+　Di mana Tokyo Disneyland?
 　……千葉県(ちばけん)です。
 　……Di prefektur Chiba.
 

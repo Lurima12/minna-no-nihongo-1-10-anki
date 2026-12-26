@@ -105,7 +105,7 @@
 
 - **Pramuniaga A:** Selamat datang.
 - **Maria:** Maaf. Di mana tempat jual anggur?
-- **Pramuniaga A:** Di lantai besemen 1.
+- **Pramuniaga A:** Di lantai basement 1.
 - **Maria:** Terima kasih.
 
 *(garis pemisah adegan)*
@@ -131,7 +131,7 @@
 | 7階(かい) | 時計(とけい)・眼鏡(めがね) | jam, kaca mata |
 | 6階(かい) | スポーツ用品(ようひん)・旅行用品(りょこうようひん) | peralatan olahraga, peralatan bepergian |
 | 5階(かい) | 子(こ)ども服(ふく)・おもちゃ・本(ほん)・文房具(ぶんぼうぐ) | pakaian anak, mainan, buku, alat tulis |
-| 4階(かい) | 家具(かぐ)・食器(しょっき)・電化製品(でんかせいひん) | perlengkapan rumah, alat makan, barang eletronik |
+| 4階(かい) | 家具(かぐ)・食器(しょっき)・電化製品(でんかせいひん) | perlengkapan rumah, alat makan, barang elektronik |
 | 3階(がい) | 紳士服(しんしふく) | pakaian pria |
 | 2階(かい) | 婦人服(ふじんふく) | pakaian wanita |
 | 1階(かい) | 靴(くつ)・かばん・アクセサリー・化粧品(けしょうひん) | sepatu, tas, perhiasan, kosmetik |
@@ -149,9 +149,9 @@
 ここ, そこ, あそこ menunjukkan tempat.
 ここ menunjukkan tempat di mana si pembicara berada, そこ menunjukkan tempat di mana lawan bicara berada, dan あそこ menunjukkan tempat yang jauh dari kedua-duanya.
 
-こちら, そちら, あちら menunjukkan arah, tetapi juga dapat dipakai untuk menunjukan tempat yang dapat dilihat oleh mata yang digantikan dengan ここ, そこ, あそこ. Dalam hal ini こちら, そちら, あちら menyatakan perasaan yang lebih sopan.
+こちら, そちら, あちら menunjukkan arah, tetapi juga dapat dipakai untuk menunjukkan tempat yang dapat dilihat oleh mata yang digantikan dengan ここ, そこ, あそこ. Dalam hal ini こちら, そちら, あちら menyatakan perasaan yang lebih sopan.
 
-[Perhatian] Jika si pembicara menganggap bahwa lawan bicaran berada di daerah yang sama, maka tempat di mana kedua-duanya berada dikatakan ここ, tempat yang sedikit jauh dikatakan そこ, dan tempat yang jauh dikatakan あそこ.
+[Perhatian] Jika si pembicara menganggap bahwa lawan bicara berada di daerah yang sama, maka tempat di mana kedua-duanya berada dikatakan ここ, tempat yang sedikit jauh dikatakan そこ, dan tempat yang jauh dikatakan あそこ.
 
 *(Ilustrasi dua kotak: kotak 1 memperlihatkan pembicara di ここ, lawan bicara di そこ, dan あそこ jauh dari keduanya; kotak 2 memperlihatkan keduanya berdiri di ここ, そこ sedikit jauh, dan あそこ lebih jauh.)*
 
@@ -212,7 +212,7 @@ Jika Kata Benda₁ adalah nama negara dan Kata Benda₂ adalah produknya, maka K
 
 ### 6. お～
 
-Prefiks お dibubuhkan pada hal-hal yang bersangkut dengan lawan bicara atau orang pihak ketiga untuk menyatakan rasa hormat dari si pembicara.
+Prefiks お dibubuhkan pada hal-hal yang berkaitan dengan lawan bicara atau orang pihak ketiga untuk menyatakan rasa hormat dari si pembicara.
 
 ⑨ [お]国(くに)は どちらですか。
 　Berasal dari mana?

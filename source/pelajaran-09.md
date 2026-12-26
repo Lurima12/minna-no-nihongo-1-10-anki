@@ -17,9 +17,9 @@
 | のみもの | 飲み物 | minuman |
 | りょうり | 料理 | masakan (～を します: memasak) |
 | スポーツ | | olahraga (～を します: berolahraga) |
-| やきゅう | 野球 | *baseball* ～を します: bermain *baseball*) |
+| やきゅう | 野球 | *baseball* (～を します: bermain *baseball*) |
 | ダンス | | dansa (～を します: berdansa) |
-| りょこう | 旅行 | tamasya (～を します: melalukan perjalanan) |
+| りょこう | 旅行 | tamasya (～を します: melakukan perjalanan) |
 | おんがく | 音楽 | musik |
 | うた | 歌 | lagu |
 | クラシック | | klasik |
@@ -49,7 +49,7 @@
 | たくさん | | banyak |
 | すこし | 少し | sedikit |
 | ぜんぜん | 全然 | sama sekali (diikuti kalimat negatif) |
-| はやく | 早く、速く | dengat cepat |
+| はやく | 早く、速く | dengan cepat |
 | ～から | | karena ～, sebab ～ |
 | どうして | | kenapa |
 
@@ -158,7 +158,7 @@
 | ソフトボール | *softball* | 野球(やきゅう) | *baseball* |
 | サッカー | sepak bola | 卓球(たっきゅう)／ピンポン | ping-pong |
 | ラグビー | *rugby* | 相撲(すもう) | *Sumo* (gulat tradisional Jepang) |
-| バレーボール | voli | 柔道(じゅうどう) | *Judo* (olahraga trasional Jepang) |
+| バレーボール | voli | 柔道(じゅうどう) | *Judo* (olahraga tradisional Jepang) |
 | バスケットボール | basket | 剣道(けんどう) | *Kendo* (olahraga tradisional Jepang) |
 | テニス | tenis | 水泳(すいえい) | renang |
 | ボウリング | *bowling* | | |

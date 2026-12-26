@@ -43,7 +43,7 @@
 | ビデオ | | kaset video, VHS |
 | みせ | 店 | toko |
 | にわ | 庭 | halaman |
-| しゅくだい | 宿題 | pekejaan rumah, PR (～を します: mengerjakan PR) |
+| しゅくだい | 宿題 | pekerjaan rumah, PR (～を します: mengerjakan PR) |
 | テニス | | tenis (～を します: bermain tenis) |
 | サッカー | | sepak bola (～を します: bermain sepak bola) |
 | [お]はなみ | [お]花見 | (O) *Hanami*, menikmati bunga *Sakura* (～を します: melihat dan menikmati bunga *Sakura*) |
@@ -187,7 +187,7 @@
 
 *(Di buku, tiap kelompok ditampilkan dalam gambar sayuran, apel, daging, ikan, dan lain-lain.)*
 
-> Jepang tergantung pada impor dari daerah lain lebih dari setengah makanan yang dikonsumsi oleh warganya. Persentase swasembada pangan adalah sebagai berikut: gandum 59%, sayuran 81%, buah-buahn 38%, daging 56%, dan hasil laut 60% (Hasil penelitian Departemen Kementerian Pertanian, Kehutanan, dan Perikanan, 2010). Swasembada pangan adalah beras yaitu, 100%.
+> Jepang tergantung pada impor dari daerah lain lebih dari setengah makanan yang dikonsumsi oleh warganya. Persentase swasembada pangan adalah sebagai berikut: gandum 59%, sayuran 81%, buah-buahan 38%, daging 56%, dan hasil laut 60% (Hasil penelitian Departemen Kementerian Pertanian, Kehutanan, dan Perikanan, 2010). Swasembada pangan adalah beras yaitu, 100%.
 
 ---
 

@@ -158,7 +158,7 @@ Ketika pindah rumah, merupakan sopan santun untuk memperkenalkan diri kepada tet
 あれ menunjukkan benda yang ada jauh dari pembicara dan lawan bicara.
 
 ① それは 辞書(じしょ)ですか。
-　Apakah ini kamus?
+　Apakah itu kamus?
 
 ② これは だれの 傘(かさ)ですか。
 　Ini payung siapa?

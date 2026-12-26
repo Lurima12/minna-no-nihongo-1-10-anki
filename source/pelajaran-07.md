@@ -28,7 +28,7 @@
 | メール | | *e-mail* |
 | ねんがじょう | 年賀状 | kartu tahun baru |
 | パンチ | | pelubang kertas |
-| ホッチキス | | staplar |
+| ホッチキス | | stapler |
 | セロテープ | | selotip |
 | けしゴム | 消しゴム | penghapus karet |
 | かみ | 紙 | kertas |
@@ -62,7 +62,7 @@
 | 失礼(しつれい)します。 | Permisi. |
 | [～は] いかがですか。 | Bagaimana [～]? (digunakan saat menawarkan sesuatu kepada orang) |
 | いただきます。 | Selamat makan! (diucapkan sebelum minum dan makan makanan) |
-| ごちそうさま[でした]*。 | Terima kaih atas hidangannya. (diucapkan setelah minum dan makan makanan) |
+| ごちそうさま[でした]*。 | Terima kasih atas hidangannya. (diucapkan setelah minum dan makan makanan) |
 
 ---
 
@@ -206,7 +206,7 @@ Pertanyaan ini digunakan ketika menanyakan bagaimana cara mengatakan arti kata a
 
 ### 3. Kata Benda₁ (orang) に Kata Benda₂ を あげます dan lain-lain
 
-Kata Kerja あげます, かします, おしえます dan lain-lainnya menunjukkan arti yang memberi barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan patrikel に.
+Kata Kerja あげます, かします, おしえます dan lain-lainnya menunjukkan arti yang memberi barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan partikel に.
 
 ⑤ [わたしは] 木村(きむら)さんに 花(はな)を あげました。
 　Saya memberikan Sdr. Kimura bunga.
@@ -219,7 +219,7 @@ Kata Kerja あげます, かします, おしえます dan lain-lainnya menunjuk
 
 ### 4. Kata Benda₁ (orang) に Kata Benda₂ を もらいます dan lain-lain
 
-Kata Kerja もらいます, かります, ならいます dan lain-lainnya menunjukkan arti yang menerima barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan patrikel に.
+Kata Kerja もらいます, かります, ならいます dan lain-lainnya menunjukkan arti yang menerima barang atau informasi, dan memerlukan lawan yang diberikan barang atau informasi. Kata Benda₁ (orang) tersebut dibubuhkan dengan partikel に.
 
 ⑧ [わたしは] 山田(やまだ)さんに 花(はな)を もらいました。
 　Saya mendapatkan bunga dari Sdr. Yamada.

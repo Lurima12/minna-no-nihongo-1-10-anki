@@ -77,7 +77,7 @@
 |---|---|
 | ニューヨーク | New York |
 | ペキン | Beijing (北京) |
-| ロサンゼルス | Los Angels |
+| ロサンゼルス | Los Angeles |
 | ロンドン | London |
 | あすか | restoran masakan Jepang fiksi |
 | アップル銀行(ぎんこう) | bank fiksi |
@@ -217,7 +217,7 @@ Untuk menyatakan waktu, dibubuhkan Kata Bantu Bilangan 時(じ), dan 分(ふん)
 ⑤ けさ 6時(じ)に 起(お)きました。
 　Tadi pagi saya bangun pukul enam.
 
-3) Kalimat Tanya tidak mengubah susunan kata, tetapi dibubuhkan か pada akhir kalimat. Kata Tanya diletakkan dibagian yang ingin tanyakan.
+3) Kalimat Tanya tidak mengubah susunan kata, tetapi dibubuhkan か pada akhir kalimat. Kata Tanya diletakkan di bagian yang ingin tanyakan.
 Untuk jawabannya, menjawab dengan mengulang Kata Kerja yang terdapat di dalam kalimat tanya. そうです, ちがいます (Lihat Pel.2) tidak dapat digunakan sebagai jawaban untuk kalimat tanya dari kalimat verbal.
 
 ⑥ きのう 勉強(べんきょう)しましたか。

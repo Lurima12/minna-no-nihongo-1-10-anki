@@ -164,7 +164,7 @@ Daftar hari raya ini berlaku mulai tahun 2021 ke atas. Hari raya pada tahun 2019
 
 *(Di buku, tabel disertai ilustrasi kalender, bendera, kagami mochi, ikan koinobori, dan lintasan lari.)*
 
-> Jika hari libur nasional jatuh pada hari Minggu, maka akan diganti dengan hari Senin. Dari tanggal 29 april sampai 5 mei merupakan hari libur yang disebut dengan ゴールデンウィーク (Minggu Emas). Perusahan-perusahan akan memberikan libur seminggu penuh bagi para karyawan.
+> Jika hari libur nasional jatuh pada hari Minggu, maka akan diganti dengan hari Senin. Dari tanggal 29 april sampai 5 mei merupakan hari libur yang disebut dengan ゴールデンウィーク (Minggu Emas). Perusahaan-perusahaan akan memberikan libur seminggu penuh bagi para karyawan.
 
 ---
 
@@ -187,7 +187,7 @@ Jika menunjukkan pindah, arah pindahnya dinyatakan dengan membubuhkan partikel �
 
 ### 2. どこ[へ]も 行(い)きません／行(い)きませんでした
 
-Apabila ingin menyangkal hal yang ditanyakan oleh Kata Tanya secara total, pembentukkan Kata Kerja negatif dengan membubuhkan partikel も pada Kata Tanya.
+Apabila ingin menyangkal hal yang ditanyakan oleh Kata Tanya secara total, pembentukan Kata Kerja negatif dengan membubuhkan partikel も pada Kata Tanya.
 
 ④ どこ[へ]も 行(い)きません。
 　Tidak pergi ke mana-mana.
