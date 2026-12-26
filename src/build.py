@@ -64,6 +64,7 @@ hr#answer { border:none; height:1px; width:60%; max-width:420px; margin:22px aut
 .prompt-block { margin:4px auto; }
 .rule { max-width:660px; margin:0 auto; }
 .rule p { margin:8px 0; font-size:18.5px; line-height:1.95; text-align:center; }
+.rule hr.rule-sep { border:none; height:1px; width:38%; max-width:150px; margin:14px auto; background:linear-gradient(90deg, transparent, var(--accent) 25%, var(--accent) 75%, transparent); opacity:.5; }
 .tables { margin:14px auto; }
 .tables table { border-collapse:separate; border-spacing:0; margin:0 auto; font-size:18px; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .tables th { background:var(--accent-soft); color:var(--accent); font-weight:600; padding:6px 14px; border-bottom:1px solid var(--line); }
@@ -362,6 +363,7 @@ def render_table_html(tbl):
 
 def render_rule_html(g):
     parts = []
+    seen_numbered = False
     for b in g["body"]:
         t = b["text"].strip()
         if not t:
@@ -370,6 +372,11 @@ def render_rule_html(g):
         # render-time furigana for the single bare kanji in grammar prose (Pel. 4 §1: 分 read ふん)
         t = t.replace("di depan 分,", "di depan 分(ふん),")
         t = bracket_terms_md(t)
+        # short separator line between numbered sub-points (1) 2) 3) ...)
+        if re.match(r"^\d+\)", t):
+            if seen_numbered:
+                parts.append('<hr class="rule-sep">')
+            seen_numbered = True
         parts.append(f"<p>{to_ruby_html(t)}</p>")
     return "".join(parts)
 
