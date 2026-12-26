@@ -1,0 +1,99 @@
+Term,Reading,MeaningID,MeaningEN,Note,Hint,Kanji,Lesson,Section,SourceRow,Tags
+わたし,わたし,saya,I,,,,Pelajaran 01,I-main,11,pelajaran-01 kosakata derived-en
+あなた,あなた,Anda,you,,,,Pelajaran 01,I-main,12,pelajaran-01 kosakata derived-en
+あの <ruby>人<rt>ひと</rt></ruby> (あの <ruby>方<rt>かた</rt></ruby>),あの ひと (あの かた),"orang itu, beliau (あの かた adalah bentuk sopan dari あの ひと)","that person, he/she (polite)",,,あの 人 (あの 方),Pelajaran 01,I-main,13,pelajaran-01 kosakata derived-en
+～さん,～さん,"Sdr. ～, Bapak ～, Ibu ～ (akhiran untuk mengekspresikan kesopanan yang diletakkan di belakang nama orang)",Mr./Ms. ~ (suffix),,,,Pelajaran 01,I-main,14,pelajaran-01 kosakata derived-en
+～ちゃん,～ちゃん,(akhiran yang dipakai untuk anak laki-laki dan anak perempuan sebagai pengganti ～さん yang diletakkan di belakang nama anak),~-chan (child suffix),,,,Pelajaran 01,I-main,15,pelajaran-01 kosakata derived-en
+～<ruby>人<rt>じん</rt></ruby>,～じん,orang ～ (akhiran yang menyatakan warga negara. Contoh: アメリカじん (orang Amerika Serikat)),~-jin (nationality suffix),,,～人,Pelajaran 01,I-main,16,pelajaran-01 kosakata derived-en
+<ruby>先生<rt>せんせい</rt></ruby>,せんせい,"guru, dosen (tidak dipakai jika menyebutkan pekerjaan sendiri)","teacher, lecturer (not for oneself)",,,先生,Pelajaran 01,I-main,17,pelajaran-01 kosakata derived-en
+<ruby>教師<rt>きょうし</rt></ruby>,きょうし,"guru, dosen","teacher, lecturer",,,教師,Pelajaran 01,I-main,18,pelajaran-01 kosakata derived-en
+<ruby>学生<rt>がくせい</rt></ruby>,がくせい,mahasiswa,student (university),,,学生,Pelajaran 01,I-main,19,pelajaran-01 kosakata derived-en
+<ruby>会社員<rt>かいしゃいん</rt></ruby>,かいしゃいん,karyawan perusahaan,company employee,,,会社員,Pelajaran 01,I-main,20,pelajaran-01 kosakata derived-en
+<ruby>社員<rt>しゃいん</rt></ruby>,しゃいん,karyawan perusahaan (dipakai bersama dengan nama perusahaan. Contoh: IMC の しゃいん (karyawan perusahaan IMC)),company employee (with company name),,,社員,Pelajaran 01,I-main,21,pelajaran-01 kosakata derived-en
+<ruby>銀行員<rt>ぎんこういん</rt></ruby>,ぎんこういん,pegawai bank,bank employee,,,銀行員,Pelajaran 01,I-main,22,pelajaran-01 kosakata derived-en
+<ruby>医者<rt>いしゃ</rt></ruby>,いしゃ,dokter,doctor,,,医者,Pelajaran 01,I-main,23,pelajaran-01 kosakata derived-en
+<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>,けんきゅうしゃ,peneliti,researcher,,,研究者,Pelajaran 01,I-main,24,pelajaran-01 kosakata derived-en
+<ruby>大学<rt>だいがく</rt></ruby>,だいがく,universitas,university,,,大学,Pelajaran 01,I-main,25,pelajaran-01 kosakata derived-en
+<ruby>病院<rt>びょういん</rt></ruby>,びょういん,rumah sakit,hospital,,,病院,Pelajaran 01,I-main,26,pelajaran-01 kosakata derived-en
+だれ (どなた),だれ (どなた),siapa (どなた adalah bentuk sopan dari だれ),who (polite: どなた),,,,Pelajaran 01,I-main,27,pelajaran-01 kosakata derived-en
+―<ruby>歳<rt>さい</rt></ruby>,―さい,― tahun,~ years old,,,―歳,Pelajaran 01,I-main,28,pelajaran-01 kosakata derived-en
+<ruby>何歳<rt>なんさい</rt></ruby>,なんさい (おいくつ),umur berapa (おいくつ adalah bentuk sopan dari なんさい),how old (polite: おいくつ),,,何歳,Pelajaran 01,I-main,29,pelajaran-01 kosakata derived-en
+はい,はい,ya,yes,,,,Pelajaran 01,I-main,30,pelajaran-01 kosakata derived-en
+いいえ,いいえ,"tidak, bukan","no, not",,,,Pelajaran 01,I-main,31,pelajaran-01 kosakata derived-en
+<ruby>初<rt>はじ</rt></ruby>めまして。,はじめまして。,Perkenalkan. (ucapan salam pada waktu pertama kali berkenalan),Nice to meet you. (first meeting),,,,Pelajaran 01,練習 C,37,pelajaran-01 ungkapan derived-en
+～から <ruby>来<rt>き</rt></ruby>ました。,～から きました。,"datang dari ～, berasal dari ～",I came from ~,,,,Pelajaran 01,練習 C,38,pelajaran-01 ungkapan derived-en
+[どうぞ] よろしく [お<ruby>願<rt>ねが</rt></ruby>いします]。,[どうぞ] よろしく [おねがいします]。,Salam kenal. (ucapan terakhir untuk perkenalkan diri),Nice to meet you. (closing),,,,Pelajaran 01,練習 C,39,pelajaran-01 ungkapan derived-en
+<ruby>失礼<rt>しつれい</rt></ruby>ですが,しつれいですが,"permisi, maaf (digunakan ketika bertanya tentang hal yang pribadi seperti nama, alamat dan sebagainya)",Excuse me (asking something personal),,,,Pelajaran 01,練習 C,40,pelajaran-01 ungkapan derived-en
+お<ruby>名前<rt>なまえ</rt></ruby>は？,おなまえは？,Siapa namanya?,What is your name?,,,,Pelajaran 01,練習 C,41,pelajaran-01 ungkapan derived-en
+こちらは ～さんです。,こちらは ～さんです。,"Ini Bapak ～./Ini Ibu, Sdr. ～.",This is Mr./Ms. ~,,,,Pelajaran 01,練習 C,42,pelajaran-01 ungkapan derived-en
+アメリカ,アメリカ,Amerika Serikat,United States,,,,Pelajaran 01,練習 C,48,pelajaran-01 ungkapan derived-en
+イギリス,イギリス,Inggris,United Kingdom,,,,Pelajaran 01,練習 C,49,pelajaran-01 ungkapan derived-en
+インド,インド,India,India,,,,Pelajaran 01,練習 C,50,pelajaran-01 ungkapan derived-en
+インドネシア,インドネシア,Indonesia,Indonesia,,,,Pelajaran 01,練習 C,51,pelajaran-01 ungkapan derived-en
+<ruby>韓国<rt>かんこく</rt></ruby>,かんこく,Korea Selatan,South Korea,,,,Pelajaran 01,練習 C,52,pelajaran-01 ungkapan derived-en
+タイ,タイ,Thailand,Thailand,,,,Pelajaran 01,練習 C,53,pelajaran-01 ungkapan derived-en
+<ruby>中国<rt>ちゅうごく</rt></ruby>,ちゅうごく,Cina,China,,,,Pelajaran 01,練習 C,54,pelajaran-01 ungkapan derived-en
+ドイツ,ドイツ,Jerman,Germany,,,,Pelajaran 01,練習 C,55,pelajaran-01 ungkapan derived-en
+<ruby>日本<rt>にほん</rt></ruby>,にほん,Jepang,Japan,,,,Pelajaran 01,練習 C,56,pelajaran-01 ungkapan derived-en
+ブラジル,ブラジル,Brasil,Brazil,,,,Pelajaran 01,練習 C,57,pelajaran-01 ungkapan derived-en
+IMC／パワー<ruby>電気<rt>でんき</rt></ruby>／ブラジルエアー,IMC／パワーでんき／ブラジルエアー,perusahaan fiksi,fictional companies,,,,Pelajaran 01,練習 C,61,pelajaran-01 ungkapan derived-en
+AKC,AKC,organisasi fiksi,fictional organization,,,,Pelajaran 01,練習 C,62,pelajaran-01 ungkapan derived-en
+<ruby>神戸病院<rt>こうべびょういん</rt></ruby>,こうべびょういん,rumah sakit fiksi,fictional hospital,,,,Pelajaran 01,練習 C,63,pelajaran-01 ungkapan derived-en
+さくら<ruby>大学<rt>だいがく</rt></ruby>／<ruby>富士大学<rt>ふじだいがく</rt></ruby>,さくらだいがく／ふじだいがく,universitas fiksi,fictional universities,,,,Pelajaran 01,練習 C,64,pelajaran-01 ungkapan derived-en
+アメリカ<ruby>人<rt>じん</rt></ruby>,アメリカじん,orang Amerika Serikat,American (person),,,アメリカ人,Pelajaran 01,negara,116,pelajaran-01 referensi derived-en derived
+<ruby>英語<rt>えいご</rt></ruby>,えいご,bahasa Inggris,English (language),,,英語,Pelajaran 01,negara,116,pelajaran-01 referensi derived-en
+イギリス<ruby>人<rt>じん</rt></ruby>,イギリスじん,orang Inggris,British (person),,,イギリス人,Pelajaran 01,negara,117,pelajaran-01 referensi derived-en derived
+イタリア,イタリア,Italia,Italy,,,,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en
+イタリア<ruby>人<rt>じん</rt></ruby>,イタリアじん,orang Italia,Italian (person),,,イタリア人,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en derived
+イタリア<ruby>語<rt>ご</rt></ruby>,イタリアご,bahasa Italia,Italian (language),,,イタリア語,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en
+イラン,イラン,Iran,Iran,,,,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en
+イラン<ruby>人<rt>じん</rt></ruby>,イランじん,orang Iran,Iranian (person),,,イラン人,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en derived
+ペルシア<ruby>語<rt>ご</rt></ruby>,ペルシアご,bahasa Persia,Persian (language),,,ペルシア語,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en
+インド<ruby>人<rt>じん</rt></ruby>,インドじん,orang India,Indian (person),,,インド人,Pelajaran 01,negara,120,pelajaran-01 referensi derived-en derived
+ヒンディー<ruby>語<rt>ご</rt></ruby>,ヒンディーご,bahasa India,Hindi (language),,,ヒンディー語,Pelajaran 01,negara,120,pelajaran-01 referensi derived-en
+インドネシア<ruby>人<rt>じん</rt></ruby>,インドネシアじん,orang Indonesia,Indonesian (person),,,インドネシア人,Pelajaran 01,negara,121,pelajaran-01 referensi derived-en derived
+インドネシア<ruby>語<rt>ご</rt></ruby>,インドネシアご,bahasa Indonesia,Indonesian (language),,,インドネシア語,Pelajaran 01,negara,121,pelajaran-01 referensi derived-en
+エジプト,エジプト,Mesir,Egypt,,,,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en
+エジプト<ruby>人<rt>じん</rt></ruby>,エジプトじん,orang Mesir,Egyptian (person),,,エジプト人,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en derived
+アラビア<ruby>語<rt>ご</rt></ruby>,アラビアご,bahasa Arab,Arabic (language),,,アラビア語,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en
+オーストラリア,オーストラリア,Australia,Australia,,,,Pelajaran 01,negara,123,pelajaran-01 referensi derived-en
+オーストラリア<ruby>人<rt>じん</rt></ruby>,オーストラリアじん,orang Australia,Australian (person),,,オーストラリア人,Pelajaran 01,negara,123,pelajaran-01 referensi derived-en derived
+カナダ,カナダ,Kanada,Canada,,,,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en
+カナダ<ruby>人<rt>じん</rt></ruby>,カナダじん,orang Kanada,Canadian (person),,,カナダ人,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en derived
+フランス<ruby>語<rt>ご</rt></ruby>,フランスご,bahasa Perancis,French (language),,,フランス語,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en
+<ruby>韓国人<rt>かんこくじん</rt></ruby>,かんこくじん,orang Korea Selatan,Korean (person),,,韓国人,Pelajaran 01,negara,125,pelajaran-01 referensi derived-en derived
+<ruby>韓国語<rt>かんこくご</rt></ruby>,かんこくご,bahasa Korea,Korean (language),,,韓国語,Pelajaran 01,negara,125,pelajaran-01 referensi derived-en
+サウジアラビア,サウジアラビア,Arab Saudi,Saudi Arabia,,,,Pelajaran 01,negara,126,pelajaran-01 referensi derived-en
+サウジアラビア<ruby>人<rt>じん</rt></ruby>,サウジアラビアじん,orang Arab Saudi,Saudi (person),,,サウジアラビア人,Pelajaran 01,negara,126,pelajaran-01 referensi derived-en derived
+シンガポール,シンガポール,Singapura,Singapore,,,,Pelajaran 01,negara,127,pelajaran-01 referensi derived-en
+シンガポール<ruby>人<rt>じん</rt></ruby>,シンガポールじん,orang Singapura,Singaporean (person),,,シンガポール人,Pelajaran 01,negara,127,pelajaran-01 referensi derived-en derived
+スペイン,スペイン,Spanyol,Spain,,,,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en
+スペイン<ruby>人<rt>じん</rt></ruby>,スペインじん,orang Spanyol,Spanish (person),,,スペイン人,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en derived
+スペイン<ruby>語<rt>ご</rt></ruby>,スペインご,bahasa Spanyol,Spanish (language),,,スペイン語,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en
+タイ<ruby>人<rt>じん</rt></ruby>,タイじん,orang Thailand,Thai (person),,,タイ人,Pelajaran 01,negara,129,pelajaran-01 referensi derived-en derived
+タイ<ruby>語<rt>ご</rt></ruby>,タイご,bahasa Thailand,Thai (language),,,タイ語,Pelajaran 01,negara,129,pelajaran-01 referensi derived-en
+<ruby>中国人<rt>ちゅうごくじん</rt></ruby>,ちゅうごくじん,orang Cina,Chinese (person),,,中国人,Pelajaran 01,negara,130,pelajaran-01 referensi derived-en derived
+<ruby>中国語<rt>ちゅうごくご</rt></ruby>,ちゅうごくご,bahasa Cina,Chinese (language),,,中国語,Pelajaran 01,negara,130,pelajaran-01 referensi derived-en
+ドイツ<ruby>人<rt>じん</rt></ruby>,ドイツじん,orang Jerman,German (person),,,ドイツ人,Pelajaran 01,negara,131,pelajaran-01 referensi derived-en derived
+ドイツ<ruby>語<rt>ご</rt></ruby>,ドイツご,bahasa Jerman,German (language),,,ドイツ語,Pelajaran 01,negara,131,pelajaran-01 referensi derived-en
+<ruby>日本人<rt>にほんじん</rt></ruby>,にほんじん,orang Jepang,Japanese (person),,,日本人,Pelajaran 01,negara,132,pelajaran-01 referensi derived-en derived
+<ruby>日本語<rt>にほんご</rt></ruby>,にほんご,bahasa Jepang,Japanese (language),,,日本語,Pelajaran 01,negara,132,pelajaran-01 referensi derived-en
+フランス,フランス,Perancis,France,,,,Pelajaran 01,negara,133,pelajaran-01 referensi derived-en
+フランス<ruby>人<rt>じん</rt></ruby>,フランスじん,orang Perancis,French (person),,,フランス人,Pelajaran 01,negara,133,pelajaran-01 referensi derived-en derived
+フィリピン,フィリピン,Filipina,Philippines,,,,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en
+フィリピン<ruby>人<rt>じん</rt></ruby>,フィリピンじん,orang Filipina,Filipino (person),,,フィリピン人,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en derived
+フィリピノ<ruby>語<rt>ご</rt></ruby>,フィリピノご,bahasa Filipina,Filipino (language),,,フィリピノ語,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en
+ブラジル,ブラジル,Brazil,Brazil,,,,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en
+ブラジル<ruby>人<rt>じん</rt></ruby>,ブラジルじん,orang Brazil,Brazilian (person),,,ブラジル人,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en derived
+ポルトガル<ruby>語<rt>ご</rt></ruby>,ポルトガルご,bahasa Portugis,Portuguese (language),,,ポルトガル語,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en
+ベトナム,ベトナム,Vietnam,Vietnam,,,,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en
+ベトナム<ruby>人<rt>じん</rt></ruby>,ベトナムじん,orang Vietnam,Vietnamese (person),,,ベトナム人,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en derived
+ベトナム<ruby>語<rt>ご</rt></ruby>,ベトナムご,bahasa Vietnam,Vietnamese (language),,,ベトナム語,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en
+マレーシア,マレーシア,Malaysia,Malaysia,,,,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en
+マレーシア<ruby>人<rt>じん</rt></ruby>,マレーシアじん,orang Malaysia,Malaysian (person),,,マレーシア人,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en derived
+マレーシア<ruby>語<rt>ご</rt></ruby>,マレーシアご,bahasa Malaysia,Malaysian (language),,,マレーシア語,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en
+メキシコ,メキシコ,Meksiko,Mexico,,,,Pelajaran 01,negara,138,pelajaran-01 referensi derived-en
+メキシコ<ruby>人<rt>じん</rt></ruby>,メキシコじん,orang Meksiko,Mexican (person),,,メキシコ人,Pelajaran 01,negara,138,pelajaran-01 referensi derived-en derived
+ロシア,ロシア,Rusia,Russia,,,,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en
+ロシア<ruby>人<rt>じん</rt></ruby>,ロシアじん,orang Rusia,Russian (person),,,ロシア人,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en derived
+ロシア<ruby>語<rt>ご</rt></ruby>,ロシアご,bahasa Rusia,Russian (language),,,ロシア語,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en

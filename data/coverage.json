@@ -1,0 +1,124 @@
+{
+ "lessons": {
+  "1": {
+   "vocab": 98,
+   "vocab_two_way": 98,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 212,
+   "source_vocab_rows": 98,
+   "source_grammar_sections": 6
+  },
+  "2": {
+   "vocab": 66,
+   "vocab_two_way": 46,
+   "vocab_one_way": 20,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 131,
+   "source_vocab_rows": 66,
+   "source_grammar_sections": 8
+  },
+  "3": {
+   "vocab": 60,
+   "vocab_two_way": 60,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 4,
+   "jlpt": 4,
+   "cards": 134,
+   "source_vocab_rows": 60,
+   "source_grammar_sections": 6
+  },
+  "4": {
+   "vocab": 71,
+   "vocab_two_way": 71,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 158,
+   "source_vocab_rows": 71,
+   "source_grammar_sections": 6
+  },
+  "5": {
+   "vocab": 77,
+   "vocab_two_way": 77,
+   "vocab_one_way": 0,
+   "pola": 7,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 172,
+   "source_vocab_rows": 77,
+   "source_grammar_sections": 7
+  },
+  "6": {
+   "vocab": 97,
+   "vocab_two_way": 95,
+   "vocab_one_way": 2,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 211,
+   "source_vocab_rows": 97,
+   "source_grammar_sections": 8
+  },
+  "7": {
+   "vocab": 81,
+   "vocab_two_way": 81,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 178,
+   "source_vocab_rows": 81,
+   "source_grammar_sections": 6
+  },
+  "8": {
+   "vocab": 85,
+   "vocab_two_way": 85,
+   "vocab_one_way": 0,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 189,
+   "source_vocab_rows": 85,
+   "source_grammar_sections": 8
+  },
+  "9": {
+   "vocab": 85,
+   "vocab_two_way": 85,
+   "vocab_one_way": 0,
+   "pola": 5,
+   "rumpang": 5,
+   "jlpt": 4,
+   "cards": 184,
+   "source_vocab_rows": 85,
+   "source_grammar_sections": 5
+  },
+  "10": {
+   "vocab": 59,
+   "vocab_two_way": 59,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 134,
+   "source_vocab_rows": 59,
+   "source_grammar_sections": 6
+  }
+ },
+ "totals": {
+  "notes": 946,
+  "cards": 1703,
+  "by_kind": {
+   "vocab": 779,
+   "pola": 66,
+   "rumpang": 61,
+   "jlpt": 40
+  }
+ }
+}

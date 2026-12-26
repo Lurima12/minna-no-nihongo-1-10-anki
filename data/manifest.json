@@ -1,0 +1,368 @@
+{
+ "root_deck": "Minna no Nihongo I (1–10)",
+ "notes_total": 946,
+ "cards_total": 1703,
+ "counts_by_kind": {
+  "vocab": 779,
+  "pola": 66,
+  "rumpang": 61,
+  "jlpt": 40
+ },
+ "models": {
+  "kosakata": {
+   "id": 4711285010418102244,
+   "name": "Minna Kosakata (2 arah)"
+  },
+  "kosakata1": {
+   "id": 4861799386589525789,
+   "name": "Minna Kosakata (JP → ID)"
+  },
+  "pola": {
+   "id": 3416406319918648030,
+   "name": "Minna Grammar — Pola"
+  },
+  "rumpang": {
+   "id": 438745549383311554,
+   "name": "Minna Grammar — Rumpang"
+  },
+  "jlpt": {
+   "id": 2420553179359398678,
+   "name": "Minna JLPT Simulasi"
+  }
+ },
+ "deck_ids": {
+  "Minna no Nihongo I (1–10)": 555331538016080504,
+  "Minna no Nihongo I (1–10)::Pelajaran 01": 2752420914932567224,
+  "Minna no Nihongo I (1–10)::Pelajaran 01::Kosakata": 8532625869986542,
+  "Minna no Nihongo I (1–10)::Pelajaran 01::Grammar": 7136634382671629307,
+  "Minna no Nihongo I (1–10)::Pelajaran 01::Simulasi JLPT": 6313035883074036213,
+  "Minna no Nihongo I (1–10)::Pelajaran 02": 73453430836584536,
+  "Minna no Nihongo I (1–10)::Pelajaran 02::Kosakata": 5421527868402276621,
+  "Minna no Nihongo I (1–10)::Pelajaran 02::Grammar": 631875887388745054,
+  "Minna no Nihongo I (1–10)::Pelajaran 02::Simulasi JLPT": 5383140571525957595,
+  "Minna no Nihongo I (1–10)::Pelajaran 03": 327503485462035064,
+  "Minna no Nihongo I (1–10)::Pelajaran 03::Kosakata": 2889063496653252355,
+  "Minna no Nihongo I (1–10)::Pelajaran 03::Grammar": 5680334617699829639,
+  "Minna no Nihongo I (1–10)::Pelajaran 03::Simulasi JLPT": 6710211785436237135,
+  "Minna no Nihongo I (1–10)::Pelajaran 04": 4588261073681617689,
+  "Minna no Nihongo I (1–10)::Pelajaran 04::Kosakata": 3281893661778762366,
+  "Minna no Nihongo I (1–10)::Pelajaran 04::Grammar": 6264408107747902269,
+  "Minna no Nihongo I (1–10)::Pelajaran 04::Simulasi JLPT": 6328239265724121440,
+  "Minna no Nihongo I (1–10)::Pelajaran 05": 1348611765867035502,
+  "Minna no Nihongo I (1–10)::Pelajaran 05::Kosakata": 8034770889933770115,
+  "Minna no Nihongo I (1–10)::Pelajaran 05::Grammar": 5046860783603400987,
+  "Minna no Nihongo I (1–10)::Pelajaran 05::Simulasi JLPT": 203410961542691024,
+  "Minna no Nihongo I (1–10)::Pelajaran 06": 4910010378401677422,
+  "Minna no Nihongo I (1–10)::Pelajaran 06::Kosakata": 7295270201400588174,
+  "Minna no Nihongo I (1–10)::Pelajaran 06::Grammar": 1569204980731441962,
+  "Minna no Nihongo I (1–10)::Pelajaran 06::Simulasi JLPT": 6579710958875488284,
+  "Minna no Nihongo I (1–10)::Pelajaran 07": 7080143287424534864,
+  "Minna no Nihongo I (1–10)::Pelajaran 07::Kosakata": 1631898161323925579,
+  "Minna no Nihongo I (1–10)::Pelajaran 07::Grammar": 3596732761219622663,
+  "Minna no Nihongo I (1–10)::Pelajaran 07::Simulasi JLPT": 7374359949269524008,
+  "Minna no Nihongo I (1–10)::Pelajaran 08": 7992048343123206081,
+  "Minna no Nihongo I (1–10)::Pelajaran 08::Kosakata": 1936676347771627174,
+  "Minna no Nihongo I (1–10)::Pelajaran 08::Grammar": 150230971862101669,
+  "Minna no Nihongo I (1–10)::Pelajaran 08::Simulasi JLPT": 1987696367073857276,
+  "Minna no Nihongo I (1–10)::Pelajaran 09": 4561076302495952155,
+  "Minna no Nihongo I (1–10)::Pelajaran 09::Kosakata": 8600586614408858562,
+  "Minna no Nihongo I (1–10)::Pelajaran 09::Grammar": 7225584096258140360,
+  "Minna no Nihongo I (1–10)::Pelajaran 09::Simulasi JLPT": 7155133281824235120,
+  "Minna no Nihongo I (1–10)::Pelajaran 10": 8509434064034139968,
+  "Minna no Nihongo I (1–10)::Pelajaran 10::Kosakata": 2681301962238104085,
+  "Minna no Nihongo I (1–10)::Pelajaran 10::Grammar": 2143974518788586453,
+  "Minna no Nihongo I (1–10)::Pelajaran 10::Simulasi JLPT": 8290179417340798634
+ },
+ "apkg": "export/minna-1-10.apkg",
+ "apkg_sha256": "dbd9427118e008437ef99456a11038c7c326822ddb91b43de7e3f6fddb09edaa",
+ "csv": [
+  {
+   "file": "csv/kosakata_all.csv",
+   "rows": 779
+  },
+  {
+   "file": "csv/kosakata_L01.csv",
+   "rows": 98
+  },
+  {
+   "file": "csv/kosakata_L02.csv",
+   "rows": 66
+  },
+  {
+   "file": "csv/kosakata_L03.csv",
+   "rows": 60
+  },
+  {
+   "file": "csv/kosakata_L04.csv",
+   "rows": 71
+  },
+  {
+   "file": "csv/kosakata_L05.csv",
+   "rows": 77
+  },
+  {
+   "file": "csv/kosakata_L06.csv",
+   "rows": 97
+  },
+  {
+   "file": "csv/kosakata_L07.csv",
+   "rows": 81
+  },
+  {
+   "file": "csv/kosakata_L08.csv",
+   "rows": 85
+  },
+  {
+   "file": "csv/kosakata_L09.csv",
+   "rows": 85
+  },
+  {
+   "file": "csv/kosakata_L10.csv",
+   "rows": 59
+  },
+  {
+   "file": "csv/pola_all.csv",
+   "rows": 66
+  },
+  {
+   "file": "csv/pola_L01.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L02.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/pola_L03.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L04.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L05.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/pola_L06.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/pola_L07.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/pola_L08.csv",
+   "rows": 8
+  },
+  {
+   "file": "csv/pola_L09.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/pola_L10.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/rumpang_all.csv",
+   "rows": 61
+  },
+  {
+   "file": "csv/rumpang_L01.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/rumpang_L02.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/rumpang_L03.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/rumpang_L04.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/rumpang_L05.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/rumpang_L06.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/rumpang_L07.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/rumpang_L08.csv",
+   "rows": 7
+  },
+  {
+   "file": "csv/rumpang_L09.csv",
+   "rows": 5
+  },
+  {
+   "file": "csv/rumpang_L10.csv",
+   "rows": 6
+  },
+  {
+   "file": "csv/jlpt_all.csv",
+   "rows": 40
+  },
+  {
+   "file": "csv/jlpt_L01.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L02.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L03.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L04.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L05.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L06.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L07.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L08.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L09.csv",
+   "rows": 4
+  },
+  {
+   "file": "csv/jlpt_L10.csv",
+   "rows": 4
+  }
+ ],
+ "lessons": {
+  "1": {
+   "vocab": 98,
+   "vocab_two_way": 98,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 212,
+   "source_vocab_rows": 98,
+   "source_grammar_sections": 6
+  },
+  "2": {
+   "vocab": 66,
+   "vocab_two_way": 46,
+   "vocab_one_way": 20,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 131,
+   "source_vocab_rows": 66,
+   "source_grammar_sections": 8
+  },
+  "3": {
+   "vocab": 60,
+   "vocab_two_way": 60,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 4,
+   "jlpt": 4,
+   "cards": 134,
+   "source_vocab_rows": 60,
+   "source_grammar_sections": 6
+  },
+  "4": {
+   "vocab": 71,
+   "vocab_two_way": 71,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 158,
+   "source_vocab_rows": 71,
+   "source_grammar_sections": 6
+  },
+  "5": {
+   "vocab": 77,
+   "vocab_two_way": 77,
+   "vocab_one_way": 0,
+   "pola": 7,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 172,
+   "source_vocab_rows": 77,
+   "source_grammar_sections": 7
+  },
+  "6": {
+   "vocab": 97,
+   "vocab_two_way": 95,
+   "vocab_one_way": 2,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 211,
+   "source_vocab_rows": 97,
+   "source_grammar_sections": 8
+  },
+  "7": {
+   "vocab": 81,
+   "vocab_two_way": 81,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 178,
+   "source_vocab_rows": 81,
+   "source_grammar_sections": 6
+  },
+  "8": {
+   "vocab": 85,
+   "vocab_two_way": 85,
+   "vocab_one_way": 0,
+   "pola": 8,
+   "rumpang": 7,
+   "jlpt": 4,
+   "cards": 189,
+   "source_vocab_rows": 85,
+   "source_grammar_sections": 8
+  },
+  "9": {
+   "vocab": 85,
+   "vocab_two_way": 85,
+   "vocab_one_way": 0,
+   "pola": 5,
+   "rumpang": 5,
+   "jlpt": 4,
+   "cards": 184,
+   "source_vocab_rows": 85,
+   "source_grammar_sections": 5
+  },
+  "10": {
+   "vocab": 59,
+   "vocab_two_way": 59,
+   "vocab_one_way": 0,
+   "pola": 6,
+   "rumpang": 6,
+   "jlpt": 4,
+   "cards": 134,
+   "source_vocab_rows": 59,
+   "source_grammar_sections": 6
+  }
+ }
+}

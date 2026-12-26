@@ -1,0 +1,67 @@
+Term,Reading,MeaningID,MeaningEN,Note,Hint,Kanji,Lesson,Section,SourceRow,Tags
+これ,これ,ini (benda yang ada di dekat si pembicara),this (near speaker),,,,Pelajaran 02,I-main,11,pelajaran-02 kosakata derived-en
+それ,それ,itu (benda yang ada di dekat lawan bicara),that (near listener),,,,Pelajaran 02,I-main,12,pelajaran-02 kosakata derived-en
+あれ,あれ,itu (benda yang ada jauh dari si pembicara dan lawan bicara),that over there (far from both),,,,Pelajaran 02,I-main,13,pelajaran-02 kosakata derived-en
+この ～,この ～,～ ini (menerangkan benda atau orang yang ada di dekat si pembicara.),this ~ (before noun),,,,Pelajaran 02,I-main,14,pelajaran-02 kosakata derived-en
+その ～,その ～,～ itu (menerangkan benda atau orang yang ada di dekat lawan bicara.),that ~ (near listener),,,,Pelajaran 02,I-main,15,pelajaran-02 kosakata derived-en
+あの ～,あの ～,～ itu (menerangkan benda atau orang yang ada jauh dari si pembicara dan lawan bicara.),that ~ over there,,,,Pelajaran 02,I-main,16,pelajaran-02 kosakata derived-en
+<ruby>本<rt>ほん</rt></ruby>,ほん,buku,book,,,本,Pelajaran 02,I-main,20,pelajaran-02 kosakata derived-en
+<ruby>辞書<rt>じしょ</rt></ruby>,じしょ,kamus,dictionary,,,辞書,Pelajaran 02,I-main,21,pelajaran-02 kosakata derived-en
+<ruby>雑誌<rt>ざっし</rt></ruby>,ざっし,majalah,magazine,,,雑誌,Pelajaran 02,I-main,22,pelajaran-02 kosakata derived-en
+<ruby>新聞<rt>しんぶん</rt></ruby>,しんぶん,"koran, surat kabar",newspaper,,,新聞,Pelajaran 02,I-main,23,pelajaran-02 kosakata derived-en
+ノート,ノート,"buku tulis, buku catatan",notebook,,,,Pelajaran 02,I-main,24,pelajaran-02 kosakata derived-en
+<ruby>手帳<rt>てちょう</rt></ruby>,てちょう,buku agenda,"pocket planner, organizer",,,手帳,Pelajaran 02,I-main,25,pelajaran-02 kosakata derived-en
+<ruby>名刺<rt>めいし</rt></ruby>,めいし,kartu nama,business card,,,名刺,Pelajaran 02,I-main,26,pelajaran-02 kosakata derived-en
+カード,カード,kartu,card,,,,Pelajaran 02,I-main,27,pelajaran-02 kosakata derived-en
+<ruby>鉛筆<rt>えんぴつ</rt></ruby>,えんぴつ,pensil,pencil,,,鉛筆,Pelajaran 02,I-main,28,pelajaran-02 kosakata derived-en
+ボールペン,ボールペン,bolpoin,ballpoint pen,,,,Pelajaran 02,I-main,29,pelajaran-02 kosakata derived-en
+シャープペンシル,シャープペンシル,"pensil mekanik, pensil isi ulang",mechanical pencil,,,,Pelajaran 02,I-main,30,pelajaran-02 kosakata derived-en
+かぎ,かぎ,kunci,key,,,,Pelajaran 02,I-main,31,pelajaran-02 kosakata derived-en
+<ruby>時計<rt>とけい</rt></ruby>,とけい,"jam, arloji","watch, clock",,,時計,Pelajaran 02,I-main,32,pelajaran-02 kosakata derived-en
+<ruby>傘<rt>かさ</rt></ruby>,かさ,payung,umbrella,,,傘,Pelajaran 02,I-main,33,pelajaran-02 kosakata derived-en
+かばん,かばん,tas,bag,,,,Pelajaran 02,I-main,34,pelajaran-02 kosakata derived-en
+CD,CD,CD,CD,,,,Pelajaran 02,I-main,35,pelajaran-02 kosakata derived-en
+テレビ,テレビ,televisi,television,,,,Pelajaran 02,I-main,36,pelajaran-02 kosakata derived-en
+ラジオ,ラジオ,radio,radio,,,,Pelajaran 02,I-main,37,pelajaran-02 kosakata derived-en
+カメラ,カメラ,kamera,camera,,,,Pelajaran 02,I-main,38,pelajaran-02 kosakata derived-en
+コンピューター,コンピューター,"komputer, PC",computer,,,,Pelajaran 02,I-main,39,pelajaran-02 kosakata derived-en
+<ruby>車<rt>くるま</rt></ruby>,くるま,mobil,car,,,車,Pelajaran 02,I-main,40,pelajaran-02 kosakata derived-en
+<ruby>机<rt>つくえ</rt></ruby>,つくえ,"meja, meja tulis",desk,,,机,Pelajaran 02,I-main,41,pelajaran-02 kosakata derived-en
+いす,いす,kursi,chair,,,,Pelajaran 02,I-main,42,pelajaran-02 kosakata derived-en
+チョコレート,チョコレート,coklat,chocolate,,,,Pelajaran 02,I-main,43,pelajaran-02 kosakata derived-en
+コーヒー,コーヒー,kopi,coffee,,,,Pelajaran 02,I-main,44,pelajaran-02 kosakata derived-en
+[お]<ruby>土産<rt>みやげ</rt></ruby>,[お]みやげ,oleh-oleh,souvenir,,,[お]土産,Pelajaran 02,I-main,45,pelajaran-02 kosakata derived-en
+<ruby>英語<rt>えいご</rt></ruby>,えいご,bahasa Inggris,English (language),,,英語,Pelajaran 02,I-main,46,pelajaran-02 kosakata derived-en
+<ruby>日本語<rt>にほんご</rt></ruby>,にほんご,bahasa Jepang,Japanese (language),,,日本語,Pelajaran 02,I-main,47,pelajaran-02 kosakata derived-en
+～<ruby>語<rt>ご</rt></ruby>,～ご,bahasa ～,~ language,,,～語,Pelajaran 02,I-main,48,pelajaran-02 kosakata derived-en
+<ruby>何<rt>なん</rt></ruby>,なん,apa,what,,,何,Pelajaran 02,I-main,49,pelajaran-02 kosakata derived-en
+そう,そう,begitu,"so, that's right",,,,Pelajaran 02,I-main,50,pelajaran-02 kosakata derived-en
+あのう,あのう,Eee… (ungkapan yang digunakan kepada lawan bicara dalam perasaan ragu-ragu),"um, well...",,,,Pelajaran 02,練習 C,56,pelajaran-02 ungkapan derived-en
+えっ,えっ,Eh (dipakai ketika mendengar sesuatu yang di luar dugaan),oh? (surprise),,,,Pelajaran 02,練習 C,57,pelajaran-02 ungkapan derived-en
+どうぞ。,どうぞ。,Silakan. (digunakan ketika menawarkan sesuatu (barang)),"here you are, please",,,,Pelajaran 02,練習 C,58,pelajaran-02 ungkapan derived-en
+[どうも] ありがとう [ございます]。,[どうも] ありがとう [ございます]。,Terima kasih (banyak).,thank you (very much),,,,Pelajaran 02,練習 C,59,pelajaran-02 ungkapan derived-en
+そうですか。,そうですか。,"O, begitu./O, ya.","I see, is that so?",,,,Pelajaran 02,練習 C,60,pelajaran-02 ungkapan derived-en
+<ruby>違<rt>ちが</rt></ruby>います。,ちがいます。,Bukan./Tidak./Salah.,"no, that's wrong",,,,Pelajaran 02,練習 C,61,pelajaran-02 ungkapan derived-en
+あ,あ,"O, Eh, (dipakai ketika sadar)",oh (realizing),,,,Pelajaran 02,練習 C,62,pelajaran-02 ungkapan derived-en
+これから お<ruby>世話<rt>せわ</rt></ruby>に なります。,これから おせわに なります。,"Mulai sekarang, saya akan meminta bantuannya.",I'll be in your care from now on,,,,Pelajaran 02,会話,68,pelajaran-02 ungkapan derived-en
+こちらこそ [どうぞ] よろしく [お<ruby>願<rt>ねが</rt></ruby>いします]。,こちらこそ [どうぞ] よろしく [おねがいします]。,"Ya, sama-sama. (jawaban terhadap [どうぞ] よろしく [おねがいします]。)","likewise, nice to meet you too",,,,Pelajaran 02,会話,69,pelajaran-02 ungkapan derived-en
+<ruby>佐藤<rt>さとう</rt></ruby>,さとう,marga Jepang (nama keluarga),Satō (surname),,,佐藤,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>鈴木<rt>すずき</rt></ruby>,すずき,marga Jepang (nama keluarga),Suzuki (surname),,,鈴木,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>高橋<rt>たかはし</rt></ruby>,たかはし,marga Jepang (nama keluarga),Takahashi (surname),,,高橋,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>田中<rt>たなか</rt></ruby>,たなか,marga Jepang (nama keluarga),Tanaka (surname),,,田中,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>渡辺<rt>わたなべ</rt></ruby>,わたなべ,marga Jepang (nama keluarga),Watanabe (surname),,,渡辺,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>伊藤<rt>いとう</rt></ruby>,いとう,marga Jepang (nama keluarga),Itō (surname),,,伊藤,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>山本<rt>やまもと</rt></ruby>,やまもと,marga Jepang (nama keluarga),Yamamoto (surname),,,山本,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>中村<rt>なかむら</rt></ruby>,なかむら,marga Jepang (nama keluarga),Nakamura (surname),,,中村,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>小林<rt>こばやし</rt></ruby>,こばやし,marga Jepang (nama keluarga),Kobayashi (surname),,,小林,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>加藤<rt>かとう</rt></ruby>,かとう,marga Jepang (nama keluarga),Katō (surname),,,加藤,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>吉田<rt>よしだ</rt></ruby>,よしだ,marga Jepang (nama keluarga),Yoshida (surname),,,吉田,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>山田<rt>やまだ</rt></ruby>,やまだ,marga Jepang (nama keluarga),Yamada (surname),,,山田,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>佐々木<rt>ささき</rt></ruby>,ささき,marga Jepang (nama keluarga),Sasaki (surname),,,佐々木,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>斎藤<rt>さいとう</rt></ruby>,さいとう,marga Jepang (nama keluarga),Saitō (surname),,,斎藤,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>山口<rt>やまぐち</rt></ruby>,やまぐち,marga Jepang (nama keluarga),Yamaguchi (surname),,,山口,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>松本<rt>まつもと</rt></ruby>,まつもと,marga Jepang (nama keluarga),Matsumoto (surname),,,松本,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>井上<rt>いのうえ</rt></ruby>,いのうえ,marga Jepang (nama keluarga),Inoue (surname),,,井上,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>木村<rt>きむら</rt></ruby>,きむら,marga Jepang (nama keluarga),Kimura (surname),,,木村,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>林<rt>はやし</rt></ruby>,はやし,marga Jepang (nama keluarga),Hayashi (surname),,,林,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>清水<rt>しみず</rt></ruby>,しみず,marga Jepang (nama keluarga),Shimizu (surname),,,清水,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en

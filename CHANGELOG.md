@@ -12,6 +12,14 @@ All notable changes to this project are documented here. Format follows Keep a C
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
+### Added — 2026-12-26 (M1–M3 build)
+- `src/parse_md.py`: parses 10 lessons → `data/lessons-XX.json` (779 vocab rows, 66 grammar sections, 151 numbered examples, 0 unhandled tables) with furigana→ruby alignment.
+- `src/content_en.py` (779 derived English glosses), `src/content_cloze.py` (61 cloze specs + explanations), `src/content_jlpt.py` (40 derived N5-style simulation items).
+- `src/build.py`: genanki models (Kosakata 2 arah, Kosakata JP→ID, Grammar Pola, Grammar Rumpang, JLPT Simulasi) → `export/minna-1-10.apkg` (946 notes, 1.703 cards) + 44 CSV files + `data/notes.json`, `data/manifest.json`, `data/coverage.json`.
+- `src/check.py`: C1–C10 verification → `checks/latest.json` (10/10 PASS).
+- `README.md`: import guide, deck overview, regeneration steps, notes (one-way cards, CR-1, derived tags).
+- `DESIGN.md` one-way note type + build result; `CRITERIA.md` CR-1 exception wording + latest run; `ARCHITECTURE.md` resolved decisions + artefact map.
+
 ### Fixed — 2026-12-26 (M0 crosscheck)
 - Pel. 5 md-errors: `Perusahan-perusahan` → `Perusahaan-perusahaan`; `pembentukkan` → `pembentukan`.
 - 24 book typos/misprints corrected in `source/pelajaran-XX.md` (originals preserved in `source/original/`): Thailand ×2, Apakah itu kamus?, basement, barang elektronik, menunjukkan, lawan bicara, berkaitan, Los Angeles, di bagian, pekerjaan, buah-buahan, stapler, Terima kasih, partikel ×2, Negatif, baseball (…), melakukan, dengan cepat, tradisional, Tokyo Disneyland ×3.

@@ -1,0 +1,60 @@
+Term,Reading,MeaningID,MeaningEN,Note,Hint,Kanji,Lesson,Section,SourceRow,Tags
+あります,あります,ada (digunakan untuk benda mati),"exist, there is (inanimate)",,,,Pelajaran 10,I-main,11,pelajaran-10 kosakata derived-en
+います,います,ada (digunakan untuk makhluk hidup),"exist, there is (living thing)",,,,Pelajaran 10,I-main,12,pelajaran-10 kosakata derived-en
+いろいろ[な],いろいろ[な],berbagai,"various, all kinds of",,,,Pelajaran 10,I-main,13,pelajaran-10 kosakata derived-en
+<ruby>男<rt>おとこ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>,おとこの ひと,orang laki-laki,man,,,男の 人,Pelajaran 10,I-main,14,pelajaran-10 kosakata derived-en
+<ruby>女<rt>おんな</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>,おんなの ひと,orang perempuan,woman,,,女の 人,Pelajaran 10,I-main,15,pelajaran-10 kosakata derived-en
+<ruby>男<rt>おとこ</rt></ruby>の <ruby>子<rt>こ</rt></ruby>,おとこの こ,anak laki-laki,boy,,,男の 子,Pelajaran 10,I-main,16,pelajaran-10 kosakata derived-en
+<ruby>女<rt>おんな</rt></ruby>の <ruby>子<rt>こ</rt></ruby>,おんなの こ,anak perempuan,girl,,,女の 子,Pelajaran 10,I-main,17,pelajaran-10 kosakata derived-en
+<ruby>犬<rt>いぬ</rt></ruby>,いぬ,anjing,dog,,,犬,Pelajaran 10,I-main,18,pelajaran-10 kosakata derived-en
+<ruby>猫<rt>ねこ</rt></ruby>,ねこ,kucing,cat,,,猫,Pelajaran 10,I-main,19,pelajaran-10 kosakata derived-en
+パンダ,パンダ,panda,panda,,,,Pelajaran 10,I-main,20,pelajaran-10 kosakata derived-en
+<ruby>象<rt>ぞう</rt></ruby>,ぞう,gajah,elephant,,,象,Pelajaran 10,I-main,21,pelajaran-10 kosakata derived-en
+<ruby>木<rt>き</rt></ruby>,き,pohon,tree,,,木,Pelajaran 10,I-main,22,pelajaran-10 kosakata derived-en
+<ruby>物<rt>もの</rt></ruby>,もの,barang,"thing, object",,,物,Pelajaran 10,I-main,23,pelajaran-10 kosakata derived-en
+<ruby>電池<rt>でんち</rt></ruby>,でんち,baterai,battery,,,電池,Pelajaran 10,I-main,24,pelajaran-10 kosakata derived-en
+<ruby>箱<rt>はこ</rt></ruby>,はこ,kotak,box,,,箱,Pelajaran 10,I-main,25,pelajaran-10 kosakata derived-en
+スイッチ,スイッチ,"tombol, sakelar",switch,,,,Pelajaran 10,I-main,26,pelajaran-10 kosakata derived-en
+<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>,れいぞうこ,"kulkas, lemari es",refrigerator,,,冷蔵庫,Pelajaran 10,I-main,27,pelajaran-10 kosakata derived-en
+テーブル,テーブル,meja makan,table,,,,Pelajaran 10,I-main,28,pelajaran-10 kosakata derived-en
+ベッド,ベッド,tempat tidur,bed,,,,Pelajaran 10,I-main,29,pelajaran-10 kosakata derived-en
+<ruby>棚<rt>たな</rt></ruby>,たな,lemari,shelf,,,棚,Pelajaran 10,I-main,30,pelajaran-10 kosakata derived-en
+ドア,ドア,pintu,door,,,,Pelajaran 10,I-main,31,pelajaran-10 kosakata derived-en
+<ruby>窓<rt>まど</rt></ruby>,まど,jendela,window,,,窓,Pelajaran 10,I-main,32,pelajaran-10 kosakata derived-en
+ポスト,ポスト,kotak surat,mailbox,,,,Pelajaran 10,I-main,33,pelajaran-10 kosakata derived-en
+ビル,ビル,gedung,building,,,,Pelajaran 10,I-main,34,pelajaran-10 kosakata derived-en
+ATM,ATM,"ATM, Anjungan Tunai Mandiri",ATM,,,,Pelajaran 10,I-main,35,pelajaran-10 kosakata derived-en
+コンビニ,コンビニ,toko 24 jam,convenience store,,,,Pelajaran 10,I-main,36,pelajaran-10 kosakata derived-en
+<ruby>公園<rt>こうえん</rt></ruby>,こうえん,taman,park,,,公園,Pelajaran 10,I-main,37,pelajaran-10 kosakata derived-en
+<ruby>喫茶店<rt>きっさてん</rt></ruby>,きっさてん,*coffee shop*,coffee shop,,,喫茶店,Pelajaran 10,I-main,38,pelajaran-10 kosakata derived-en
+～<ruby>屋<rt>や</rt></ruby>,～や,toko ～,"~ shop, ~-ya",,,～屋,Pelajaran 10,I-main,39,pelajaran-10 kosakata derived-en
+<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>,のりば,tempat naik,"boarding place, platform",,,乗り場,Pelajaran 10,I-main,40,pelajaran-10 kosakata derived-en
+<ruby>県<rt>けん</rt></ruby>,けん,prefektur,prefecture,,,県,Pelajaran 10,I-main,41,pelajaran-10 kosakata derived-en
+<ruby>上<rt>うえ</rt></ruby>,うえ,atas,"on top, above",,,上,Pelajaran 10,I-main,42,pelajaran-10 kosakata derived-en
+<ruby>下<rt>した</rt></ruby>,した,bawah,"under, below",,,下,Pelajaran 10,I-main,43,pelajaran-10 kosakata derived-en
+<ruby>前<rt>まえ</rt></ruby>,まえ,"depan, muka","front, in front",,,前,Pelajaran 10,I-main,44,pelajaran-10 kosakata derived-en
+うしろ,うしろ,belakang,"behind, back",,,,Pelajaran 10,I-main,45,pelajaran-10 kosakata derived-en
+<ruby>右<rt>みぎ</rt></ruby>,みぎ,kanan,right,,,右,Pelajaran 10,I-main,46,pelajaran-10 kosakata derived-en
+<ruby>左<rt>ひだり</rt></ruby>,ひだり,kiri,left,,,左,Pelajaran 10,I-main,47,pelajaran-10 kosakata derived-en
+<ruby>中<rt>なか</rt></ruby>,なか,dalam,"inside, middle",,,中,Pelajaran 10,I-main,48,pelajaran-10 kosakata derived-en
+<ruby>外<rt>そと</rt></ruby>,そと,luar,outside,,,外,Pelajaran 10,I-main,49,pelajaran-10 kosakata derived-en
+<ruby>隣<rt>となり</rt></ruby>,となり,sebelah,"next to, beside",,,隣,Pelajaran 10,I-main,50,pelajaran-10 kosakata derived-en
+<ruby>近<rt>ちか</rt></ruby>く,ちかく,dekat,"near, nearby",,,近く,Pelajaran 10,I-main,51,pelajaran-10 kosakata derived-en
+<ruby>間<rt>あいだ</rt></ruby>,あいだ,antara,between,,,間,Pelajaran 10,I-main,52,pelajaran-10 kosakata derived-en
+～や ～[など],～や ～[など],～ dan ～ [dan lain-lain],~ and ~ (etc.),,,,Pelajaran 10,I-main,53,pelajaran-10 kosakata derived-en
+[どうも] すみません。,[どうも] すみません。,Terima kasih [banyak].,Excuse me / thank you,,,,Pelajaran 10,会話,59,pelajaran-10 ungkapan derived-en
+ナンプラー,ナンプラー,kecap ikan,fish sauce,,,,Pelajaran 10,会話,60,pelajaran-10 ungkapan derived-en
+コーナー,コーナー,tempat/bagian penjualan,"corner, section",,,,Pelajaran 10,会話,61,pelajaran-10 ungkapan derived-en
+いちばん <ruby>下<rt>した</rt></ruby>,いちばん した,paling bawah,"very bottom, lowest",,,,Pelajaran 10,会話,62,pelajaran-10 ungkapan derived-en
+<ruby>東京<rt>とうきょう</rt></ruby>ディズニーランド,とうきょうディズニーランド,Tokyo Disneyland,Tokyo Disneyland,,,,Pelajaran 10,会話,68,pelajaran-10 kosakata derived-en
+アジアストア,アジアストア,pasar swalayan fiksi,fictional supermarket,,,,Pelajaran 10,会話,69,pelajaran-10 kosakata derived-en
+<ruby>玄関<rt>げんかん</rt></ruby>,げんかん,pintu masuk,entrance,,,玄関,Pelajaran 10,ruangan,126,pelajaran-10 referensi derived-en
+トイレ,トイレ,toilet,toilet,,,トイレ,Pelajaran 10,ruangan,127,pelajaran-10 referensi derived-en
+ふろ<ruby>場<rt>ば</rt></ruby>,ふろば,kamar mandi,bathroom (with tub),,,ふろ場,Pelajaran 10,ruangan,128,pelajaran-10 referensi derived-en
+<ruby>洗面所<rt>せんめんじょ</rt></ruby>,せんめんじょ,tempat cuci tangan,washroom,,,洗面所,Pelajaran 10,ruangan,129,pelajaran-10 referensi derived-en
+<ruby>台所<rt>だいどころ</rt></ruby>,だいどころ,dapur,kitchen,,,台所,Pelajaran 10,ruangan,130,pelajaran-10 referensi derived-en
+<ruby>食堂<rt>しょくどう</rt></ruby>,しょくどう,ruang makan,dining room,,,食堂,Pelajaran 10,ruangan,131,pelajaran-10 referensi derived-en
+<ruby>居間<rt>いま</rt></ruby>,いま,ruang tamu,living room,,,居間,Pelajaran 10,ruangan,132,pelajaran-10 referensi derived-en
+<ruby>寝室<rt>しんしつ</rt></ruby>,しんしつ,kamar tidur,bedroom,,,寝室,Pelajaran 10,ruangan,133,pelajaran-10 referensi derived-en
+<ruby>廊下<rt>ろうか</rt></ruby>,ろうか,koridor,"hallway, corridor",,,廊下,Pelajaran 10,ruangan,134,pelajaran-10 referensi derived-en
+ベランダ,ベランダ,teras,"balcony, veranda",,,ベランダ,Pelajaran 10,ruangan,135,pelajaran-10 referensi derived-en

@@ -5,7 +5,7 @@
 | Tool | Version / path | Use |
 | --- | --- | --- |
 | Python | 3.14.4 (`python3`) | build scripts |
-| genanki | not installed yet → project venv | .apkg generation |
+| genanki | 0.13.1 in `.venv` (latest on index; 0.13.2 unavailable) | .apkg generation |
 | Pillow | 12.1.1 | page crops for visual crosscheck (not used by build) |
 | pdftoppm | `/bin/pdftoppm` | render PDF pages at 150 dpi |
 | Anki | `/usr/local/bin/anki` | optional import sanity check |
@@ -27,9 +27,9 @@ minna-1-10-anki/
 ├── source/
 │   ├── original/pelajaran-01..10.md   # untouched baseline copies (sha256 in source/original/SHA256SUMS)
 │   └── pelajaran-01..10.md            # corrected working copies → canonical for deck build
-├── data/                              # generated: lessons/notes JSON, coverage.json, manifest.json
-├── src/                               # crosscheck helpers, parser, content, build, check
-├── export/                            # minna-1-10.apkg + CSVs
+├── data/                              # generated: lessons-XX.json, notes.json, coverage.json, manifest.json
+├── src/                               # parse_md.py, content_en.py, content_cloze.py, content_jlpt.py, build.py, check.py
+├── export/                            # minna-1-10.apkg + csv/ (44 CSV files)
 ├── checks/                            # latest.json, history.log
 ├── docs/crosscheck/                   # per-lesson review notes (optional evidence crops)
 └── work/                              # gitignored: rendered PDF pages, venv, scratch
@@ -65,8 +65,18 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 | D6 | Furigana as ruby HTML generated from source `漢字(かんじ)` notation | source md encodes readings inline; parse them, keep kana reading field plain |
 | D7 | JLPT simulation = original N5-style items drawn only from grammar ≤ lesson | copyright-safe and pedagogically aligned; labelled `derived`, not real exam questions |
 
-## Open decisions
+## Resolved / remaining decisions
 
-- **D8 (to confirm at M2):** whether to merge `Simulasi JLPT` into `Grammar` subdeck or keep separate (default: keep separate as in R1).
-- **D9 (to confirm at M4):** sync corrected md back to `folder sumber asli (Downloads/Archives/pelajaran 1 - 10)/` (default: keep project copies, report diff).
-- **D10:** English gloss style — lowercase comma-separated (e.g. `company employee, office worker`) vs single word (default: comma-separated).
+- **D8 — resolved (CR-2):** `Simulasi JLPT` stays a separate subdeck under each Pelajaran.
+- **D9 — open (M4):** sync corrected md back to `folder sumber asli (Downloads/Archives/pelajaran 1 - 10)/`? Default: keep project copies (`source/`), originals untouched.
+- **D10 — resolved:** English gloss lowercase, comma-separated.
+- **D11 — CR-1:** Rumpang cards only for IV sections that have ≥1 numbered source example (61/66); the five sections without examples get a Pola card only.
+- **D12:** learned from genanki 0.13.1: `Model(fields=[{"name": ...}])`, no `Deck.add_child`; subdecks are produced by `::` names and all decks passed to `Package`. `src/build.py` encodes this.
+
+## Build artefact map
+
+- `data/lessons-XX.json` — parsed source (vocab rows incl. src_term/src_line, grammar sections with examples/tables/notes).
+- `data/notes.json` — 946 rendered notes `{guid, model, fields, tags, deck, kind, lesson, key, cards}`.
+- `export/minna-1-10.apkg` — zip with `collection.anki2` (models, decks, notes, cards, revlog empty) + media.
+- `export/csv/*.csv` — `kosakata_all/pola_all/rumpang_all/jlpt_all` and per-lesson `*_L01..L10` (44 files), header = field names + Tags.
+- `checks/latest.json`, `checks/history.log` — check results and run history.

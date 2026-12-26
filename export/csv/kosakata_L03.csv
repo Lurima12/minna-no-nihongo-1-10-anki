@@ -1,0 +1,61 @@
+Term,Reading,MeaningID,MeaningEN,Note,Hint,Kanji,Lesson,Section,SourceRow,Tags
+ここ,ここ,sini,here,,,,Pelajaran 03,I-main,11,pelajaran-03 kosakata derived-en
+そこ,そこ,situ,there,,,,Pelajaran 03,I-main,12,pelajaran-03 kosakata derived-en
+あそこ,あそこ,sana,over there,,,,Pelajaran 03,I-main,13,pelajaran-03 kosakata derived-en
+どこ,どこ,(di) mana,where,,,,Pelajaran 03,I-main,14,pelajaran-03 kosakata derived-en
+こちら,こちら,sini (bentuk sopan dari ここ),here (polite),,,,Pelajaran 03,I-main,15,pelajaran-03 kosakata derived-en
+そちら,そちら,situ (bentuk sopan dari そこ),there (polite),,,,Pelajaran 03,I-main,16,pelajaran-03 kosakata derived-en
+あちら,あちら,sana (bentuk sopan dari あそこ),over there (polite),,,,Pelajaran 03,I-main,17,pelajaran-03 kosakata derived-en
+どちら,どちら,mana (bentuk sopan dari どこ),where (polite),,,,Pelajaran 03,I-main,18,pelajaran-03 kosakata derived-en
+<ruby>教室<rt>きょうしつ</rt></ruby>,きょうしつ,ruang kelas,classroom,,,教室,Pelajaran 03,I-main,19,pelajaran-03 kosakata derived-en
+<ruby>食堂<rt>しょくどう</rt></ruby>,しょくどう,"ruang makan, rumah makan, kantin","dining hall, cafeteria",,,食堂,Pelajaran 03,I-main,20,pelajaran-03 kosakata derived-en
+<ruby>事務所<rt>じむしょ</rt></ruby>,じむしょ,kantor,office,,,事務所,Pelajaran 03,I-main,21,pelajaran-03 kosakata derived-en
+<ruby>会議室<rt>かいぎしつ</rt></ruby>,かいぎしつ,ruang rapat,meeting room,,,会議室,Pelajaran 03,I-main,22,pelajaran-03 kosakata derived-en
+<ruby>受付<rt>うけつけ</rt></ruby>,うけつけ,meja informasi,reception desk,,,受付,Pelajaran 03,I-main,23,pelajaran-03 kosakata derived-en
+ロビー,ロビー,"ruang tunggu, lobi",lobby,,,,Pelajaran 03,I-main,24,pelajaran-03 kosakata derived-en
+<ruby>部屋<rt>へや</rt></ruby>,へや,kamar,room,,,部屋,Pelajaran 03,I-main,25,pelajaran-03 kosakata derived-en
+(お<ruby>手洗<rt>てあら</rt></ruby>い),トイレ (おてあらい),"kamar kecil, toilet, W.C.","toilet, restroom",,,(お手洗い),Pelajaran 03,I-main,26,pelajaran-03 kosakata derived-en
+<ruby>階段<rt>かいだん</rt></ruby>,かいだん,tangga,stairs,,,階段,Pelajaran 03,I-main,27,pelajaran-03 kosakata derived-en
+エレベーター,エレベーター,lift,elevator,,,,Pelajaran 03,I-main,28,pelajaran-03 kosakata derived-en
+エスカレーター,エスカレーター,"tangga berjalan, eskalator",escalator,,,,Pelajaran 03,I-main,29,pelajaran-03 kosakata derived-en
+<ruby>自動販売機<rt>じどうはんばいき</rt></ruby>,じどうはんばいき,mesin jual otomatis,vending machine,,,自動販売機,Pelajaran 03,I-main,30,pelajaran-03 kosakata derived-en
+<ruby>電話<rt>でんわ</rt></ruby>,でんわ,telepon,telephone,,,電話,Pelajaran 03,I-main,31,pelajaran-03 kosakata derived-en
+[お]<ruby>国<rt>くに</rt></ruby>,[お]くに,"negara, negeri",country,,,[お]国,Pelajaran 03,I-main,32,pelajaran-03 kosakata derived-en
+<ruby>会社<rt>かいしゃ</rt></ruby>,かいしゃ,perusahaan,company,,,会社,Pelajaran 03,I-main,33,pelajaran-03 kosakata derived-en
+うち,うち,rumah,"house, home",,,,Pelajaran 03,I-main,34,pelajaran-03 kosakata derived-en
+<ruby>靴<rt>くつ</rt></ruby>,くつ,sepatu,shoes,,,靴,Pelajaran 03,I-main,35,pelajaran-03 kosakata derived-en
+ネクタイ,ネクタイ,dasi,necktie,,,,Pelajaran 03,I-main,36,pelajaran-03 kosakata derived-en
+ワイン,ワイン,anggur,wine,,,,Pelajaran 03,I-main,37,pelajaran-03 kosakata derived-en
+<ruby>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby>,うりば,tempat penjualan,sales floor,,,売り場,Pelajaran 03,I-main,38,pelajaran-03 kosakata derived-en
+<ruby>地下<rt>ちか</rt></ruby>,ちか,"bawah tanah, *basement*",basement,,,地下,Pelajaran 03,I-main,39,pelajaran-03 kosakata derived-en
+―<ruby>階<rt>かい</rt></ruby>,―かい (―がい),"lantai ―, tingkat ―",~ floor,,,―階,Pelajaran 03,I-main,40,pelajaran-03 kosakata derived-en
+<ruby>何階<rt>なんがい</rt></ruby>,なんがい,"lantai berapa, tingkat berapa",which floor,,,何階,Pelajaran 03,I-main,41,pelajaran-03 kosakata derived-en
+―<ruby>円<rt>えん</rt></ruby>,―えん,― yen,~ yen,,,―円,Pelajaran 03,I-main,42,pelajaran-03 kosakata derived-en
+いくら,いくら,berapa,how much,,,,Pelajaran 03,I-main,43,pelajaran-03 kosakata derived-en
+<ruby>百<rt>ひゃく</rt></ruby>,ひゃく,ratus,hundred,,,百,Pelajaran 03,I-main,44,pelajaran-03 kosakata derived-en
+<ruby>千<rt>せん</rt></ruby>,せん,ribu,thousand,,,千,Pelajaran 03,I-main,45,pelajaran-03 kosakata derived-en
+<ruby>万<rt>まん</rt></ruby>,まん,puluh ribu,ten thousand,,,万,Pelajaran 03,I-main,46,pelajaran-03 kosakata derived-en
+すみません。,すみません。,Maaf./Permisi.,excuse me / sorry,,,,Pelajaran 03,練習 C,52,pelajaran-03 ungkapan derived-en
+どうも。,どうも。,Terima kasih.,thanks,,,,Pelajaran 03,練習 C,53,pelajaran-03 ungkapan derived-en
+いらっしゃいませ。,いらっしゃいませ。,Selamat datang./Bisa saya bantu? (ungkapan kepada tamu yang masuk ke toko),"welcome, may I help you?",,,,Pelajaran 03,会話,59,pelajaran-03 ungkapan derived-en
+[～を] <ruby>見<rt>み</rt></ruby>せて ください。,[～を] みせて ください。,Tolong perlihatkan [～].,please show me [~],,,,Pelajaran 03,会話,60,pelajaran-03 ungkapan derived-en
+じゃ,じゃ,"Baiklah, kalau begitu,","well then, so",,,,Pelajaran 03,会話,61,pelajaran-03 ungkapan derived-en
+[～を] ください。,[～を] ください。,Minta [～]./Tolong berikan [～].,[~] please,,,,Pelajaran 03,会話,62,pelajaran-03 ungkapan derived-en
+イタリア,イタリア,Italia,Italy,,,,Pelajaran 03,会話,68,pelajaran-03 kosakata derived-en
+スイス,スイス,Swiss,Switzerland,,,,Pelajaran 03,会話,69,pelajaran-03 kosakata derived-en
+フランス,フランス,Perancis,France,,,,Pelajaran 03,会話,70,pelajaran-03 kosakata derived-en
+ジャカルタ,ジャカルタ,Jakarta,Jakarta,,,,Pelajaran 03,会話,71,pelajaran-03 kosakata derived-en
+バンコク,バンコク,Bangkok,Bangkok,,,,Pelajaran 03,会話,72,pelajaran-03 kosakata derived-en
+ベルリン,ベルリン,Berlin,Berlin,,,,Pelajaran 03,会話,73,pelajaran-03 kosakata derived-en
+<ruby>新大阪<rt>しんおおさか</rt></ruby>,しんおおさか,nama stasiun yang ada di Osaka,Shin-Osaka (station),,,,Pelajaran 03,会話,74,pelajaran-03 kosakata derived-en
+<ruby>遊園地<rt>ゆうえんち</rt></ruby>,ゆうえんち,tempat hiburan,amusement area,Lantai: <ruby>屋上<rt>おくじょう</rt></ruby>,,遊園地,Pelajaran 03,toserba,129,pelajaran-03 referensi derived-en
+レストラン・<ruby>催<rt>もよお</rt></ruby>し<ruby>物会場<rt>ものかいじょう</rt></ruby>,レストラン・もよおしものかいじょう,"restoran, tempat pertunjukan","restaurant, event hall",Lantai: 8<ruby>階<rt>かい</rt></ruby>,,レストラン・催し物会場,Pelajaran 03,toserba,130,pelajaran-03 referensi derived-en
+<ruby>時計<rt>とけい</rt></ruby>・<ruby>眼鏡<rt>めがね</rt></ruby>,とけい・めがね,"jam, kaca mata","watches, eyeglasses",Lantai: 7<ruby>階<rt>かい</rt></ruby>,,時計・眼鏡,Pelajaran 03,toserba,131,pelajaran-03 referensi derived-en
+スポーツ<ruby>用品<rt>ようひん</rt></ruby>・<ruby>旅行用品<rt>りょこうようひん</rt></ruby>,スポーツようひん・りょこうようひん,"peralatan olahraga, peralatan bepergian","sporting goods, travel goods",Lantai: 6<ruby>階<rt>かい</rt></ruby>,,スポーツ用品・旅行用品,Pelajaran 03,toserba,132,pelajaran-03 referensi derived-en
+<ruby>子<rt>こ</rt></ruby>ども<ruby>服<rt>ふく</rt></ruby>・おもちゃ・<ruby>本<rt>ほん</rt></ruby>・<ruby>文房具<rt>ぶんぼうぐ</rt></ruby>,こどもふく・おもちゃ・ほん・ぶんぼうぐ,"pakaian anak, mainan, buku, alat tulis","children's clothes, toys, books, stationery",Lantai: 5<ruby>階<rt>かい</rt></ruby>,,子ども服・おもちゃ・本・文房具,Pelajaran 03,toserba,133,pelajaran-03 referensi derived-en
+<ruby>家具<rt>かぐ</rt></ruby>・<ruby>食器<rt>しょっき</rt></ruby>・<ruby>電化製品<rt>でんかせいひん</rt></ruby>,かぐ・しょっき・でんかせいひん,"perlengkapan rumah, alat makan, barang elektronik","furniture, tableware, electrical appliances",Lantai: 4<ruby>階<rt>かい</rt></ruby>,,家具・食器・電化製品,Pelajaran 03,toserba,134,pelajaran-03 referensi derived-en
+<ruby>紳士服<rt>しんしふく</rt></ruby>,しんしふく,pakaian pria,men's clothing,Lantai: 3<ruby>階<rt>がい</rt></ruby>,,紳士服,Pelajaran 03,toserba,135,pelajaran-03 referensi derived-en
+<ruby>婦人服<rt>ふじんふく</rt></ruby>,ふじんふく,pakaian wanita,women's clothing,Lantai: 2<ruby>階<rt>かい</rt></ruby>,,婦人服,Pelajaran 03,toserba,136,pelajaran-03 referensi derived-en
+<ruby>靴<rt>くつ</rt></ruby>・かばん・アクセサリー・<ruby>化粧品<rt>けしょうひん</rt></ruby>,くつ・かばん・アクセサリー・けしょうひん,"sepatu, tas, perhiasan, kosmetik","shoes, bags, accessories, cosmetics",Lantai: 1<ruby>階<rt>かい</rt></ruby>,,靴・かばん・アクセサリー・化粧品,Pelajaran 03,toserba,137,pelajaran-03 referensi derived-en
+<ruby>食品<rt>しょくひん</rt></ruby>,しょくひん,makanan,food,Lantai: <ruby>地下<rt>ちか</rt></ruby>1<ruby>階<rt>かい</rt></ruby>,,食品,Pelajaran 03,toserba,138,pelajaran-03 referensi derived-en
+<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>,ちゅうしゃじょう,tempat parkir,parking lot,Lantai: <ruby>地下<rt>ちか</rt></ruby>2<ruby>階<rt>かい</rt></ruby>,,駐車場,Pelajaran 03,toserba,139,pelajaran-03 referensi derived-en

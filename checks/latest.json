@@ -1,0 +1,79 @@
+{
+ "generated_at": "2026-12-26T05:07:25+00:00",
+ "passed": 10,
+ "total": 10,
+ "all_pass": true,
+ "results": [
+  {
+   "id": "C1",
+   "name": "Crosscheck sign-off 10/10 lessons",
+   "pass": true,
+   "detail": "rows=10 done=10"
+  },
+  {
+   "id": "C2",
+   "name": "Fix accuracy (26 changed lines documented)",
+   "pass": true,
+   "detail": "changed_lines=26 finding_rows=26"
+  },
+  {
+   "id": "C3",
+   "name": "Source fidelity (every vocab term & grammar example verbatim in corrected md)",
+   "pass": true,
+   "detail": "bad=0 "
+  },
+  {
+   "id": "C4",
+   "name": "Coverage: every parsed in-scope vocab row has a note",
+   "pass": true,
+   "detail": "source_vocab=779 vocab_notes=779 "
+  },
+  {
+   "id": "C5",
+   "name": "Grammar coverage (Pola per section; Rumpang where source has examples; 5 CR-1 exceptions)",
+   "pass": true,
+   "detail": "sections=66 pola=66 rumpang=61 exceptions=[(2, 7), (3, 1), (3, 5), (6, 2), (8, 1)] "
+  },
+  {
+   "id": "C6",
+   "name": "JLPT simulation (4 per lesson, 4 unique options, answer + explanation, derived tag)",
+   "pass": true,
+   "detail": "items=40 "
+  },
+  {
+   "id": "C7",
+   "name": "Deck integrity + CSV mirror",
+   "pass": true,
+   "detail": "zip_ok notes=946 cards=1703 decks=42 missing_decks=0 notes_with_wrong_field_count=0 | csv: kosakata_all.csv=779, pola_all.csv=66, rumpang_all.csv=61, jlpt_all.csv=40 | csv_files=44"
+  },
+  {
+   "id": "C8",
+   "name": "No duplicate GUIDs / ID-front collisions",
+   "pass": true,
+   "detail": "dup_guids=0 dup_id_fronts_2way=0 dup_id_fronts_all=0"
+  },
+  {
+   "id": "C9",
+   "name": "Language rules (no romaji in Japanese fields; all kanji in ruby; kana-only reading)",
+   "pass": true,
+   "detail": "bad=0 "
+  },
+  {
+   "id": "C10",
+   "name": "Docs pack present + PROGRESS STATE block",
+   "pass": true,
+   "detail": "missing=[] state_block=True"
+  }
+ ],
+ "headline": {
+  "notes": 946,
+  "cards": 1703,
+  "counts_by_kind": {
+   "vocab": 779,
+   "pola": 66,
+   "rumpang": 61,
+   "jlpt": 40
+  },
+  "apkg_bytes": 667866
+ }
+}

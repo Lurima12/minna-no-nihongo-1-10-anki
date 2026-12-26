@@ -1,0 +1,780 @@
+Term,Reading,MeaningID,MeaningEN,Note,Hint,Kanji,Lesson,Section,SourceRow,Tags
+わたし,わたし,saya,I,,,,Pelajaran 01,I-main,11,pelajaran-01 kosakata derived-en
+あなた,あなた,Anda,you,,,,Pelajaran 01,I-main,12,pelajaran-01 kosakata derived-en
+あの <ruby>人<rt>ひと</rt></ruby> (あの <ruby>方<rt>かた</rt></ruby>),あの ひと (あの かた),"orang itu, beliau (あの かた adalah bentuk sopan dari あの ひと)","that person, he/she (polite)",,,あの 人 (あの 方),Pelajaran 01,I-main,13,pelajaran-01 kosakata derived-en
+～さん,～さん,"Sdr. ～, Bapak ～, Ibu ～ (akhiran untuk mengekspresikan kesopanan yang diletakkan di belakang nama orang)",Mr./Ms. ~ (suffix),,,,Pelajaran 01,I-main,14,pelajaran-01 kosakata derived-en
+～ちゃん,～ちゃん,(akhiran yang dipakai untuk anak laki-laki dan anak perempuan sebagai pengganti ～さん yang diletakkan di belakang nama anak),~-chan (child suffix),,,,Pelajaran 01,I-main,15,pelajaran-01 kosakata derived-en
+～<ruby>人<rt>じん</rt></ruby>,～じん,orang ～ (akhiran yang menyatakan warga negara. Contoh: アメリカじん (orang Amerika Serikat)),~-jin (nationality suffix),,,～人,Pelajaran 01,I-main,16,pelajaran-01 kosakata derived-en
+<ruby>先生<rt>せんせい</rt></ruby>,せんせい,"guru, dosen (tidak dipakai jika menyebutkan pekerjaan sendiri)","teacher, lecturer (not for oneself)",,,先生,Pelajaran 01,I-main,17,pelajaran-01 kosakata derived-en
+<ruby>教師<rt>きょうし</rt></ruby>,きょうし,"guru, dosen","teacher, lecturer",,,教師,Pelajaran 01,I-main,18,pelajaran-01 kosakata derived-en
+<ruby>学生<rt>がくせい</rt></ruby>,がくせい,mahasiswa,student (university),,,学生,Pelajaran 01,I-main,19,pelajaran-01 kosakata derived-en
+<ruby>会社員<rt>かいしゃいん</rt></ruby>,かいしゃいん,karyawan perusahaan,company employee,,,会社員,Pelajaran 01,I-main,20,pelajaran-01 kosakata derived-en
+<ruby>社員<rt>しゃいん</rt></ruby>,しゃいん,karyawan perusahaan (dipakai bersama dengan nama perusahaan. Contoh: IMC の しゃいん (karyawan perusahaan IMC)),company employee (with company name),,,社員,Pelajaran 01,I-main,21,pelajaran-01 kosakata derived-en
+<ruby>銀行員<rt>ぎんこういん</rt></ruby>,ぎんこういん,pegawai bank,bank employee,,,銀行員,Pelajaran 01,I-main,22,pelajaran-01 kosakata derived-en
+<ruby>医者<rt>いしゃ</rt></ruby>,いしゃ,dokter,doctor,,,医者,Pelajaran 01,I-main,23,pelajaran-01 kosakata derived-en
+<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>,けんきゅうしゃ,peneliti,researcher,,,研究者,Pelajaran 01,I-main,24,pelajaran-01 kosakata derived-en
+<ruby>大学<rt>だいがく</rt></ruby>,だいがく,universitas,university,,,大学,Pelajaran 01,I-main,25,pelajaran-01 kosakata derived-en
+<ruby>病院<rt>びょういん</rt></ruby>,びょういん,rumah sakit,hospital,,,病院,Pelajaran 01,I-main,26,pelajaran-01 kosakata derived-en
+だれ (どなた),だれ (どなた),siapa (どなた adalah bentuk sopan dari だれ),who (polite: どなた),,,,Pelajaran 01,I-main,27,pelajaran-01 kosakata derived-en
+―<ruby>歳<rt>さい</rt></ruby>,―さい,― tahun,~ years old,,,―歳,Pelajaran 01,I-main,28,pelajaran-01 kosakata derived-en
+<ruby>何歳<rt>なんさい</rt></ruby>,なんさい (おいくつ),umur berapa (おいくつ adalah bentuk sopan dari なんさい),how old (polite: おいくつ),,,何歳,Pelajaran 01,I-main,29,pelajaran-01 kosakata derived-en
+はい,はい,ya,yes,,,,Pelajaran 01,I-main,30,pelajaran-01 kosakata derived-en
+いいえ,いいえ,"tidak, bukan","no, not",,,,Pelajaran 01,I-main,31,pelajaran-01 kosakata derived-en
+<ruby>初<rt>はじ</rt></ruby>めまして。,はじめまして。,Perkenalkan. (ucapan salam pada waktu pertama kali berkenalan),Nice to meet you. (first meeting),,,,Pelajaran 01,練習 C,37,pelajaran-01 ungkapan derived-en
+～から <ruby>来<rt>き</rt></ruby>ました。,～から きました。,"datang dari ～, berasal dari ～",I came from ~,,,,Pelajaran 01,練習 C,38,pelajaran-01 ungkapan derived-en
+[どうぞ] よろしく [お<ruby>願<rt>ねが</rt></ruby>いします]。,[どうぞ] よろしく [おねがいします]。,Salam kenal. (ucapan terakhir untuk perkenalkan diri),Nice to meet you. (closing),,,,Pelajaran 01,練習 C,39,pelajaran-01 ungkapan derived-en
+<ruby>失礼<rt>しつれい</rt></ruby>ですが,しつれいですが,"permisi, maaf (digunakan ketika bertanya tentang hal yang pribadi seperti nama, alamat dan sebagainya)",Excuse me (asking something personal),,,,Pelajaran 01,練習 C,40,pelajaran-01 ungkapan derived-en
+お<ruby>名前<rt>なまえ</rt></ruby>は？,おなまえは？,Siapa namanya?,What is your name?,,,,Pelajaran 01,練習 C,41,pelajaran-01 ungkapan derived-en
+こちらは ～さんです。,こちらは ～さんです。,"Ini Bapak ～./Ini Ibu, Sdr. ～.",This is Mr./Ms. ~,,,,Pelajaran 01,練習 C,42,pelajaran-01 ungkapan derived-en
+アメリカ,アメリカ,Amerika Serikat,United States,,,,Pelajaran 01,練習 C,48,pelajaran-01 ungkapan derived-en
+イギリス,イギリス,Inggris,United Kingdom,,,,Pelajaran 01,練習 C,49,pelajaran-01 ungkapan derived-en
+インド,インド,India,India,,,,Pelajaran 01,練習 C,50,pelajaran-01 ungkapan derived-en
+インドネシア,インドネシア,Indonesia,Indonesia,,,,Pelajaran 01,練習 C,51,pelajaran-01 ungkapan derived-en
+<ruby>韓国<rt>かんこく</rt></ruby>,かんこく,Korea Selatan,South Korea,,,,Pelajaran 01,練習 C,52,pelajaran-01 ungkapan derived-en
+タイ,タイ,Thailand,Thailand,,,,Pelajaran 01,練習 C,53,pelajaran-01 ungkapan derived-en
+<ruby>中国<rt>ちゅうごく</rt></ruby>,ちゅうごく,Cina,China,,,,Pelajaran 01,練習 C,54,pelajaran-01 ungkapan derived-en
+ドイツ,ドイツ,Jerman,Germany,,,,Pelajaran 01,練習 C,55,pelajaran-01 ungkapan derived-en
+<ruby>日本<rt>にほん</rt></ruby>,にほん,Jepang,Japan,,,,Pelajaran 01,練習 C,56,pelajaran-01 ungkapan derived-en
+ブラジル,ブラジル,Brasil,Brazil,,,,Pelajaran 01,練習 C,57,pelajaran-01 ungkapan derived-en
+IMC／パワー<ruby>電気<rt>でんき</rt></ruby>／ブラジルエアー,IMC／パワーでんき／ブラジルエアー,perusahaan fiksi,fictional companies,,,,Pelajaran 01,練習 C,61,pelajaran-01 ungkapan derived-en
+AKC,AKC,organisasi fiksi,fictional organization,,,,Pelajaran 01,練習 C,62,pelajaran-01 ungkapan derived-en
+<ruby>神戸病院<rt>こうべびょういん</rt></ruby>,こうべびょういん,rumah sakit fiksi,fictional hospital,,,,Pelajaran 01,練習 C,63,pelajaran-01 ungkapan derived-en
+さくら<ruby>大学<rt>だいがく</rt></ruby>／<ruby>富士大学<rt>ふじだいがく</rt></ruby>,さくらだいがく／ふじだいがく,universitas fiksi,fictional universities,,,,Pelajaran 01,練習 C,64,pelajaran-01 ungkapan derived-en
+アメリカ<ruby>人<rt>じん</rt></ruby>,アメリカじん,orang Amerika Serikat,American (person),,,アメリカ人,Pelajaran 01,negara,116,pelajaran-01 referensi derived-en derived
+<ruby>英語<rt>えいご</rt></ruby>,えいご,bahasa Inggris,English (language),,,英語,Pelajaran 01,negara,116,pelajaran-01 referensi derived-en
+イギリス<ruby>人<rt>じん</rt></ruby>,イギリスじん,orang Inggris,British (person),,,イギリス人,Pelajaran 01,negara,117,pelajaran-01 referensi derived-en derived
+イタリア,イタリア,Italia,Italy,,,,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en
+イタリア<ruby>人<rt>じん</rt></ruby>,イタリアじん,orang Italia,Italian (person),,,イタリア人,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en derived
+イタリア<ruby>語<rt>ご</rt></ruby>,イタリアご,bahasa Italia,Italian (language),,,イタリア語,Pelajaran 01,negara,118,pelajaran-01 referensi derived-en
+イラン,イラン,Iran,Iran,,,,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en
+イラン<ruby>人<rt>じん</rt></ruby>,イランじん,orang Iran,Iranian (person),,,イラン人,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en derived
+ペルシア<ruby>語<rt>ご</rt></ruby>,ペルシアご,bahasa Persia,Persian (language),,,ペルシア語,Pelajaran 01,negara,119,pelajaran-01 referensi derived-en
+インド<ruby>人<rt>じん</rt></ruby>,インドじん,orang India,Indian (person),,,インド人,Pelajaran 01,negara,120,pelajaran-01 referensi derived-en derived
+ヒンディー<ruby>語<rt>ご</rt></ruby>,ヒンディーご,bahasa India,Hindi (language),,,ヒンディー語,Pelajaran 01,negara,120,pelajaran-01 referensi derived-en
+インドネシア<ruby>人<rt>じん</rt></ruby>,インドネシアじん,orang Indonesia,Indonesian (person),,,インドネシア人,Pelajaran 01,negara,121,pelajaran-01 referensi derived-en derived
+インドネシア<ruby>語<rt>ご</rt></ruby>,インドネシアご,bahasa Indonesia,Indonesian (language),,,インドネシア語,Pelajaran 01,negara,121,pelajaran-01 referensi derived-en
+エジプト,エジプト,Mesir,Egypt,,,,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en
+エジプト<ruby>人<rt>じん</rt></ruby>,エジプトじん,orang Mesir,Egyptian (person),,,エジプト人,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en derived
+アラビア<ruby>語<rt>ご</rt></ruby>,アラビアご,bahasa Arab,Arabic (language),,,アラビア語,Pelajaran 01,negara,122,pelajaran-01 referensi derived-en
+オーストラリア,オーストラリア,Australia,Australia,,,,Pelajaran 01,negara,123,pelajaran-01 referensi derived-en
+オーストラリア<ruby>人<rt>じん</rt></ruby>,オーストラリアじん,orang Australia,Australian (person),,,オーストラリア人,Pelajaran 01,negara,123,pelajaran-01 referensi derived-en derived
+カナダ,カナダ,Kanada,Canada,,,,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en
+カナダ<ruby>人<rt>じん</rt></ruby>,カナダじん,orang Kanada,Canadian (person),,,カナダ人,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en derived
+フランス<ruby>語<rt>ご</rt></ruby>,フランスご,bahasa Perancis,French (language),,,フランス語,Pelajaran 01,negara,124,pelajaran-01 referensi derived-en
+<ruby>韓国人<rt>かんこくじん</rt></ruby>,かんこくじん,orang Korea Selatan,Korean (person),,,韓国人,Pelajaran 01,negara,125,pelajaran-01 referensi derived-en derived
+<ruby>韓国語<rt>かんこくご</rt></ruby>,かんこくご,bahasa Korea,Korean (language),,,韓国語,Pelajaran 01,negara,125,pelajaran-01 referensi derived-en
+サウジアラビア,サウジアラビア,Arab Saudi,Saudi Arabia,,,,Pelajaran 01,negara,126,pelajaran-01 referensi derived-en
+サウジアラビア<ruby>人<rt>じん</rt></ruby>,サウジアラビアじん,orang Arab Saudi,Saudi (person),,,サウジアラビア人,Pelajaran 01,negara,126,pelajaran-01 referensi derived-en derived
+シンガポール,シンガポール,Singapura,Singapore,,,,Pelajaran 01,negara,127,pelajaran-01 referensi derived-en
+シンガポール<ruby>人<rt>じん</rt></ruby>,シンガポールじん,orang Singapura,Singaporean (person),,,シンガポール人,Pelajaran 01,negara,127,pelajaran-01 referensi derived-en derived
+スペイン,スペイン,Spanyol,Spain,,,,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en
+スペイン<ruby>人<rt>じん</rt></ruby>,スペインじん,orang Spanyol,Spanish (person),,,スペイン人,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en derived
+スペイン<ruby>語<rt>ご</rt></ruby>,スペインご,bahasa Spanyol,Spanish (language),,,スペイン語,Pelajaran 01,negara,128,pelajaran-01 referensi derived-en
+タイ<ruby>人<rt>じん</rt></ruby>,タイじん,orang Thailand,Thai (person),,,タイ人,Pelajaran 01,negara,129,pelajaran-01 referensi derived-en derived
+タイ<ruby>語<rt>ご</rt></ruby>,タイご,bahasa Thailand,Thai (language),,,タイ語,Pelajaran 01,negara,129,pelajaran-01 referensi derived-en
+<ruby>中国人<rt>ちゅうごくじん</rt></ruby>,ちゅうごくじん,orang Cina,Chinese (person),,,中国人,Pelajaran 01,negara,130,pelajaran-01 referensi derived-en derived
+<ruby>中国語<rt>ちゅうごくご</rt></ruby>,ちゅうごくご,bahasa Cina,Chinese (language),,,中国語,Pelajaran 01,negara,130,pelajaran-01 referensi derived-en
+ドイツ<ruby>人<rt>じん</rt></ruby>,ドイツじん,orang Jerman,German (person),,,ドイツ人,Pelajaran 01,negara,131,pelajaran-01 referensi derived-en derived
+ドイツ<ruby>語<rt>ご</rt></ruby>,ドイツご,bahasa Jerman,German (language),,,ドイツ語,Pelajaran 01,negara,131,pelajaran-01 referensi derived-en
+<ruby>日本人<rt>にほんじん</rt></ruby>,にほんじん,orang Jepang,Japanese (person),,,日本人,Pelajaran 01,negara,132,pelajaran-01 referensi derived-en derived
+<ruby>日本語<rt>にほんご</rt></ruby>,にほんご,bahasa Jepang,Japanese (language),,,日本語,Pelajaran 01,negara,132,pelajaran-01 referensi derived-en
+フランス,フランス,Perancis,France,,,,Pelajaran 01,negara,133,pelajaran-01 referensi derived-en
+フランス<ruby>人<rt>じん</rt></ruby>,フランスじん,orang Perancis,French (person),,,フランス人,Pelajaran 01,negara,133,pelajaran-01 referensi derived-en derived
+フィリピン,フィリピン,Filipina,Philippines,,,,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en
+フィリピン<ruby>人<rt>じん</rt></ruby>,フィリピンじん,orang Filipina,Filipino (person),,,フィリピン人,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en derived
+フィリピノ<ruby>語<rt>ご</rt></ruby>,フィリピノご,bahasa Filipina,Filipino (language),,,フィリピノ語,Pelajaran 01,negara,134,pelajaran-01 referensi derived-en
+ブラジル,ブラジル,Brazil,Brazil,,,,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en
+ブラジル<ruby>人<rt>じん</rt></ruby>,ブラジルじん,orang Brazil,Brazilian (person),,,ブラジル人,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en derived
+ポルトガル<ruby>語<rt>ご</rt></ruby>,ポルトガルご,bahasa Portugis,Portuguese (language),,,ポルトガル語,Pelajaran 01,negara,135,pelajaran-01 referensi derived-en
+ベトナム,ベトナム,Vietnam,Vietnam,,,,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en
+ベトナム<ruby>人<rt>じん</rt></ruby>,ベトナムじん,orang Vietnam,Vietnamese (person),,,ベトナム人,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en derived
+ベトナム<ruby>語<rt>ご</rt></ruby>,ベトナムご,bahasa Vietnam,Vietnamese (language),,,ベトナム語,Pelajaran 01,negara,136,pelajaran-01 referensi derived-en
+マレーシア,マレーシア,Malaysia,Malaysia,,,,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en
+マレーシア<ruby>人<rt>じん</rt></ruby>,マレーシアじん,orang Malaysia,Malaysian (person),,,マレーシア人,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en derived
+マレーシア<ruby>語<rt>ご</rt></ruby>,マレーシアご,bahasa Malaysia,Malaysian (language),,,マレーシア語,Pelajaran 01,negara,137,pelajaran-01 referensi derived-en
+メキシコ,メキシコ,Meksiko,Mexico,,,,Pelajaran 01,negara,138,pelajaran-01 referensi derived-en
+メキシコ<ruby>人<rt>じん</rt></ruby>,メキシコじん,orang Meksiko,Mexican (person),,,メキシコ人,Pelajaran 01,negara,138,pelajaran-01 referensi derived-en derived
+ロシア,ロシア,Rusia,Russia,,,,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en
+ロシア<ruby>人<rt>じん</rt></ruby>,ロシアじん,orang Rusia,Russian (person),,,ロシア人,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en derived
+ロシア<ruby>語<rt>ご</rt></ruby>,ロシアご,bahasa Rusia,Russian (language),,,ロシア語,Pelajaran 01,negara,139,pelajaran-01 referensi derived-en
+これ,これ,ini (benda yang ada di dekat si pembicara),this (near speaker),,,,Pelajaran 02,I-main,11,pelajaran-02 kosakata derived-en
+それ,それ,itu (benda yang ada di dekat lawan bicara),that (near listener),,,,Pelajaran 02,I-main,12,pelajaran-02 kosakata derived-en
+あれ,あれ,itu (benda yang ada jauh dari si pembicara dan lawan bicara),that over there (far from both),,,,Pelajaran 02,I-main,13,pelajaran-02 kosakata derived-en
+この ～,この ～,～ ini (menerangkan benda atau orang yang ada di dekat si pembicara.),this ~ (before noun),,,,Pelajaran 02,I-main,14,pelajaran-02 kosakata derived-en
+その ～,その ～,～ itu (menerangkan benda atau orang yang ada di dekat lawan bicara.),that ~ (near listener),,,,Pelajaran 02,I-main,15,pelajaran-02 kosakata derived-en
+あの ～,あの ～,～ itu (menerangkan benda atau orang yang ada jauh dari si pembicara dan lawan bicara.),that ~ over there,,,,Pelajaran 02,I-main,16,pelajaran-02 kosakata derived-en
+<ruby>本<rt>ほん</rt></ruby>,ほん,buku,book,,,本,Pelajaran 02,I-main,20,pelajaran-02 kosakata derived-en
+<ruby>辞書<rt>じしょ</rt></ruby>,じしょ,kamus,dictionary,,,辞書,Pelajaran 02,I-main,21,pelajaran-02 kosakata derived-en
+<ruby>雑誌<rt>ざっし</rt></ruby>,ざっし,majalah,magazine,,,雑誌,Pelajaran 02,I-main,22,pelajaran-02 kosakata derived-en
+<ruby>新聞<rt>しんぶん</rt></ruby>,しんぶん,"koran, surat kabar",newspaper,,,新聞,Pelajaran 02,I-main,23,pelajaran-02 kosakata derived-en
+ノート,ノート,"buku tulis, buku catatan",notebook,,,,Pelajaran 02,I-main,24,pelajaran-02 kosakata derived-en
+<ruby>手帳<rt>てちょう</rt></ruby>,てちょう,buku agenda,"pocket planner, organizer",,,手帳,Pelajaran 02,I-main,25,pelajaran-02 kosakata derived-en
+<ruby>名刺<rt>めいし</rt></ruby>,めいし,kartu nama,business card,,,名刺,Pelajaran 02,I-main,26,pelajaran-02 kosakata derived-en
+カード,カード,kartu,card,,,,Pelajaran 02,I-main,27,pelajaran-02 kosakata derived-en
+<ruby>鉛筆<rt>えんぴつ</rt></ruby>,えんぴつ,pensil,pencil,,,鉛筆,Pelajaran 02,I-main,28,pelajaran-02 kosakata derived-en
+ボールペン,ボールペン,bolpoin,ballpoint pen,,,,Pelajaran 02,I-main,29,pelajaran-02 kosakata derived-en
+シャープペンシル,シャープペンシル,"pensil mekanik, pensil isi ulang",mechanical pencil,,,,Pelajaran 02,I-main,30,pelajaran-02 kosakata derived-en
+かぎ,かぎ,kunci,key,,,,Pelajaran 02,I-main,31,pelajaran-02 kosakata derived-en
+<ruby>時計<rt>とけい</rt></ruby>,とけい,"jam, arloji","watch, clock",,,時計,Pelajaran 02,I-main,32,pelajaran-02 kosakata derived-en
+<ruby>傘<rt>かさ</rt></ruby>,かさ,payung,umbrella,,,傘,Pelajaran 02,I-main,33,pelajaran-02 kosakata derived-en
+かばん,かばん,tas,bag,,,,Pelajaran 02,I-main,34,pelajaran-02 kosakata derived-en
+CD,CD,CD,CD,,,,Pelajaran 02,I-main,35,pelajaran-02 kosakata derived-en
+テレビ,テレビ,televisi,television,,,,Pelajaran 02,I-main,36,pelajaran-02 kosakata derived-en
+ラジオ,ラジオ,radio,radio,,,,Pelajaran 02,I-main,37,pelajaran-02 kosakata derived-en
+カメラ,カメラ,kamera,camera,,,,Pelajaran 02,I-main,38,pelajaran-02 kosakata derived-en
+コンピューター,コンピューター,"komputer, PC",computer,,,,Pelajaran 02,I-main,39,pelajaran-02 kosakata derived-en
+<ruby>車<rt>くるま</rt></ruby>,くるま,mobil,car,,,車,Pelajaran 02,I-main,40,pelajaran-02 kosakata derived-en
+<ruby>机<rt>つくえ</rt></ruby>,つくえ,"meja, meja tulis",desk,,,机,Pelajaran 02,I-main,41,pelajaran-02 kosakata derived-en
+いす,いす,kursi,chair,,,,Pelajaran 02,I-main,42,pelajaran-02 kosakata derived-en
+チョコレート,チョコレート,coklat,chocolate,,,,Pelajaran 02,I-main,43,pelajaran-02 kosakata derived-en
+コーヒー,コーヒー,kopi,coffee,,,,Pelajaran 02,I-main,44,pelajaran-02 kosakata derived-en
+[お]<ruby>土産<rt>みやげ</rt></ruby>,[お]みやげ,oleh-oleh,souvenir,,,[お]土産,Pelajaran 02,I-main,45,pelajaran-02 kosakata derived-en
+<ruby>英語<rt>えいご</rt></ruby>,えいご,bahasa Inggris,English (language),,,英語,Pelajaran 02,I-main,46,pelajaran-02 kosakata derived-en
+<ruby>日本語<rt>にほんご</rt></ruby>,にほんご,bahasa Jepang,Japanese (language),,,日本語,Pelajaran 02,I-main,47,pelajaran-02 kosakata derived-en
+～<ruby>語<rt>ご</rt></ruby>,～ご,bahasa ～,~ language,,,～語,Pelajaran 02,I-main,48,pelajaran-02 kosakata derived-en
+<ruby>何<rt>なん</rt></ruby>,なん,apa,what,,,何,Pelajaran 02,I-main,49,pelajaran-02 kosakata derived-en
+そう,そう,begitu,"so, that's right",,,,Pelajaran 02,I-main,50,pelajaran-02 kosakata derived-en
+あのう,あのう,Eee… (ungkapan yang digunakan kepada lawan bicara dalam perasaan ragu-ragu),"um, well...",,,,Pelajaran 02,練習 C,56,pelajaran-02 ungkapan derived-en
+えっ,えっ,Eh (dipakai ketika mendengar sesuatu yang di luar dugaan),oh? (surprise),,,,Pelajaran 02,練習 C,57,pelajaran-02 ungkapan derived-en
+どうぞ。,どうぞ。,Silakan. (digunakan ketika menawarkan sesuatu (barang)),"here you are, please",,,,Pelajaran 02,練習 C,58,pelajaran-02 ungkapan derived-en
+[どうも] ありがとう [ございます]。,[どうも] ありがとう [ございます]。,Terima kasih (banyak).,thank you (very much),,,,Pelajaran 02,練習 C,59,pelajaran-02 ungkapan derived-en
+そうですか。,そうですか。,"O, begitu./O, ya.","I see, is that so?",,,,Pelajaran 02,練習 C,60,pelajaran-02 ungkapan derived-en
+<ruby>違<rt>ちが</rt></ruby>います。,ちがいます。,Bukan./Tidak./Salah.,"no, that's wrong",,,,Pelajaran 02,練習 C,61,pelajaran-02 ungkapan derived-en
+あ,あ,"O, Eh, (dipakai ketika sadar)",oh (realizing),,,,Pelajaran 02,練習 C,62,pelajaran-02 ungkapan derived-en
+これから お<ruby>世話<rt>せわ</rt></ruby>に なります。,これから おせわに なります。,"Mulai sekarang, saya akan meminta bantuannya.",I'll be in your care from now on,,,,Pelajaran 02,会話,68,pelajaran-02 ungkapan derived-en
+こちらこそ [どうぞ] よろしく [お<ruby>願<rt>ねが</rt></ruby>いします]。,こちらこそ [どうぞ] よろしく [おねがいします]。,"Ya, sama-sama. (jawaban terhadap [どうぞ] よろしく [おねがいします]。)","likewise, nice to meet you too",,,,Pelajaran 02,会話,69,pelajaran-02 ungkapan derived-en
+<ruby>佐藤<rt>さとう</rt></ruby>,さとう,marga Jepang (nama keluarga),Satō (surname),,,佐藤,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>鈴木<rt>すずき</rt></ruby>,すずき,marga Jepang (nama keluarga),Suzuki (surname),,,鈴木,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>高橋<rt>たかはし</rt></ruby>,たかはし,marga Jepang (nama keluarga),Takahashi (surname),,,高橋,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>田中<rt>たなか</rt></ruby>,たなか,marga Jepang (nama keluarga),Tanaka (surname),,,田中,Pelajaran 02,nama-keluarga,126,pelajaran-02 referensi derived-en
+<ruby>渡辺<rt>わたなべ</rt></ruby>,わたなべ,marga Jepang (nama keluarga),Watanabe (surname),,,渡辺,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>伊藤<rt>いとう</rt></ruby>,いとう,marga Jepang (nama keluarga),Itō (surname),,,伊藤,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>山本<rt>やまもと</rt></ruby>,やまもと,marga Jepang (nama keluarga),Yamamoto (surname),,,山本,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>中村<rt>なかむら</rt></ruby>,なかむら,marga Jepang (nama keluarga),Nakamura (surname),,,中村,Pelajaran 02,nama-keluarga,127,pelajaran-02 referensi derived-en
+<ruby>小林<rt>こばやし</rt></ruby>,こばやし,marga Jepang (nama keluarga),Kobayashi (surname),,,小林,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>加藤<rt>かとう</rt></ruby>,かとう,marga Jepang (nama keluarga),Katō (surname),,,加藤,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>吉田<rt>よしだ</rt></ruby>,よしだ,marga Jepang (nama keluarga),Yoshida (surname),,,吉田,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>山田<rt>やまだ</rt></ruby>,やまだ,marga Jepang (nama keluarga),Yamada (surname),,,山田,Pelajaran 02,nama-keluarga,128,pelajaran-02 referensi derived-en
+<ruby>佐々木<rt>ささき</rt></ruby>,ささき,marga Jepang (nama keluarga),Sasaki (surname),,,佐々木,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>斎藤<rt>さいとう</rt></ruby>,さいとう,marga Jepang (nama keluarga),Saitō (surname),,,斎藤,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>山口<rt>やまぐち</rt></ruby>,やまぐち,marga Jepang (nama keluarga),Yamaguchi (surname),,,山口,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>松本<rt>まつもと</rt></ruby>,まつもと,marga Jepang (nama keluarga),Matsumoto (surname),,,松本,Pelajaran 02,nama-keluarga,129,pelajaran-02 referensi derived-en
+<ruby>井上<rt>いのうえ</rt></ruby>,いのうえ,marga Jepang (nama keluarga),Inoue (surname),,,井上,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>木村<rt>きむら</rt></ruby>,きむら,marga Jepang (nama keluarga),Kimura (surname),,,木村,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>林<rt>はやし</rt></ruby>,はやし,marga Jepang (nama keluarga),Hayashi (surname),,,林,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+<ruby>清水<rt>しみず</rt></ruby>,しみず,marga Jepang (nama keluarga),Shimizu (surname),,,清水,Pelajaran 02,nama-keluarga,130,pelajaran-02 referensi derived-en
+ここ,ここ,sini,here,,,,Pelajaran 03,I-main,11,pelajaran-03 kosakata derived-en
+そこ,そこ,situ,there,,,,Pelajaran 03,I-main,12,pelajaran-03 kosakata derived-en
+あそこ,あそこ,sana,over there,,,,Pelajaran 03,I-main,13,pelajaran-03 kosakata derived-en
+どこ,どこ,(di) mana,where,,,,Pelajaran 03,I-main,14,pelajaran-03 kosakata derived-en
+こちら,こちら,sini (bentuk sopan dari ここ),here (polite),,,,Pelajaran 03,I-main,15,pelajaran-03 kosakata derived-en
+そちら,そちら,situ (bentuk sopan dari そこ),there (polite),,,,Pelajaran 03,I-main,16,pelajaran-03 kosakata derived-en
+あちら,あちら,sana (bentuk sopan dari あそこ),over there (polite),,,,Pelajaran 03,I-main,17,pelajaran-03 kosakata derived-en
+どちら,どちら,mana (bentuk sopan dari どこ),where (polite),,,,Pelajaran 03,I-main,18,pelajaran-03 kosakata derived-en
+<ruby>教室<rt>きょうしつ</rt></ruby>,きょうしつ,ruang kelas,classroom,,,教室,Pelajaran 03,I-main,19,pelajaran-03 kosakata derived-en
+<ruby>食堂<rt>しょくどう</rt></ruby>,しょくどう,"ruang makan, rumah makan, kantin","dining hall, cafeteria",,,食堂,Pelajaran 03,I-main,20,pelajaran-03 kosakata derived-en
+<ruby>事務所<rt>じむしょ</rt></ruby>,じむしょ,kantor,office,,,事務所,Pelajaran 03,I-main,21,pelajaran-03 kosakata derived-en
+<ruby>会議室<rt>かいぎしつ</rt></ruby>,かいぎしつ,ruang rapat,meeting room,,,会議室,Pelajaran 03,I-main,22,pelajaran-03 kosakata derived-en
+<ruby>受付<rt>うけつけ</rt></ruby>,うけつけ,meja informasi,reception desk,,,受付,Pelajaran 03,I-main,23,pelajaran-03 kosakata derived-en
+ロビー,ロビー,"ruang tunggu, lobi",lobby,,,,Pelajaran 03,I-main,24,pelajaran-03 kosakata derived-en
+<ruby>部屋<rt>へや</rt></ruby>,へや,kamar,room,,,部屋,Pelajaran 03,I-main,25,pelajaran-03 kosakata derived-en
+(お<ruby>手洗<rt>てあら</rt></ruby>い),トイレ (おてあらい),"kamar kecil, toilet, W.C.","toilet, restroom",,,(お手洗い),Pelajaran 03,I-main,26,pelajaran-03 kosakata derived-en
+<ruby>階段<rt>かいだん</rt></ruby>,かいだん,tangga,stairs,,,階段,Pelajaran 03,I-main,27,pelajaran-03 kosakata derived-en
+エレベーター,エレベーター,lift,elevator,,,,Pelajaran 03,I-main,28,pelajaran-03 kosakata derived-en
+エスカレーター,エスカレーター,"tangga berjalan, eskalator",escalator,,,,Pelajaran 03,I-main,29,pelajaran-03 kosakata derived-en
+<ruby>自動販売機<rt>じどうはんばいき</rt></ruby>,じどうはんばいき,mesin jual otomatis,vending machine,,,自動販売機,Pelajaran 03,I-main,30,pelajaran-03 kosakata derived-en
+<ruby>電話<rt>でんわ</rt></ruby>,でんわ,telepon,telephone,,,電話,Pelajaran 03,I-main,31,pelajaran-03 kosakata derived-en
+[お]<ruby>国<rt>くに</rt></ruby>,[お]くに,"negara, negeri",country,,,[お]国,Pelajaran 03,I-main,32,pelajaran-03 kosakata derived-en
+<ruby>会社<rt>かいしゃ</rt></ruby>,かいしゃ,perusahaan,company,,,会社,Pelajaran 03,I-main,33,pelajaran-03 kosakata derived-en
+うち,うち,rumah,"house, home",,,,Pelajaran 03,I-main,34,pelajaran-03 kosakata derived-en
+<ruby>靴<rt>くつ</rt></ruby>,くつ,sepatu,shoes,,,靴,Pelajaran 03,I-main,35,pelajaran-03 kosakata derived-en
+ネクタイ,ネクタイ,dasi,necktie,,,,Pelajaran 03,I-main,36,pelajaran-03 kosakata derived-en
+ワイン,ワイン,anggur,wine,,,,Pelajaran 03,I-main,37,pelajaran-03 kosakata derived-en
+<ruby>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby>,うりば,tempat penjualan,sales floor,,,売り場,Pelajaran 03,I-main,38,pelajaran-03 kosakata derived-en
+<ruby>地下<rt>ちか</rt></ruby>,ちか,"bawah tanah, *basement*",basement,,,地下,Pelajaran 03,I-main,39,pelajaran-03 kosakata derived-en
+―<ruby>階<rt>かい</rt></ruby>,―かい (―がい),"lantai ―, tingkat ―",~ floor,,,―階,Pelajaran 03,I-main,40,pelajaran-03 kosakata derived-en
+<ruby>何階<rt>なんがい</rt></ruby>,なんがい,"lantai berapa, tingkat berapa",which floor,,,何階,Pelajaran 03,I-main,41,pelajaran-03 kosakata derived-en
+―<ruby>円<rt>えん</rt></ruby>,―えん,― yen,~ yen,,,―円,Pelajaran 03,I-main,42,pelajaran-03 kosakata derived-en
+いくら,いくら,berapa,how much,,,,Pelajaran 03,I-main,43,pelajaran-03 kosakata derived-en
+<ruby>百<rt>ひゃく</rt></ruby>,ひゃく,ratus,hundred,,,百,Pelajaran 03,I-main,44,pelajaran-03 kosakata derived-en
+<ruby>千<rt>せん</rt></ruby>,せん,ribu,thousand,,,千,Pelajaran 03,I-main,45,pelajaran-03 kosakata derived-en
+<ruby>万<rt>まん</rt></ruby>,まん,puluh ribu,ten thousand,,,万,Pelajaran 03,I-main,46,pelajaran-03 kosakata derived-en
+すみません。,すみません。,Maaf./Permisi.,excuse me / sorry,,,,Pelajaran 03,練習 C,52,pelajaran-03 ungkapan derived-en
+どうも。,どうも。,Terima kasih.,thanks,,,,Pelajaran 03,練習 C,53,pelajaran-03 ungkapan derived-en
+いらっしゃいませ。,いらっしゃいませ。,Selamat datang./Bisa saya bantu? (ungkapan kepada tamu yang masuk ke toko),"welcome, may I help you?",,,,Pelajaran 03,会話,59,pelajaran-03 ungkapan derived-en
+[～を] <ruby>見<rt>み</rt></ruby>せて ください。,[～を] みせて ください。,Tolong perlihatkan [～].,please show me [~],,,,Pelajaran 03,会話,60,pelajaran-03 ungkapan derived-en
+じゃ,じゃ,"Baiklah, kalau begitu,","well then, so",,,,Pelajaran 03,会話,61,pelajaran-03 ungkapan derived-en
+[～を] ください。,[～を] ください。,Minta [～]./Tolong berikan [～].,[~] please,,,,Pelajaran 03,会話,62,pelajaran-03 ungkapan derived-en
+イタリア,イタリア,Italia,Italy,,,,Pelajaran 03,会話,68,pelajaran-03 kosakata derived-en
+スイス,スイス,Swiss,Switzerland,,,,Pelajaran 03,会話,69,pelajaran-03 kosakata derived-en
+フランス,フランス,Perancis,France,,,,Pelajaran 03,会話,70,pelajaran-03 kosakata derived-en
+ジャカルタ,ジャカルタ,Jakarta,Jakarta,,,,Pelajaran 03,会話,71,pelajaran-03 kosakata derived-en
+バンコク,バンコク,Bangkok,Bangkok,,,,Pelajaran 03,会話,72,pelajaran-03 kosakata derived-en
+ベルリン,ベルリン,Berlin,Berlin,,,,Pelajaran 03,会話,73,pelajaran-03 kosakata derived-en
+<ruby>新大阪<rt>しんおおさか</rt></ruby>,しんおおさか,nama stasiun yang ada di Osaka,Shin-Osaka (station),,,,Pelajaran 03,会話,74,pelajaran-03 kosakata derived-en
+<ruby>遊園地<rt>ゆうえんち</rt></ruby>,ゆうえんち,tempat hiburan,amusement area,Lantai: <ruby>屋上<rt>おくじょう</rt></ruby>,,遊園地,Pelajaran 03,toserba,129,pelajaran-03 referensi derived-en
+レストラン・<ruby>催<rt>もよお</rt></ruby>し<ruby>物会場<rt>ものかいじょう</rt></ruby>,レストラン・もよおしものかいじょう,"restoran, tempat pertunjukan","restaurant, event hall",Lantai: 8<ruby>階<rt>かい</rt></ruby>,,レストラン・催し物会場,Pelajaran 03,toserba,130,pelajaran-03 referensi derived-en
+<ruby>時計<rt>とけい</rt></ruby>・<ruby>眼鏡<rt>めがね</rt></ruby>,とけい・めがね,"jam, kaca mata","watches, eyeglasses",Lantai: 7<ruby>階<rt>かい</rt></ruby>,,時計・眼鏡,Pelajaran 03,toserba,131,pelajaran-03 referensi derived-en
+スポーツ<ruby>用品<rt>ようひん</rt></ruby>・<ruby>旅行用品<rt>りょこうようひん</rt></ruby>,スポーツようひん・りょこうようひん,"peralatan olahraga, peralatan bepergian","sporting goods, travel goods",Lantai: 6<ruby>階<rt>かい</rt></ruby>,,スポーツ用品・旅行用品,Pelajaran 03,toserba,132,pelajaran-03 referensi derived-en
+<ruby>子<rt>こ</rt></ruby>ども<ruby>服<rt>ふく</rt></ruby>・おもちゃ・<ruby>本<rt>ほん</rt></ruby>・<ruby>文房具<rt>ぶんぼうぐ</rt></ruby>,こどもふく・おもちゃ・ほん・ぶんぼうぐ,"pakaian anak, mainan, buku, alat tulis","children's clothes, toys, books, stationery",Lantai: 5<ruby>階<rt>かい</rt></ruby>,,子ども服・おもちゃ・本・文房具,Pelajaran 03,toserba,133,pelajaran-03 referensi derived-en
+<ruby>家具<rt>かぐ</rt></ruby>・<ruby>食器<rt>しょっき</rt></ruby>・<ruby>電化製品<rt>でんかせいひん</rt></ruby>,かぐ・しょっき・でんかせいひん,"perlengkapan rumah, alat makan, barang elektronik","furniture, tableware, electrical appliances",Lantai: 4<ruby>階<rt>かい</rt></ruby>,,家具・食器・電化製品,Pelajaran 03,toserba,134,pelajaran-03 referensi derived-en
+<ruby>紳士服<rt>しんしふく</rt></ruby>,しんしふく,pakaian pria,men's clothing,Lantai: 3<ruby>階<rt>がい</rt></ruby>,,紳士服,Pelajaran 03,toserba,135,pelajaran-03 referensi derived-en
+<ruby>婦人服<rt>ふじんふく</rt></ruby>,ふじんふく,pakaian wanita,women's clothing,Lantai: 2<ruby>階<rt>かい</rt></ruby>,,婦人服,Pelajaran 03,toserba,136,pelajaran-03 referensi derived-en
+<ruby>靴<rt>くつ</rt></ruby>・かばん・アクセサリー・<ruby>化粧品<rt>けしょうひん</rt></ruby>,くつ・かばん・アクセサリー・けしょうひん,"sepatu, tas, perhiasan, kosmetik","shoes, bags, accessories, cosmetics",Lantai: 1<ruby>階<rt>かい</rt></ruby>,,靴・かばん・アクセサリー・化粧品,Pelajaran 03,toserba,137,pelajaran-03 referensi derived-en
+<ruby>食品<rt>しょくひん</rt></ruby>,しょくひん,makanan,food,Lantai: <ruby>地下<rt>ちか</rt></ruby>1<ruby>階<rt>かい</rt></ruby>,,食品,Pelajaran 03,toserba,138,pelajaran-03 referensi derived-en
+<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>,ちゅうしゃじょう,tempat parkir,parking lot,Lantai: <ruby>地下<rt>ちか</rt></ruby>2<ruby>階<rt>かい</rt></ruby>,,駐車場,Pelajaran 03,toserba,139,pelajaran-03 referensi derived-en
+<ruby>起<rt>お</rt></ruby>きます,おきます,bangun,"get up, wake up",,,起きます,Pelajaran 04,I-main,11,pelajaran-04 kosakata derived-en
+<ruby>寝<rt>ね</rt></ruby>ます,ねます,tidur,"sleep, go to bed",,,寝ます,Pelajaran 04,I-main,12,pelajaran-04 kosakata derived-en
+<ruby>働<rt>はたら</rt></ruby>きます,はたらきます,bekerja,work,,,働きます,Pelajaran 04,I-main,13,pelajaran-04 kosakata derived-en
+<ruby>休<rt>やす</rt></ruby>みます,やすみます,"beristirahat, libur","rest, take a day off",,,休みます,Pelajaran 04,I-main,14,pelajaran-04 kosakata derived-en
+<ruby>勉強<rt>べんきょう</rt></ruby>します,べんきょうします,belajar,study,,,勉強します,Pelajaran 04,I-main,15,pelajaran-04 kosakata derived-en
+<ruby>終<rt>お</rt></ruby>わります,おわります,selesai,finish,,,終わります,Pelajaran 04,I-main,16,pelajaran-04 kosakata derived-en
+デパート,デパート,toserba,department store,,,,Pelajaran 04,I-main,17,pelajaran-04 kosakata derived-en
+<ruby>銀行<rt>ぎんこう</rt></ruby>,ぎんこう,bank,bank,,,銀行,Pelajaran 04,I-main,18,pelajaran-04 kosakata derived-en
+<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>,ゆうびんきょく,kantor pos,post office,,,郵便局,Pelajaran 04,I-main,19,pelajaran-04 kosakata derived-en
+<ruby>図書館<rt>としょかん</rt></ruby>,としょかん,perpustakaan,library,,,図書館,Pelajaran 04,I-main,20,pelajaran-04 kosakata derived-en
+<ruby>美術館<rt>びじゅつかん</rt></ruby>,びじゅつかん,gedung kesenian,art museum,,,美術館,Pelajaran 04,I-main,21,pelajaran-04 kosakata derived-en
+<ruby>今<rt>いま</rt></ruby>,いま,sekarang,now,,,今,Pelajaran 04,I-main,22,pelajaran-04 kosakata derived-en
+―<ruby>時<rt>じ</rt></ruby>,―じ,"jam ―, pukul ―",~ o'clock,,,―時,Pelajaran 04,I-main,23,pelajaran-04 kosakata derived-en
+―<ruby>分<rt>ふん</rt></ruby>,―ふん (―ぷん),― menit,~ minutes,,,―分,Pelajaran 04,I-main,24,pelajaran-04 kosakata derived-en
+<ruby>半<rt>はん</rt></ruby>,はん,setengah,half past,,,半,Pelajaran 04,I-main,25,pelajaran-04 kosakata derived-en
+<ruby>何時<rt>なんじ</rt></ruby>,なんじ,"jam berapa, pukul berapa",what time,,,何時,Pelajaran 04,I-main,26,pelajaran-04 kosakata derived-en
+<ruby>何分<rt>なんぷん</rt></ruby>,なんぷん,berapa menit,how many minutes,,,何分,Pelajaran 04,I-main,27,pelajaran-04 kosakata derived-en
+<ruby>午前<rt>ごぜん</rt></ruby>,ごぜん,a.m. (waktu sebelum jam 12 siang),a.m.,,,午前,Pelajaran 04,I-main,28,pelajaran-04 kosakata derived-en
+<ruby>午後<rt>ごご</rt></ruby>,ごご,p.m. (waktu setelah jam 12 siang),p.m.,,,午後,Pelajaran 04,I-main,29,pelajaran-04 kosakata derived-en
+<ruby>朝<rt>あさ</rt></ruby>,あさ,pagi,morning,,,朝,Pelajaran 04,I-main,30,pelajaran-04 kosakata derived-en
+<ruby>昼<rt>ひる</rt></ruby>,ひる,siang,"noon, daytime",,,昼,Pelajaran 04,I-main,31,pelajaran-04 kosakata derived-en
+<ruby>晩<rt>ばん</rt></ruby> (<ruby>夜<rt>よる</rt></ruby>),ばん (よる),malam,"night, evening",,,晩 (夜),Pelajaran 04,I-main,32,pelajaran-04 kosakata derived-en
+おととい,おととい,"dua hari yang lalu, kemarin lusa",day before yesterday,,,,Pelajaran 04,I-main,33,pelajaran-04 kosakata derived-en
+きのう,きのう,kemarin,yesterday,,,,Pelajaran 04,I-main,34,pelajaran-04 kosakata derived-en
+きょう,きょう,hari ini,today,,,,Pelajaran 04,I-main,35,pelajaran-04 kosakata derived-en
+あした,あした,besok,tomorrow,,,,Pelajaran 04,I-main,36,pelajaran-04 kosakata derived-en
+あさって,あさって,lusa,day after tomorrow,,,,Pelajaran 04,I-main,37,pelajaran-04 kosakata derived-en
+けさ,けさ,"pagi ini, tadi pagi",this morning,,,,Pelajaran 04,I-main,38,pelajaran-04 kosakata derived-en
+<ruby>今晩<rt>こんばん</rt></ruby>,こんばん,"malam ini, nanti malam",tonight,,,今晩,Pelajaran 04,I-main,39,pelajaran-04 kosakata derived-en
+<ruby>休<rt>やす</rt></ruby>み,やすみ,"istirahat, cuti, libur","rest, holiday, day off",,,休み,Pelajaran 04,I-main,40,pelajaran-04 kosakata derived-en
+<ruby>昼休<rt>ひるやす</rt></ruby>み,ひるやすみ,istirahat siang,lunch break,,,昼休み,Pelajaran 04,I-main,41,pelajaran-04 kosakata derived-en
+<ruby>試験<rt>しけん</rt></ruby>,しけん,ujian,exam,,,試験,Pelajaran 04,I-main,42,pelajaran-04 kosakata derived-en
+<ruby>会議<rt>かいぎ</rt></ruby>,かいぎ,"rapat, (～を します: mengadakan rapat)",meeting,,,会議,Pelajaran 04,I-main,43,pelajaran-04 kosakata derived-en
+<ruby>映画<rt>えいが</rt></ruby>,えいが,film,movie,,,映画,Pelajaran 04,I-main,44,pelajaran-04 kosakata derived-en
+<ruby>毎朝<rt>まいあさ</rt></ruby>,まいあさ,setiap pagi,every morning,,,毎朝,Pelajaran 04,I-main,45,pelajaran-04 kosakata derived-en
+<ruby>毎晩<rt>まいばん</rt></ruby>,まいばん,setiap malam,every night,,,毎晩,Pelajaran 04,I-main,46,pelajaran-04 kosakata derived-en
+<ruby>毎日<rt>まいにち</rt></ruby>,まいにち,setiap hari,every day,,,毎日,Pelajaran 04,I-main,47,pelajaran-04 kosakata derived-en
+<ruby>月曜日<rt>げつようび</rt></ruby>,げつようび,hari Senin,Monday,,,月曜日,Pelajaran 04,I-main,48,pelajaran-04 kosakata derived-en
+<ruby>火曜日<rt>かようび</rt></ruby>,かようび,hari Selasa,Tuesday,,,火曜日,Pelajaran 04,I-main,49,pelajaran-04 kosakata derived-en
+<ruby>水曜日<rt>すいようび</rt></ruby>,すいようび,hari Rabu,Wednesday,,,水曜日,Pelajaran 04,I-main,50,pelajaran-04 kosakata derived-en
+<ruby>木曜日<rt>もくようび</rt></ruby>,もくようび,hari Kamis,Thursday,,,木曜日,Pelajaran 04,I-main,51,pelajaran-04 kosakata derived-en
+<ruby>金曜日<rt>きんようび</rt></ruby>,きんようび,hari Jumat,Friday,,,金曜日,Pelajaran 04,I-main,52,pelajaran-04 kosakata derived-en
+<ruby>土曜日<rt>どようび</rt></ruby>,どようび,hari Sabtu,Saturday,,,土曜日,Pelajaran 04,I-main,53,pelajaran-04 kosakata derived-en
+<ruby>日曜日<rt>にちようび</rt></ruby>,にちようび,hari Minggu,Sunday,,,日曜日,Pelajaran 04,I-main,54,pelajaran-04 kosakata derived-en
+<ruby>何曜日<rt>なんようび</rt></ruby>,なんようび,hari apa,what day of the week,,,何曜日,Pelajaran 04,I-main,55,pelajaran-04 kosakata derived-en
+～から,～から,dari ～,from ~,,,,Pelajaran 04,I-main,56,pelajaran-04 kosakata derived-en
+～まで,～まで,sampai ～,until ~,,,,Pelajaran 04,I-main,57,pelajaran-04 kosakata derived-en
+～と ～,～と ～,～ dan ～ (digunakan jika menyambung kata benda),~ and ~ (nouns),,,,Pelajaran 04,I-main,58,pelajaran-04 kosakata derived-en
+<ruby>大変<rt>たいへん</rt></ruby>ですね。,たいへんですね。,"O, berat ya. (ungkapan untuk menyatakan rasa simpati dari lawan bicara terhadap si pembicara yang mengalami suatu hal yang dianggap susah)","That's tough, huh.",,,,Pelajaran 04,練習 C,64,pelajaran-04 ungkapan derived-en
+<ruby>番号<rt>ばんごう</rt></ruby>,ばんごう,nomor,number,,,,Pelajaran 04,会話,70,pelajaran-04 kosakata derived-en
+<ruby>何番<rt>なんばん</rt></ruby>,なんばん,nomor berapa,what number,,,,Pelajaran 04,会話,71,pelajaran-04 kosakata derived-en
+そちら,そちら,di situ,there (polite),,,,Pelajaran 04,会話,72,pelajaran-04 kosakata derived-en
+ニューヨーク,ニューヨーク,New York,New York,,,,Pelajaran 04,会話,78,pelajaran-04 kosakata derived-en
+ペキン,ペキン,Beijing (北京),Beijing,,,,Pelajaran 04,会話,79,pelajaran-04 kosakata derived-en
+ロサンゼルス,ロサンゼルス,Los Angeles,Los Angeles,,,,Pelajaran 04,会話,80,pelajaran-04 kosakata derived-en
+ロンドン,ロンドン,London,London,,,,Pelajaran 04,会話,81,pelajaran-04 kosakata derived-en
+あすか,あすか,restoran masakan Jepang fiksi,fictional Japanese restaurant,,,,Pelajaran 04,会話,82,pelajaran-04 kosakata derived-en
+アップル<ruby>銀行<rt>ぎんこう</rt></ruby>,アップルぎんこう,bank fiksi,fictional bank,,,,Pelajaran 04,会話,83,pelajaran-04 kosakata derived-en
+みどり<ruby>図書館<rt>としょかん</rt></ruby>,みどりとしょかん,perpustakaan fiksi,fictional library,,,,Pelajaran 04,会話,84,pelajaran-04 kosakata derived-en
+やまと<ruby>美術館<rt>びじゅつかん</rt></ruby>,やまとびじゅつかん,gedung kesenian fiksi,fictional art museum,,,,Pelajaran 04,会話,85,pelajaran-04 kosakata derived-en
+<ruby>警察署<rt>けいさつしょ</rt></ruby>,けいさつしょ,Kantor polisi,police station,Nomor telepon: 110,,警察署,Pelajaran 04,nomor-darurat,157,pelajaran-04 referensi derived-en
+<ruby>消防署<rt>しょうぼうしょ</rt></ruby>,しょうぼうしょ,pemadam kebakaran,fire station,Nomor telepon: 119,,消防署,Pelajaran 04,nomor-darurat,158,pelajaran-04 referensi derived-en
+<ruby>時報<rt>じほう</rt></ruby>,じほう,pemberitahuan waktu,time announcement,Nomor telepon: 117,,時報,Pelajaran 04,nomor-darurat,159,pelajaran-04 referensi derived-en
+<ruby>天気予報<rt>てんきよほう</rt></ruby>,てんきよほう,ramalan cuaca,weather forecast,Nomor telepon: 177,,天気予報,Pelajaran 04,nomor-darurat,160,pelajaran-04 referensi derived-en
+<ruby>電話番号案内<rt>でんわばんごうあんない</rt></ruby>,でんわばんごうあんない,petunjuk nomor telepon,telephone directory assistance,Nomor telepon: 104,,電話番号案内,Pelajaran 04,nomor-darurat,161,pelajaran-04 referensi derived-en
+〒658-0063,658-0063,kode pos,postal code,,,〒658-0063,Pelajaran 04,alamat,177,pelajaran-04 referensi derived-en
+<ruby>兵庫県<rt>ひょうごけん</rt></ruby>,ひょうごけん,prefektur,Hyogo Prefecture,,,兵庫県,Pelajaran 04,alamat,178,pelajaran-04 referensi derived-en
+<ruby>神戸市<rt>こうべし</rt></ruby>,こうべし,kota,Kobe City,,,神戸市,Pelajaran 04,alamat,179,pelajaran-04 referensi derived-en
+<ruby>中央区<rt>ちゅうおうく</rt></ruby> <ruby>三宮<rt>さんのみや</rt></ruby>,ちゅうおうくさんのみや,daerah,"Chuo-ku, Sannomiya (district)",,,中央区 三宮,Pelajaran 04,alamat,180,pelajaran-04 referensi derived-en
+コウベハイツ,コウベハイツ,nama gedung,Kobe Heights (building name),,,コウベハイツ,Pelajaran 04,alamat,181,pelajaran-04 referensi derived-en
+405<ruby>号<rt>ごう</rt></ruby>,405ごう,nomor bangunan (rumah/apartemen),room/building number 405,,,405号,Pelajaran 04,alamat,182,pelajaran-04 referensi derived-en
+<ruby>行<rt>い</rt></ruby>きます,いきます,pergi,go,,,行きます,Pelajaran 05,I-main,11,pelajaran-05 kosakata derived-en
+<ruby>来<rt>き</rt></ruby>ます,きます,datang,come,,,来ます,Pelajaran 05,I-main,12,pelajaran-05 kosakata derived-en
+<ruby>帰<rt>かえ</rt></ruby>ります,かえります,pulang,"go home, return",,,帰ります,Pelajaran 05,I-main,13,pelajaran-05 kosakata derived-en
+<ruby>学校<rt>がっこう</rt></ruby>,がっこう,sekolah,school,,,学校,Pelajaran 05,I-main,14,pelajaran-05 kosakata derived-en
+スーパー,スーパー,pasar swalayan,supermarket,,,,Pelajaran 05,I-main,15,pelajaran-05 kosakata derived-en
+<ruby>駅<rt>えき</rt></ruby>,えき,stasiun,station,,,駅,Pelajaran 05,I-main,16,pelajaran-05 kosakata derived-en
+<ruby>飛行機<rt>ひこうき</rt></ruby>,ひこうき,pesawat terbang,airplane,,,飛行機,Pelajaran 05,I-main,17,pelajaran-05 kosakata derived-en
+<ruby>船<rt>ふね</rt></ruby>,ふね,kapal laut,ship,,,船,Pelajaran 05,I-main,18,pelajaran-05 kosakata derived-en
+<ruby>電車<rt>でんしゃ</rt></ruby>,でんしゃ,kereta rel listrik,train,,,電車,Pelajaran 05,I-main,19,pelajaran-05 kosakata derived-en
+<ruby>地下鉄<rt>ちかてつ</rt></ruby>,ちかてつ,kereta bawah tanah,subway,,,地下鉄,Pelajaran 05,I-main,20,pelajaran-05 kosakata derived-en
+<ruby>新幹線<rt>しんかんせん</rt></ruby>,しんかんせん,*Shinkansen*,Shinkansen (bullet train),,,新幹線,Pelajaran 05,I-main,21,pelajaran-05 kosakata derived-en
+バス,バス,bus,bus,,,,Pelajaran 05,I-main,22,pelajaran-05 kosakata derived-en
+タクシー,タクシー,taksi,taxi,,,,Pelajaran 05,I-main,23,pelajaran-05 kosakata derived-en
+<ruby>自転車<rt>じてんしゃ</rt></ruby>,じてんしゃ,sepeda,bicycle,,,自転車,Pelajaran 05,I-main,24,pelajaran-05 kosakata derived-en
+<ruby>歩<rt>ある</rt></ruby>いて,あるいて,dengan berjalan kaki,on foot,,,歩いて,Pelajaran 05,I-main,25,pelajaran-05 kosakata derived-en
+<ruby>人<rt>ひと</rt></ruby>,ひと,orang,person,,,人,Pelajaran 05,I-main,26,pelajaran-05 kosakata derived-en
+<ruby>友達<rt>ともだち</rt></ruby>,ともだち,teman,friend,,,友達,Pelajaran 05,I-main,27,pelajaran-05 kosakata derived-en
+<ruby>彼<rt>かれ</rt></ruby>,かれ,"dia, ia (laki-laki)","he, boyfriend",,,彼,Pelajaran 05,I-main,28,pelajaran-05 kosakata derived-en
+<ruby>彼女<rt>かのじょ</rt></ruby>,かのじょ,"dia, ia (perempuan)","she, girlfriend",,,彼女,Pelajaran 05,I-main,29,pelajaran-05 kosakata derived-en
+<ruby>家族<rt>かぞく</rt></ruby>,かぞく,keluarga,family,,,家族,Pelajaran 05,I-main,30,pelajaran-05 kosakata derived-en
+<ruby>一人<rt>ひとり</rt></ruby>で,ひとりで,"sendirian, dengan sendiri","alone, by oneself",,,一人で,Pelajaran 05,I-main,31,pelajaran-05 kosakata derived-en
+<ruby>先週<rt>せんしゅう</rt></ruby>,せんしゅう,minggu lalu,last week,,,先週,Pelajaran 05,I-main,32,pelajaran-05 kosakata derived-en
+<ruby>今週<rt>こんしゅう</rt></ruby>,こんしゅう,minggu ini,this week,,,今週,Pelajaran 05,I-main,33,pelajaran-05 kosakata derived-en
+<ruby>来週<rt>らいしゅう</rt></ruby>,らいしゅう,minggu depan,next week,,,来週,Pelajaran 05,I-main,34,pelajaran-05 kosakata derived-en
+<ruby>先月<rt>せんげつ</rt></ruby>,せんげつ,bulan lalu,last month,,,先月,Pelajaran 05,I-main,35,pelajaran-05 kosakata derived-en
+<ruby>今月<rt>こんげつ</rt></ruby>,こんげつ,bulan ini,this month,,,今月,Pelajaran 05,I-main,36,pelajaran-05 kosakata derived-en
+<ruby>来月<rt>らいげつ</rt></ruby>,らいげつ,bulan depan,next month,,,来月,Pelajaran 05,I-main,37,pelajaran-05 kosakata derived-en
+<ruby>去年<rt>きょねん</rt></ruby>,きょねん,tahun lalu,last year,,,去年,Pelajaran 05,I-main,38,pelajaran-05 kosakata derived-en
+ことし,ことし,tahun ini,this year,,,,Pelajaran 05,I-main,39,pelajaran-05 kosakata derived-en
+<ruby>来年<rt>らいねん</rt></ruby>,らいねん,tahun depan,next year,,,来年,Pelajaran 05,I-main,40,pelajaran-05 kosakata derived-en
+―<ruby>年<rt>ねん</rt></ruby>,―ねん,tahun ―,~ years,,,―年,Pelajaran 05,I-main,41,pelajaran-05 kosakata derived-en
+<ruby>何年<rt>なんねん</rt></ruby>,なんねん,tahun berapa,what year,,,何年,Pelajaran 05,I-main,42,pelajaran-05 kosakata derived-en
+―<ruby>月<rt>がつ</rt></ruby>,―がつ,bulan ―,~ month (month of year),,,―月,Pelajaran 05,I-main,43,pelajaran-05 kosakata derived-en
+<ruby>何月<rt>なんがつ</rt></ruby>,なんがつ,bulan apa,what month,,,何月,Pelajaran 05,I-main,44,pelajaran-05 kosakata derived-en
+1<ruby>日<rt>ついたち</rt></ruby>,ついたち,tanggal satu,the 1st (date),,,1日,Pelajaran 05,I-main,45,pelajaran-05 kosakata derived-en
+2<ruby>日<rt>ふつか</rt></ruby>,ふつか,"tanggal dua, dua hari","the 2nd, two days",,,2日,Pelajaran 05,I-main,46,pelajaran-05 kosakata derived-en
+3<ruby>日<rt>みっか</rt></ruby>,みっか,"tanggal tiga, tiga hari","the 3rd, three days",,,3日,Pelajaran 05,I-main,47,pelajaran-05 kosakata derived-en
+4<ruby>日<rt>よっか</rt></ruby>,よっか,"tanggal empat, empat hari","the 4th, four days",,,4日,Pelajaran 05,I-main,48,pelajaran-05 kosakata derived-en
+5<ruby>日<rt>いつか</rt></ruby>,いつか,"tanggal lima, lima hari","the 5th, five days",,,5日,Pelajaran 05,I-main,49,pelajaran-05 kosakata derived-en
+6<ruby>日<rt>むいか</rt></ruby>,むいか,"tanggal enam, enam hari","the 6th, six days",,,6日,Pelajaran 05,I-main,50,pelajaran-05 kosakata derived-en
+7<ruby>日<rt>なのか</rt></ruby>,なのか,"tanggal tujuh, tujuh hari","the 7th, seven days",,,7日,Pelajaran 05,I-main,51,pelajaran-05 kosakata derived-en
+8<ruby>日<rt>ようか</rt></ruby>,ようか,"tanggal delapan, delapan hari","the 8th, eight days",,,8日,Pelajaran 05,I-main,52,pelajaran-05 kosakata derived-en
+9<ruby>日<rt>ここのか</rt></ruby>,ここのか,"tanggal sembilan, sembilan hari","the 9th, nine days",,,9日,Pelajaran 05,I-main,53,pelajaran-05 kosakata derived-en
+10<ruby>日<rt>とおか</rt></ruby>,とおか,"tanggal sepuluh, sepuluh hari","the 10th, ten days",,,10日,Pelajaran 05,I-main,54,pelajaran-05 kosakata derived-en
+14<ruby>日<rt>じゅうよっか</rt></ruby>,じゅうよっか,"tanggal empat belas, empat belas hari","the 14th, fourteen days",,,14日,Pelajaran 05,I-main,55,pelajaran-05 kosakata derived-en
+20<ruby>日<rt>はつか</rt></ruby>,はつか,"tanggal dua puluh, dua puluh hari","the 20th, twenty days",,,20日,Pelajaran 05,I-main,56,pelajaran-05 kosakata derived-en
+24<ruby>日<rt>にじゅうよっか</rt></ruby>,にじゅうよっか,"tanggal dua puluh empat, dua puluh empat hari","the 24th, twenty-four days",,,24日,Pelajaran 05,I-main,57,pelajaran-05 kosakata derived-en
+―<ruby>日<rt>にち</rt></ruby>,―にち,"tanggal ―, ― hari","~ day (date), ~ days",,,―日,Pelajaran 05,I-main,58,pelajaran-05 kosakata derived-en
+<ruby>何日<rt>なんにち</rt></ruby>,なんにち,"tanggal berapa, berapa hari","what date, how many days",,,何日,Pelajaran 05,I-main,59,pelajaran-05 kosakata derived-en
+いつ,いつ,kapan,when,,,,Pelajaran 05,I-main,60,pelajaran-05 kosakata derived-en
+<ruby>誕生日<rt>たんじょうび</rt></ruby>,たんじょうび,hari ulang tahun,birthday,,,誕生日,Pelajaran 05,I-main,61,pelajaran-05 kosakata derived-en
+そうですね。,そうですね。,"Ya, betul./Ya, begitulah.","Yes, that's right.",,,,Pelajaran 05,練習 C,67,pelajaran-05 ungkapan derived-en
+[どうも] ありがとう ございました。,[どうも] ありがとう ございました。,Terima kasih [banyak].,Thank you (very much).,,,,Pelajaran 05,会話,73,pelajaran-05 ungkapan derived-en
+どう いたしまして。,どう いたしまして。,Sama-sama.,You're welcome.,,,,Pelajaran 05,会話,74,pelajaran-05 ungkapan derived-en
+―<ruby>番線<rt>ばんせん</rt></ruby>,―ばんせん,peron nomor ―,platform ~,,,,Pelajaran 05,会話,75,pelajaran-05 ungkapan derived-en
+<ruby>次<rt>つぎ</rt></ruby>の,つぎの,yang berikutnya,next one,,,,Pelajaran 05,会話,76,pelajaran-05 ungkapan derived-en
+<ruby>普通<rt>ふつう</rt></ruby>,ふつう,biasa,local train,,,,Pelajaran 05,会話,77,pelajaran-05 ungkapan derived-en
+<ruby>急行<rt>きゅうこう</rt></ruby>,きゅうこう,ekspres,express train,,,,Pelajaran 05,会話,78,pelajaran-05 ungkapan derived-en
+<ruby>特急<rt>とっきゅう</rt></ruby>,とっきゅう,super ekspres,limited express train,,,,Pelajaran 05,会話,79,pelajaran-05 ungkapan derived-en
+<ruby>甲子園<rt>こうしえん</rt></ruby>,こうしえん,nama kota yang terletak di dekat Osaka,Kōshien (place near Osaka),,,,Pelajaran 05,会話,85,pelajaran-05 kosakata derived-en
+<ruby>大阪城<rt>おおさかじょう</rt></ruby>,おおさかじょう,nama benteng kuno terkenal di Osaka,Osaka Castle,,,,Pelajaran 05,会話,86,pelajaran-05 kosakata derived-en
+<ruby>元日<rt>がんじつ</rt></ruby>,がんじつ,Tahun Baru,New Year's Day,Tanggal: 1<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>,,元日,Pelajaran 05,hari-libur,142,pelajaran-05 referensi derived-en
+<ruby>成人<rt>せいじん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,せいじんのひ,Hari Perayaan Menjadi Dewasa (20 tahun),Coming of Age Day,Tanggal: 1<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>2<ruby>月曜日<rt>げつようび</rt></ruby>**,,成人の日,Pelajaran 05,hari-libur,143,pelajaran-05 referensi derived-en
+<ruby>建国記念<rt>けんこくきねん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,けんこくきねんのひ,Hari Pembangunan Nasional,National Foundation Day,Tanggal: 2<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>,,建国記念の日,Pelajaran 05,hari-libur,144,pelajaran-05 referensi derived-en
+<ruby>天皇誕生日<rt>てんのうたんじょうび</rt></ruby>,てんのうたんじょうび,Hari Ulang Tahun Kaisar,Emperor's Birthday,Tanggal: 2<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>,,天皇誕生日,Pelajaran 05,hari-libur,145,pelajaran-05 referensi derived-en
+<ruby>春分<rt>しゅんぶん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,しゅんぶんのひ,Hari Equinox pada Musim Semi,Vernal Equinox Day,Tanggal: 3<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>はつか</rt></ruby>*,,春分の日,Pelajaran 05,hari-libur,146,pelajaran-05 referensi derived-en
+<ruby>昭和<rt>しょうわ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,しょうわのひ,Hari Showa,Showa Day,Tanggal: 4<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>,,昭和の日,Pelajaran 05,hari-libur,147,pelajaran-05 referensi derived-en
+<ruby>憲法記念日<rt>けんぽうきねんび</rt></ruby>,けんぽうきねんび,Hari Peringatan Konstitusi,Constitution Memorial Day,Tanggal: 5<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>,,憲法記念日,Pelajaran 05,hari-libur,148,pelajaran-05 referensi derived-en
+みどりの<ruby>日<rt>ひ</rt></ruby>,みどりのひ,Hari Penghijauan,Greenery Day,Tanggal: 5<ruby>月<rt>がつ</rt></ruby>4<ruby>日<rt>よっか</rt></ruby>,,みどりの日,Pelajaran 05,hari-libur,149,pelajaran-05 referensi derived-en
+こどもの<ruby>日<rt>ひ</rt></ruby>,こどものひ,Hari Anak,Children's Day,Tanggal: 5<ruby>月<rt>がつ</rt></ruby>5<ruby>日<rt>いつか</rt></ruby>,,こどもの日,Pelajaran 05,hari-libur,150,pelajaran-05 referensi derived-en
+<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,うみのひ,Hari Bahari,Marine Day,Tanggal: 7<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>3<ruby>月曜日<rt>げつようび</rt></ruby>***,,海の日,Pelajaran 05,hari-libur,151,pelajaran-05 referensi derived-en
+<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,やまのひ,Hari Gunung,Mountain Day,Tanggal: 8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>,,山の日,Pelajaran 05,hari-libur,152,pelajaran-05 referensi derived-en
+<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,けいろうのひ,Hari Hormat Kepada Orang Tua,Respect for the Aged Day,Tanggal: 9<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>3<ruby>月曜日<rt>げつようび</rt></ruby>***,,敬老の日,Pelajaran 05,hari-libur,153,pelajaran-05 referensi derived-en
+<ruby>秋分<rt>しゅうぶん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,しゅうぶんのひ,Hari Equinox pada Musim Gugur,Autumnal Equinox Day,Tanggal: 9<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>*,,秋分の日,Pelajaran 05,hari-libur,154,pelajaran-05 referensi derived-en
+スポーツの<ruby>日<rt>ひ</rt></ruby>,スポーツのひ,Hari Olahraga,Sports Day,Tanggal: 10<ruby>月<rt>がつ</rt></ruby><ruby>第<rt>だい</rt></ruby>2<ruby>月曜日<rt>げつようび</rt></ruby>**,,スポーツの日,Pelajaran 05,hari-libur,155,pelajaran-05 referensi derived-en
+<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,ぶんかのひ,Hari Kebudayaan,Culture Day,Tanggal: 11<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>,,文化の日,Pelajaran 05,hari-libur,156,pelajaran-05 referensi derived-en
+<ruby>勤労感謝<rt>きんろうかんしゃ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>,きんろうかんしゃのひ,Hari Bersyukur untuk Pekerjaan,Labor Thanksgiving Day,Tanggal: 11<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>,,勤労感謝の日,Pelajaran 05,hari-libur,157,pelajaran-05 referensi derived-en
+<ruby>食<rt>た</rt></ruby>べます,たべます,makan,eat,,,食べます,Pelajaran 06,I-main,11,pelajaran-06 kosakata derived-en
+<ruby>飲<rt>の</rt></ruby>みます,のみます,minum,drink,,,飲みます,Pelajaran 06,I-main,12,pelajaran-06 kosakata derived-en
+<ruby>吸<rt>す</rt></ruby>います [たばこを～],すいます [たばこを～],"mengisap [rokok], merokok",smoke (tobacco),,,吸います,Pelajaran 06,I-main,13,pelajaran-06 kosakata derived-en
+<ruby>見<rt>み</rt></ruby>ます,みます,"melihat, menonton","see, watch",,,見ます,Pelajaran 06,I-main,14,pelajaran-06 kosakata derived-en
+<ruby>聞きます<rt>ききます</rt></ruby>,ききます,mendengar,"hear, listen",,,聞きます,Pelajaran 06,I-main,15,pelajaran-06 kosakata derived-en
+<ruby>読<rt>よ</rt></ruby>みます,よみます,membaca,read,,,読みます,Pelajaran 06,I-main,16,pelajaran-06 kosakata derived-en
+<ruby>書<rt>か</rt></ruby>きます,かきます,"menulis, menggambar (かきます juga bermaksud menggambar, tetapi buku ini yang dimaksud menggambar itu tertulis dalam *hiragana*)","write, draw",,,書きます,Pelajaran 06,I-main,17,pelajaran-06 kosakata derived-en
+<ruby>買<rt>か</rt></ruby>います,かいます,membeli,buy,,,買います,Pelajaran 06,I-main,18,pelajaran-06 kosakata derived-en
+<ruby>撮<rt>と</rt></ruby>ります [<ruby>写真<rt>しゃしん</rt></ruby>を～],とります [しゃしんを～],mengambil [foto],take (a photo),,,撮ります [写真を～],Pelajaran 06,I-main,19,pelajaran-06 kosakata derived-en
+します,します,"mengerjakan, melakukan, berbuat",do,,,,Pelajaran 06,I-main,20,pelajaran-06 kosakata derived-en
+<ruby>会<rt>あ</rt></ruby>います [<ruby>友達<rt>ともだち</rt></ruby>に～],あいます [ともだちに～],bertemu [dengan teman],meet (a friend),,,会います [友達に～],Pelajaran 06,I-main,21,pelajaran-06 kosakata derived-en
+ごはん,ごはん,nasi,"rice, meal",,,,Pelajaran 06,I-main,22,pelajaran-06 kosakata derived-en
+<ruby>朝<rt>あさ</rt></ruby>ごはん,あさごはん,sarapan,breakfast,,,朝ごはん,Pelajaran 06,I-main,23,pelajaran-06 kosakata derived-en
+<ruby>昼<rt>ひる</rt></ruby>ごはん,ひるごはん,makan siang,lunch,,,昼ごはん,Pelajaran 06,I-main,24,pelajaran-06 kosakata derived-en
+<ruby>晩<rt>ばん</rt></ruby>ごはん,ばんごはん,makan malam,dinner,,,晩ごはん,Pelajaran 06,I-main,25,pelajaran-06 kosakata derived-en
+パン,パン,roti,bread,,,,Pelajaran 06,I-main,26,pelajaran-06 kosakata derived-en
+<ruby>卵<rt>たまご</rt></ruby>,たまご,telur,egg,,,卵,Pelajaran 06,I-main,27,pelajaran-06 kosakata derived-en
+<ruby>肉<rt>にく</rt></ruby>,にく,daging,meat,,,肉,Pelajaran 06,I-main,28,pelajaran-06 kosakata derived-en
+<ruby>魚<rt>さかな</rt></ruby>,さかな,ikan,fish,,,魚,Pelajaran 06,I-main,29,pelajaran-06 kosakata derived-en
+<ruby>野菜<rt>やさい</rt></ruby>,やさい,sayur,vegetable,,,野菜,Pelajaran 06,I-main,30,pelajaran-06 kosakata derived-en
+<ruby>果物<rt>くだもの</rt></ruby>,くだもの,buah-buahan,fruit,,,果物,Pelajaran 06,I-main,31,pelajaran-06 kosakata derived-en
+<ruby>水<rt>みず</rt></ruby>,みず,air,water,,,水,Pelajaran 06,I-main,32,pelajaran-06 kosakata derived-en
+お<ruby>茶<rt>ちゃ</rt></ruby>,おちゃ,"teh, teh Jepang (teh hijau)","green tea, tea",,,お茶,Pelajaran 06,I-main,33,pelajaran-06 kosakata derived-en
+<ruby>紅茶<rt>こうちゃ</rt></ruby>,こうちゃ,teh,black tea,,,紅茶,Pelajaran 06,I-main,34,pelajaran-06 kosakata derived-en
+<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>,ぎゅうにゅう (ミルク),susu,milk,,,牛乳,Pelajaran 06,I-main,35,pelajaran-06 kosakata derived-en
+ジュース,ジュース,"jus, sari buah",juice,,,,Pelajaran 06,I-main,36,pelajaran-06 kosakata derived-en
+ビール,ビール,bir,beer,,,,Pelajaran 06,I-main,37,pelajaran-06 kosakata derived-en
+[お]<ruby>酒<rt>さけ</rt></ruby>,[お]さけ,minuman keras,"alcohol, liquor",,,[お]酒,Pelajaran 06,I-main,38,pelajaran-06 kosakata derived-en
+たばこ,たばこ,rokok,"tobacco, cigarette",,,,Pelajaran 06,I-main,39,pelajaran-06 kosakata derived-en
+<ruby>手紙<rt>てがみ</rt></ruby>,てがみ,surat,letter,,,手紙,Pelajaran 06,I-main,40,pelajaran-06 kosakata derived-en
+レポート,レポート,laporan,report,,,,Pelajaran 06,I-main,41,pelajaran-06 kosakata derived-en
+<ruby>写真<rt>しゃしん</rt></ruby>,しゃしん,foto,photograph,,,写真,Pelajaran 06,I-main,42,pelajaran-06 kosakata derived-en
+ビデオ,ビデオ,"kaset video, VHS",video,,,,Pelajaran 06,I-main,43,pelajaran-06 kosakata derived-en
+<ruby>店<rt>みせ</rt></ruby>,みせ,toko,shop,,,店,Pelajaran 06,I-main,44,pelajaran-06 kosakata derived-en
+<ruby>庭<rt>にわ</rt></ruby>,にわ,halaman,"garden, yard",,,庭,Pelajaran 06,I-main,45,pelajaran-06 kosakata derived-en
+<ruby>宿題<rt>しゅくだい</rt></ruby>,しゅくだい,"pekerjaan rumah, PR (～を します: mengerjakan PR)",homework,,,宿題,Pelajaran 06,I-main,46,pelajaran-06 kosakata derived-en
+テニス,テニス,tenis (～を します: bermain tenis),tennis,,,,Pelajaran 06,I-main,47,pelajaran-06 kosakata derived-en
+サッカー,サッカー,sepak bola (～を します: bermain sepak bola),soccer,,,,Pelajaran 06,I-main,48,pelajaran-06 kosakata derived-en
+[お]<ruby>花見<rt>はなみ</rt></ruby>,[お]はなみ,"(O) *Hanami*, menikmati bunga *Sakura* (～を します: melihat dan menikmati bunga *Sakura*)","hanami, cherry blossom viewing",,,[お]花見,Pelajaran 06,I-main,49,pelajaran-06 kosakata derived-en
+<ruby>何<rt>なに</rt></ruby>,なに,apa,what,,,何,Pelajaran 06,I-main,50,pelajaran-06 kosakata derived-en
+いっしょに,いっしょに,bersama-sama,together,,,,Pelajaran 06,I-main,51,pelajaran-06 kosakata derived-en
+ちょっと,ちょっと,"sebentar, sedikit","a little, a bit",,,,Pelajaran 06,I-main,52,pelajaran-06 kosakata derived-en
+いつも,いつも,selalu,always,,,,Pelajaran 06,I-main,53,pelajaran-06 kosakata derived-en
+<ruby>時々<rt>ときどき</rt></ruby>,ときどき,kadang-kadang,sometimes,,,時々,Pelajaran 06,I-main,54,pelajaran-06 kosakata derived-en
+それから,それから,"setelah itu, kemudian","after that, then",,,,Pelajaran 06,I-main,55,pelajaran-06 kosakata derived-en
+ええ,ええ,ya,yes,,,,Pelajaran 06,I-main,56,pelajaran-06 kosakata derived-en
+いいですね。,いいですね。,Bagus ya./Baik ya.,That's nice.,,,,Pelajaran 06,I-main,57,pelajaran-06 kosakata derived-en
+わかりました。,わかりました。,Mengerti./Baik.,"I understand, OK.",,,,Pelajaran 06,I-main,58,pelajaran-06 kosakata derived-en
+<ruby>何<rt>なん</rt></ruby>ですか。,なんですか。,Apa?,What is it?,,,,Pelajaran 06,会話,64,pelajaran-06 ungkapan derived-en
+じゃ、また [あした]。,じゃ、また [あした]。,"Ok, sampai jumpa [besok].","Well then, see you [tomorrow].",,,,Pelajaran 06,会話,65,pelajaran-06 ungkapan derived-en
+メキシコ,メキシコ,Meksiko,Mexico,,,,Pelajaran 06,会話,71,pelajaran-06 kosakata derived-en
+<ruby>大阪<rt>おおさか</rt></ruby>デパート,おおさかデパート,toserba fiksi,fictional department store,,,,Pelajaran 06,会話,72,pelajaran-06 kosakata derived-en
+つるや,つるや,restoran fiksi,fictional restaurant,,,,Pelajaran 06,会話,73,pelajaran-06 kosakata derived-en
+フランス<ruby>屋<rt>や</rt></ruby>,フランスや,pasar swalayan fiksi,fictional supermarket,,,,Pelajaran 06,会話,74,pelajaran-06 kosakata derived-en
+<ruby>毎日屋<rt>まいにちや</rt></ruby>,まいにちや,pasar swalayan fiksi,fictional supermarket,,,,Pelajaran 06,会話,75,pelajaran-06 kosakata derived-en
+きゅうり,きゅうり,ketimun,cucumber,,,,Pelajaran 06,食べ物 — Makanan,130,pelajaran-06 referensi derived-en
+トマト,トマト,tomat,tomato,,,,Pelajaran 06,食べ物 — Makanan,131,pelajaran-06 referensi derived-en
+なす,なす,terong,eggplant,,,,Pelajaran 06,食べ物 — Makanan,132,pelajaran-06 referensi derived-en
+まめ,まめ,kacang-kacangan,beans,,,,Pelajaran 06,食べ物 — Makanan,133,pelajaran-06 referensi derived-en
+キャベツ,キャベツ,kol,cabbage,,,,Pelajaran 06,食べ物 — Makanan,134,pelajaran-06 referensi derived-en
+ねぎ,ねぎ,daun bawang,green onion,,,,Pelajaran 06,食べ物 — Makanan,135,pelajaran-06 referensi derived-en
+はくさい,はくさい,sawi,Chinese cabbage,,,,Pelajaran 06,食べ物 — Makanan,136,pelajaran-06 referensi derived-en
+ほうれんそう,ほうれんそう,bayam,spinach,,,,Pelajaran 06,食べ物 — Makanan,137,pelajaran-06 referensi derived-en
+レタス,レタス,letas,lettuce,,,,Pelajaran 06,食べ物 — Makanan,138,pelajaran-06 referensi derived-en
+じゃがいも,じゃがいも,kentang,potato,,,,Pelajaran 06,食べ物 — Makanan,139,pelajaran-06 referensi derived-en
+だいこん,だいこん,lobak,daikon radish,,,,Pelajaran 06,食べ物 — Makanan,140,pelajaran-06 referensi derived-en
+たまねぎ,たまねぎ,bawang,onion,,,,Pelajaran 06,食べ物 — Makanan,141,pelajaran-06 referensi derived-en
+にんじん,にんじん,wortel,carrot,,,,Pelajaran 06,食べ物 — Makanan,142,pelajaran-06 referensi derived-en
+いちご,いちご,stroberi,strawberry,,,,Pelajaran 06,果物 — Buah-buahan,148,pelajaran-06 referensi derived-en
+なし,なし,pir,pear,,,,Pelajaran 06,果物 — Buah-buahan,148,pelajaran-06 referensi derived-en
+もも,もも,buah *peach*,peach,,,,Pelajaran 06,果物 — Buah-buahan,149,pelajaran-06 referensi derived-en
+かき,かき,buah kesemek,persimmon,,,,Pelajaran 06,果物 — Buah-buahan,149,pelajaran-06 referensi derived-en
+すいか,すいか,semangka,watermelon,,,,Pelajaran 06,果物 — Buah-buahan,150,pelajaran-06 referensi derived-en
+みかん,みかん,jeruk,mandarin orange,,,,Pelajaran 06,果物 — Buah-buahan,150,pelajaran-06 referensi derived-en
+ぶどう,ぶどう,anggur,grapes,,,,Pelajaran 06,果物 — Buah-buahan,151,pelajaran-06 referensi derived-en
+りんご,りんご,apel,apple,,,,Pelajaran 06,果物 — Buah-buahan,151,pelajaran-06 referensi derived-en
+バナナ,バナナ,pisang,banana,,,,Pelajaran 06,果物 — Buah-buahan,152,pelajaran-06 referensi derived-en
+ぎゅうにく,ぎゅうにく,daging sapi,beef,,,,Pelajaran 06,食べ物 — Makanan,158,pelajaran-06 referensi derived-en
+とりにく,とりにく,daging ayam,chicken,,,,Pelajaran 06,食べ物 — Makanan,159,pelajaran-06 referensi derived-en
+ぶたにく,ぶたにく,daging babi,pork,,,,Pelajaran 06,食べ物 — Makanan,160,pelajaran-06 referensi derived-en
+ソーセージ,ソーセージ,sosis,sausage,,,,Pelajaran 06,食べ物 — Makanan,161,pelajaran-06 referensi derived-en
+ハム,ハム,ham,ham,,,,Pelajaran 06,食べ物 — Makanan,162,pelajaran-06 referensi derived-en
+こめ,こめ,beras,rice (uncooked),,,,Pelajaran 06,食べ物 — Makanan,168,pelajaran-06 referensi derived-en
+たまご,たまご,telur,egg,,,,Pelajaran 06,食べ物 — Makanan,169,pelajaran-06 referensi derived-en
+あじ,あじ,"ikan *horse mackerel*, ikan *aji*","horse mackerel, aji",,,,Pelajaran 06,魚 — Ikan,175,pelajaran-06 referensi derived-en
+さけ,さけ,ikan salmon,salmon,,,,Pelajaran 06,魚 — Ikan,175,pelajaran-06 referensi derived-en
+いわし,いわし,ikan sarden,sardine,,,,Pelajaran 06,魚 — Ikan,176,pelajaran-06 referensi derived-en
+まぐろ,まぐろ,ikan tuna,tuna,,,,Pelajaran 06,魚 — Ikan,176,pelajaran-06 referensi derived-en
+さば,さば,"ikan kembung, ikan *saba*","mackerel, saba",,,,Pelajaran 06,魚 — Ikan,177,pelajaran-06 referensi derived-en
+たい,たい,ikan kakap,sea bream,,,,Pelajaran 06,魚 — Ikan,177,pelajaran-06 referensi derived-en
+さんま,さんま,"ikan sauri pasifik, ikan *samma*","Pacific saury, sanma",,,,Pelajaran 06,魚 — Ikan,178,pelajaran-06 referensi derived-en
+たら,たら,ikan gabus,cod,,,,Pelajaran 06,魚 — Ikan,178,pelajaran-06 referensi derived-en
+えび,えび,udang,shrimp,,,,Pelajaran 06,食べ物 — Makanan,182,pelajaran-06 referensi derived-en
+かに,かに,kepiting,crab,,,,Pelajaran 06,食べ物 — Makanan,183,pelajaran-06 referensi derived-en
+いか,いか,cumi-cumi,squid,,,,Pelajaran 06,食べ物 — Makanan,184,pelajaran-06 referensi derived-en
+たこ,たこ,gurita,octopus,,,,Pelajaran 06,食べ物 — Makanan,185,pelajaran-06 referensi derived-en
+かい,かい,kerang,clam,,,,Pelajaran 06,食べ物 — Makanan,186,pelajaran-06 referensi derived-en
+<ruby>切<rt>き</rt></ruby>ります,きります,"memotong, menggunting",cut,,,切ります,Pelajaran 07,I-main,11,pelajaran-07 kosakata derived-en
+<ruby>送<rt>おく</rt></ruby>ります,おくります,mengirim,send,,,送ります,Pelajaran 07,I-main,12,pelajaran-07 kosakata derived-en
+あげます,あげます,memberikan,give,,,,Pelajaran 07,I-main,13,pelajaran-07 kosakata derived-en
+もらいます,もらいます,"mendapatkan, menerima","receive, get",,,,Pelajaran 07,I-main,14,pelajaran-07 kosakata derived-en
+<ruby>貸<rt>か</rt></ruby>します,かします,"meminjamkan, menyewakan","lend, rent out",,,貸します,Pelajaran 07,I-main,15,pelajaran-07 kosakata derived-en
+<ruby>借<rt>か</rt></ruby>ります,かります,"meminjam, menyewa","borrow, rent",,,借ります,Pelajaran 07,I-main,16,pelajaran-07 kosakata derived-en
+<ruby>教<rt>おし</rt></ruby>えます,おしえます,mengajar,teach,,,教えます,Pelajaran 07,I-main,17,pelajaran-07 kosakata derived-en
+<ruby>習<rt>なら</rt></ruby>います,ならいます,belajar,learn,,,習います,Pelajaran 07,I-main,18,pelajaran-07 kosakata derived-en
+[<ruby>電話<rt>でんわ</rt></ruby>を～],かけます [でんわを～],menelepon,make a phone call,,,[電話を～],Pelajaran 07,I-main,19,pelajaran-07 kosakata derived-en
+<ruby>手<rt>て</rt></ruby>,て,tangan,hand,,,手,Pelajaran 07,I-main,20,pelajaran-07 kosakata derived-en
+はし,はし,sumpit,chopsticks,,,,Pelajaran 07,I-main,21,pelajaran-07 kosakata derived-en
+スプーン,スプーン,sendok,spoon,,,,Pelajaran 07,I-main,22,pelajaran-07 kosakata derived-en
+ナイフ,ナイフ,pisau,knife,,,,Pelajaran 07,I-main,23,pelajaran-07 kosakata derived-en
+フォーク,フォーク,garpu,fork,,,,Pelajaran 07,I-main,24,pelajaran-07 kosakata derived-en
+はさみ,はさみ,gunting,scissors,,,,Pelajaran 07,I-main,25,pelajaran-07 kosakata derived-en
+パソコン,パソコン,"komputer, PC",personal computer,,,,Pelajaran 07,I-main,26,pelajaran-07 kosakata derived-en
+ケータイ,ケータイ,HP,mobile phone,,,,Pelajaran 07,I-main,27,pelajaran-07 kosakata derived-en
+メール,メール,*e-mail*,email,,,,Pelajaran 07,I-main,28,pelajaran-07 kosakata derived-en
+<ruby>年賀状<rt>ねんがじょう</rt></ruby>,ねんがじょう,kartu tahun baru,New Year's card,,,年賀状,Pelajaran 07,I-main,29,pelajaran-07 kosakata derived-en
+パンチ,パンチ,pelubang kertas,hole punch,,,,Pelajaran 07,I-main,30,pelajaran-07 kosakata derived-en
+ホッチキス,ホッチキス,stapler,stapler,,,,Pelajaran 07,I-main,31,pelajaran-07 kosakata derived-en
+セロテープ,セロテープ,selotip,Scotch tape,,,,Pelajaran 07,I-main,32,pelajaran-07 kosakata derived-en
+<ruby>消<rt>け</rt></ruby>しゴム,けしゴム,penghapus karet,eraser,,,消しゴム,Pelajaran 07,I-main,33,pelajaran-07 kosakata derived-en
+<ruby>紙<rt>かみ</rt></ruby>,かみ,kertas,paper,,,紙,Pelajaran 07,I-main,34,pelajaran-07 kosakata derived-en
+<ruby>花<rt>はな</rt></ruby>,はな,bunga,flower,,,花,Pelajaran 07,I-main,35,pelajaran-07 kosakata derived-en
+シャツ,シャツ,kemeja,shirt,,,,Pelajaran 07,I-main,36,pelajaran-07 kosakata derived-en
+プレゼント,プレゼント,"kado, hadiah","present, gift",,,,Pelajaran 07,I-main,37,pelajaran-07 kosakata derived-en
+<ruby>荷物<rt>にもつ</rt></ruby>,にもつ,barang,"luggage, package",,,荷物,Pelajaran 07,I-main,38,pelajaran-07 kosakata derived-en
+お<ruby>金<rt>かね</rt></ruby>,おかね,uang,money,,,お金,Pelajaran 07,I-main,39,pelajaran-07 kosakata derived-en
+<ruby>切符<rt>きっぷ</rt></ruby>,きっぷ,karcis,ticket,,,切符,Pelajaran 07,I-main,40,pelajaran-07 kosakata derived-en
+クリスマス,クリスマス,Natal,Christmas,,,,Pelajaran 07,I-main,41,pelajaran-07 kosakata derived-en
+<ruby>父<rt>ちち</rt></ruby>,ちち,"bapak, ayah",(my) father,,,父,Pelajaran 07,I-main,42,pelajaran-07 kosakata derived-en
+<ruby>母<rt>はは</rt></ruby>,はは,ibu,(my) mother,,,母,Pelajaran 07,I-main,43,pelajaran-07 kosakata derived-en
+お<ruby>父<rt>とう</rt></ruby>さん,おとうさん,"bapak, ayah (ayah orang lain, dan digunakan untuk bapak kandung sendiri juga ketika memanggilnya)",father (someone else's),,,お父さん,Pelajaran 07,I-main,44,pelajaran-07 kosakata derived-en
+お<ruby>母<rt>かあ</rt></ruby>さん,おかあさん,"ibu (ibu orang lain, dan digunakan untuk ibu kandung sendiri juga ketika memanggilnya)",mother (someone else's),,,お母さん,Pelajaran 07,I-main,45,pelajaran-07 kosakata derived-en
+もう,もう,sudah,already,,,,Pelajaran 07,I-main,46,pelajaran-07 kosakata derived-en
+まだ,まだ,belum,not yet,,,,Pelajaran 07,I-main,47,pelajaran-07 kosakata derived-en
+これから,これから,mulai dari sekarang,from now on,,,,Pelajaran 07,I-main,48,pelajaran-07 kosakata derived-en
+[～、] すてきですね。,[～、] すてきですね。,[～] bagus ya./[～] indah ya.,How lovely!,,,,Pelajaran 07,練習 C,54,pelajaran-07 ungkapan derived-en
+いらっしゃい。,いらっしゃい。,Selamat datang.,Welcome!,,,,Pelajaran 07,会話,60,pelajaran-07 ungkapan derived-en
+どうぞ お<ruby>上<rt>あ</rt></ruby>がり ください。,どうぞ おあがり ください。,Silakan masuk.,Please come in.,,,,Pelajaran 07,会話,61,pelajaran-07 ungkapan derived-en
+<ruby>失礼<rt>しつれい</rt></ruby>します。,しつれいします。,Permisi.,Excuse me (entering/leaving),,,,Pelajaran 07,会話,62,pelajaran-07 ungkapan derived-en
+[～は] いかがですか。,[～は] いかがですか。,Bagaimana [～]? (digunakan saat menawarkan sesuatu kepada orang),Would you like [~]?,,,,Pelajaran 07,会話,63,pelajaran-07 ungkapan derived-en
+いただきます。,いただきます。,Selamat makan! (diucapkan sebelum minum dan makan makanan),Thank you for the meal (before eating),,,,Pelajaran 07,会話,64,pelajaran-07 ungkapan derived-en
+ごちそうさま[でした]。,ごちそうさま[でした]。,Terima kasih atas hidangannya. (diucapkan setelah minum dan makan makanan),Thank you for the meal (after eating),,,,Pelajaran 07,会話,65,pelajaran-07 ungkapan derived-en
+スペイン,スペイン,Spanyol,Spain,,,,Pelajaran 07,会話,71,pelajaran-07 kosakata derived-en
+<ruby>祖母<rt>そぼ</rt></ruby>,そぼ,nenek,(my) grandmother,,keluarga sendiri,祖母,Pelajaran 07,わたしの 家族 — Keluarga Saya,136,pelajaran-07 referensi derived-en hint
+<ruby>祖父<rt>そふ</rt></ruby>,そふ,kakek,(my) grandfather,,keluarga sendiri,祖父,Pelajaran 07,わたしの 家族 — Keluarga Saya,137,pelajaran-07 referensi derived-en hint
+<ruby>祖父母<rt>そふぼ</rt></ruby>,そふぼ,kakek nenek,grandparents,,keluarga sendiri,祖父母,Pelajaran 07,わたしの 家族 — Keluarga Saya,138,pelajaran-07 referensi derived-en hint
+<ruby>母<rt>はは</rt></ruby>,はは,ibu,(my) mother,,keluarga sendiri,母,Pelajaran 07,わたしの 家族 — Keluarga Saya,139,pelajaran-07 referensi derived-en hint
+<ruby>父<rt>ちち</rt></ruby>,ちち,ayah,(my) father,,keluarga sendiri,父,Pelajaran 07,わたしの 家族 — Keluarga Saya,140,pelajaran-07 referensi derived-en hint
+<ruby>両親<rt>りょうしん</rt></ruby>,りょうしん,orang tua,parents,,keluarga sendiri,両親,Pelajaran 07,わたしの 家族 — Keluarga Saya,141,pelajaran-07 referensi derived-en hint
+<ruby>妹<rt>いもうと</rt></ruby>,いもうと,adik perempuan,(my) younger sister,,keluarga sendiri,妹,Pelajaran 07,わたしの 家族 — Keluarga Saya,142,pelajaran-07 referensi derived-en hint
+<ruby>弟<rt>おとうと</rt></ruby>,おとうと,adik laki-laki,(my) younger brother,,keluarga sendiri,弟,Pelajaran 07,わたしの 家族 — Keluarga Saya,143,pelajaran-07 referensi derived-en hint
+<ruby>姉<rt>あね</rt></ruby>,あね,kakak perempuan,(my) older sister,,keluarga sendiri,姉,Pelajaran 07,わたしの 家族 — Keluarga Saya,144,pelajaran-07 referensi derived-en hint
+<ruby>兄<rt>あに</rt></ruby>,あに,kakak laki-laki,(my) older brother,,keluarga sendiri,兄,Pelajaran 07,わたしの 家族 — Keluarga Saya,145,pelajaran-07 referensi derived-en hint
+<ruby>兄弟<rt>きょうだい</rt></ruby>,きょうだい,saudara,siblings,,keluarga sendiri,兄弟,Pelajaran 07,わたしの 家族 — Keluarga Saya,146,pelajaran-07 referensi derived-en hint
+<ruby>妻<rt>つま</rt></ruby>,つま,istri,(my) wife,,keluarga sendiri,妻,Pelajaran 07,わたしの 家族 — Keluarga Saya,147,pelajaran-07 referensi derived-en hint
+<ruby>夫<rt>おっと</rt></ruby>,おっと,suami,(my) husband,,keluarga sendiri,夫,Pelajaran 07,わたしの 家族 — Keluarga Saya,148,pelajaran-07 referensi derived-en hint
+わたし,わたし,saya,I,,keluarga sendiri,わたし,Pelajaran 07,わたしの 家族 — Keluarga Saya,149,pelajaran-07 referensi derived-en hint
+<ruby>夫婦<rt>ふうふ</rt></ruby>,ふうふ,pasangan suami istri,married couple,,keluarga sendiri,夫婦,Pelajaran 07,わたしの 家族 — Keluarga Saya,150,pelajaran-07 referensi derived-en hint
+<ruby>娘<rt>むすめ</rt></ruby>,むすめ,anak perempuan,(my) daughter,,keluarga sendiri,娘,Pelajaran 07,わたしの 家族 — Keluarga Saya,151,pelajaran-07 referensi derived-en hint
+<ruby>息子<rt>むすこ</rt></ruby>,むすこ,anak laki-laki,(my) son,,keluarga sendiri,息子,Pelajaran 07,わたしの 家族 — Keluarga Saya,152,pelajaran-07 referensi derived-en hint
+<ruby>子<rt>こ</rt></ruby>ども,こども,anak,child,,keluarga sendiri,子ども,Pelajaran 07,わたしの 家族 — Keluarga Saya,153,pelajaran-07 referensi derived-en hint
+おばあさん,おばあさん,nenek,grandmother (someone else's),,keluarga orang lain,おばあさん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,159,pelajaran-07 referensi derived-en hint
+おじいさん,おじいさん,kakek,grandfather (someone else's),,keluarga orang lain,おじいさん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,160,pelajaran-07 referensi derived-en hint
+お<ruby>母<rt>かあ</rt></ruby>さん,おかあさん,ibu,mother (someone else's),,keluarga orang lain,お母さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,161,pelajaran-07 referensi derived-en hint
+お<ruby>父<rt>とう</rt></ruby>さん,おとうさん,ayah,father (someone else's),,keluarga orang lain,お父さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,162,pelajaran-07 referensi derived-en hint
+ご<ruby>両親<rt>りょうしん</rt></ruby>,ごりょうしん,orang tua,parents (someone else's),,keluarga orang lain,ご両親,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,163,pelajaran-07 referensi derived-en hint
+<ruby>妹<rt>いもうと</rt></ruby>さん,いもうとさん,adik perempuan,younger sister (someone else's),,keluarga orang lain,妹さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,164,pelajaran-07 referensi derived-en hint
+<ruby>弟<rt>おとうと</rt></ruby>さん,おとうとさん,adik laki-laki,younger brother (someone else's),,keluarga orang lain,弟さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,165,pelajaran-07 referensi derived-en hint
+お<ruby>姉<rt>ねえ</rt></ruby>さん,おねえさん,kakak perempuan,older sister (someone else's),,keluarga orang lain,お姉さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,166,pelajaran-07 referensi derived-en hint
+お<ruby>兄<rt>にい</rt></ruby>さん,おにいさん,kakak laki-laki,older brother (someone else's),,keluarga orang lain,お兄さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,167,pelajaran-07 referensi derived-en hint
+ご<ruby>兄弟<rt>きょうだい</rt></ruby>,ごきょうだい,saudara,siblings (someone else's),,keluarga orang lain,ご兄弟,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,168,pelajaran-07 referensi derived-en hint
+<ruby>奥<rt>おく</rt></ruby>さん,おくさん,istri,wife (someone else's),,keluarga orang lain,奥さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,169,pelajaran-07 referensi derived-en hint
+(ご<ruby>主人<rt>しゅじん</rt></ruby>),(ごしゅじん),suami,husband (someone else's),,keluarga orang lain,(ご主人),Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,170,pelajaran-07 referensi derived-en hint
+<ruby>田中<rt>たなか</rt></ruby>さん,たなかさん,Saudara Tanaka,Mr./Ms. Tanaka,,keluarga orang lain,田中さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,171,pelajaran-07 referensi derived-en hint
+ご<ruby>夫婦<rt>ふうふ</rt></ruby>,ごふうふ,pasangan suami istri,married couple (someone else's),,keluarga orang lain,ご夫婦,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,172,pelajaran-07 referensi derived-en hint
+<ruby>娘<rt>むすめ</rt></ruby>さん,むすめさん,anak perempuan,daughter (someone else's),,keluarga orang lain,娘さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,173,pelajaran-07 referensi derived-en hint
+<ruby>息子<rt>むすこ</rt></ruby>さん,むすこさん,anak laki-laki,son (someone else's),,keluarga orang lain,息子さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,174,pelajaran-07 referensi derived-en hint
+お<ruby>子<rt>こ</rt></ruby>さん,おこさん,anak,child (someone else's),,keluarga orang lain,お子さん,Pelajaran 07,田中さんの 家族 — Keluarga Saudara Tanaka,175,pelajaran-07 referensi derived-en hint
+ハンサム[な],ハンサム[な],"tampan, gagah, ganteng",handsome,,,,Pelajaran 08,I-main,11,pelajaran-08 kosakata derived-en
+きれい[な],きれい[な],"cantik, bersih","beautiful, clean",,,,Pelajaran 08,I-main,12,pelajaran-08 kosakata derived-en
+<ruby>静<rt>しず</rt></ruby>か[な],しずか[な],"sunyi, tenang",quiet,,,静か[な],Pelajaran 08,I-main,13,pelajaran-08 kosakata derived-en
+にぎやか[な],にぎやか[な],ramai,"lively, busy (place)",,,,Pelajaran 08,I-main,14,pelajaran-08 kosakata derived-en
+<ruby>有名<rt>ゆうめい</rt></ruby>[な],ゆうめい[な],terkenal,famous,,,有名[な],Pelajaran 08,I-main,15,pelajaran-08 kosakata derived-en
+<ruby>親切<rt>しんせつ</rt></ruby>[な],しんせつ[な],baik hati (tidak digunakan untuk keluarga sendiri),kind (not about one's own family),,,親切[な],Pelajaran 08,I-main,16,pelajaran-08 kosakata derived-en
+<ruby>元気<rt>げんき</rt></ruby>[な],げんき[な],sehat walafiat,"healthy, energetic",,,元気[な],Pelajaran 08,I-main,17,pelajaran-08 kosakata derived-en
+<ruby>暇<rt>ひま</rt></ruby>[な],ひま[な],senggang,"free (time), not busy",,,暇[な],Pelajaran 08,I-main,18,pelajaran-08 kosakata derived-en
+<ruby>便利<rt>べんり</rt></ruby>[な],べんり[な],praktis,"convenient, handy",,,便利[な],Pelajaran 08,I-main,19,pelajaran-08 kosakata derived-en
+すてき[な],すてき[な],bagus,"lovely, nice",,,,Pelajaran 08,I-main,20,pelajaran-08 kosakata derived-en
+<ruby>大<rt>おお</rt></ruby>きい,おおきい,besar,big,,,大きい,Pelajaran 08,I-main,21,pelajaran-08 kosakata derived-en
+<ruby>小<rt>ちい</rt></ruby>さい,ちいさい,kecil,small,,,小さい,Pelajaran 08,I-main,22,pelajaran-08 kosakata derived-en
+<ruby>新<rt>あたら</rt></ruby>しい,あたらしい,baru,new,,,新しい,Pelajaran 08,I-main,23,pelajaran-08 kosakata derived-en
+<ruby>古<rt>ふる</rt></ruby>い,ふるい,"lama, tua",old (thing),,,古い,Pelajaran 08,I-main,24,pelajaran-08 kosakata derived-en
+いい (よい),いい (よい),"baik, bagus",good,,,,Pelajaran 08,I-main,25,pelajaran-08 kosakata derived-en
+<ruby>悪<rt>わる</rt></ruby>い,わるい,"buruk, jelek",bad,,,悪い,Pelajaran 08,I-main,26,pelajaran-08 kosakata derived-en
+<ruby>暑<rt>あつ</rt></ruby>い、<ruby>熱<rt>あつ</rt></ruby>い,あつい,panas,hot (weather/thing),,,暑い、熱い,Pelajaran 08,I-main,27,pelajaran-08 kosakata derived-en
+<ruby>寒<rt>さむ</rt></ruby>い,さむい,dingin (mengungkapkan tentang suhu udara),cold (weather),,,寒い,Pelajaran 08,I-main,28,pelajaran-08 kosakata derived-en
+<ruby>冷<rt>つめ</rt></ruby>たい,つめたい,dingin (mengungkapkan tentang rasa benda),"cold (thing, drink)",,,冷たい,Pelajaran 08,I-main,29,pelajaran-08 kosakata derived-en
+<ruby>難<rt>むずか</rt></ruby>しい,むずかしい,"sulit, susah",difficult,,,難しい,Pelajaran 08,I-main,30,pelajaran-08 kosakata derived-en
+<ruby>易<rt>やさ</rt></ruby>しい,やさしい,"mudah, gampang",easy,,,易しい,Pelajaran 08,I-main,31,pelajaran-08 kosakata derived-en
+<ruby>高<rt>たか</rt></ruby>い,たかい,"mahal, tinggi","expensive, tall",,,高い,Pelajaran 08,I-main,32,pelajaran-08 kosakata derived-en
+<ruby>安<rt>やす</rt></ruby>い,やすい,murah,cheap,,,安い,Pelajaran 08,I-main,33,pelajaran-08 kosakata derived-en
+<ruby>低<rt>ひく</rt></ruby>い,ひくい,rendah,low,,,低い,Pelajaran 08,I-main,34,pelajaran-08 kosakata derived-en
+おもしろい,おもしろい,menarik,interesting,,,,Pelajaran 08,I-main,35,pelajaran-08 kosakata derived-en
+おいしい,おいしい,enak,delicious,,,,Pelajaran 08,I-main,36,pelajaran-08 kosakata derived-en
+<ruby>忙<rt>いそが</rt></ruby>しい,いそがしい,sibuk,busy,,,忙しい,Pelajaran 08,I-main,37,pelajaran-08 kosakata derived-en
+<ruby>楽<rt>たの</rt></ruby>しい,たのしい,senang,"fun, enjoyable",,,楽しい,Pelajaran 08,I-main,38,pelajaran-08 kosakata derived-en
+<ruby>白<rt>しろ</rt></ruby>い,しろい,putih,white,,,白い,Pelajaran 08,I-main,39,pelajaran-08 kosakata derived-en
+<ruby>黒<rt>くろ</rt></ruby>い,くろい,hitam,black,,,黒い,Pelajaran 08,I-main,40,pelajaran-08 kosakata derived-en
+<ruby>赤<rt>あか</rt></ruby>い,あかい,merah,red,,,赤い,Pelajaran 08,I-main,41,pelajaran-08 kosakata derived-en
+<ruby>青<rt>あお</rt></ruby>い,あおい,biru,blue,,,青い,Pelajaran 08,I-main,42,pelajaran-08 kosakata derived-en
+<ruby>桜<rt>さくら</rt></ruby>,さくら,*Sakura*,cherry blossom,,,桜,Pelajaran 08,I-main,43,pelajaran-08 kosakata derived-en
+<ruby>山<rt>やま</rt></ruby>,やま,gunung,mountain,,,山,Pelajaran 08,I-main,44,pelajaran-08 kosakata derived-en
+<ruby>町<rt>まち</rt></ruby>,まち,kota,"town, city",,,町,Pelajaran 08,I-main,45,pelajaran-08 kosakata derived-en
+<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>,たべもの,makanan,food,,,食べ物,Pelajaran 08,I-main,46,pelajaran-08 kosakata derived-en
+<ruby>所<rt>ところ</rt></ruby>,ところ,tempat,place,,,所,Pelajaran 08,I-main,47,pelajaran-08 kosakata derived-en
+<ruby>寮<rt>りょう</rt></ruby>,りょう,asrama,dormitory,,,寮,Pelajaran 08,I-main,48,pelajaran-08 kosakata derived-en
+レストラン,レストラン,restoran,restaurant,,,,Pelajaran 08,I-main,49,pelajaran-08 kosakata derived-en
+<ruby>生活<rt>せいかつ</rt></ruby>,せいかつ,kehidupan,life,,,生活,Pelajaran 08,I-main,50,pelajaran-08 kosakata derived-en
+[お]<ruby>仕事<rt>しごと</rt></ruby>,[お]しごと,pekerjaan (～を します: bekerja),"work, job",,,[お]仕事,Pelajaran 08,I-main,51,pelajaran-08 kosakata derived-en
+どう,どう,bagaimana,"how, in what way",,,,Pelajaran 08,I-main,52,pelajaran-08 kosakata derived-en
+どんな ～,どんな ～,yang bagaimana ～,what kind of ~,,,,Pelajaran 08,I-main,53,pelajaran-08 kosakata derived-en
+とても,とても,"sangat, ～ sekali",very,,,,Pelajaran 08,I-main,54,pelajaran-08 kosakata derived-en
+あまり,あまり,"kurang begitu ～, tidak begitu ～ (diikuti dengan kalimat negatif)",not very (with negative),,,,Pelajaran 08,I-main,55,pelajaran-08 kosakata derived-en
+そして,そして,"kemudian, dan (digunakan untuk menyambung kalimat)","and then, and",,,,Pelajaran 08,I-main,56,pelajaran-08 kosakata derived-en
+～が、～,～が、～,"～, tetapi ～","~, but ~",,,,Pelajaran 08,I-main,57,pelajaran-08 kosakata derived-en
+お<ruby>元気<rt>げんき</rt></ruby>ですか。,おげんきですか。,Apa kabar?,How are you?,,,,Pelajaran 08,練習 C,63,pelajaran-08 ungkapan derived-en
+そうですね。,そうですね。,Bagaimana ya?,"Well, let me see...",,,,Pelajaran 08,練習 C,64,pelajaran-08 ungkapan derived-en
+[～、] もう <ruby>一杯<rt>いっぱい</rt></ruby> いかがですか。,[～、] もう いっぱい いかがですか。,Mau tambah [～] secangkir lagi?,Would you like another cup of [~]?,,,,Pelajaran 08,会話,70,pelajaran-08 ungkapan derived-en
+[いいえ、] けっこうです。,[いいえ、] けっこうです。,"[Tidak,] terima kasih, saya sudah cukup.","No, thank you, I'm full.",,,,Pelajaran 08,会話,71,pelajaran-08 ungkapan derived-en
+もう ～です[ね]。,もう ～です[ね]。,Sudah ～ [ya].,It's already ~.,,,,Pelajaran 08,会話,72,pelajaran-08 ungkapan derived-en
+そろそろ <ruby>失礼<rt>しつれい</rt></ruby>します。,そろそろ しつれいします。,"Maaf, saya mau pamit dulu.",I should be going now.,,,,Pelajaran 08,会話,73,pelajaran-08 ungkapan derived-en
+いいえ。,いいえ。,Sama-sama.,Not at all.,,,,Pelajaran 08,会話,74,pelajaran-08 ungkapan derived-en
+また いらっしゃって ください。,また いらっしゃって ください。,Silakan datang lagi.,Please come again.,,,,Pelajaran 08,会話,75,pelajaran-08 ungkapan derived-en
+シャンハイ,シャンハイ,Shanghai (上海),Shanghai,,,,Pelajaran 08,会話,81,pelajaran-08 kosakata derived-en
+<ruby>金閣寺<rt>きんかくじ</rt></ruby>,きんかくじ,kuil Kinkakuji,Kinkaku-ji temple,,,,Pelajaran 08,会話,82,pelajaran-08 kosakata derived-en
+<ruby>奈良公園<rt>ならこうえん</rt></ruby>,ならこうえん,taman Nara,Nara Park,,,,Pelajaran 08,会話,83,pelajaran-08 kosakata derived-en
+<ruby>富士山<rt>ふじさん</rt></ruby>,ふじさん,gunung Fuji (gunung yang tertinggi di Jepang),Mount Fuji (highest mountain in Japan),,,,Pelajaran 08,会話,84,pelajaran-08 kosakata derived-en
+「<ruby>七人<rt>しちにん</rt></ruby>の <ruby>侍<rt>さむらい</rt></ruby>」,「しちにんの さむらい」,Tujuh orang *Samurai* (film lama oleh Akira Kurosawa),"""Seven Samurai"" (old film by Akira Kurosawa)",,,,Pelajaran 08,会話,85,pelajaran-08 kosakata derived-en
+<ruby>白<rt>しろ</rt></ruby>,しろ,putih,white (noun),,kata benda,白(しろ),Pelajaran 08,warna,148,pelajaran-08 referensi derived-en hint
+<ruby>白<rt>しろ</rt></ruby>い,しろい,putih,white (i-adjective),,kata sifat,白い,Pelajaran 08,warna,148,pelajaran-08 referensi derived-en hint
+<ruby>黄色<rt>きいろ</rt></ruby>,きいろ,kuning,yellow (noun),,kata benda,黄色(きいろ),Pelajaran 08,warna,148,pelajaran-08 referensi derived-en hint
+<ruby>黄色<rt>きいろ</rt></ruby>い,きいろい,kuning,yellow (i-adjective),,kata sifat,黄色い,Pelajaran 08,warna,148,pelajaran-08 referensi derived-en hint
+<ruby>黒<rt>くろ</rt></ruby>,くろ,hitam,black (noun),,kata benda,黒(くろ),Pelajaran 08,warna,149,pelajaran-08 referensi derived-en hint
+<ruby>黒<rt>くろ</rt></ruby>い,くろい,hitam,black (i-adjective),,kata sifat,黒い,Pelajaran 08,warna,149,pelajaran-08 referensi derived-en hint
+<ruby>茶色<rt>ちゃいろ</rt></ruby>,ちゃいろ,coklat,brown (noun),,kata benda,茶色(ちゃいろ),Pelajaran 08,warna,149,pelajaran-08 referensi derived-en hint
+<ruby>茶色<rt>ちゃいろ</rt></ruby>い,ちゃいろい,coklat,brown (i-adjective),,kata sifat,茶色い,Pelajaran 08,warna,149,pelajaran-08 referensi derived-en hint
+<ruby>赤<rt>あか</rt></ruby>,あか,merah,red (noun),,kata benda,赤(あか),Pelajaran 08,warna,150,pelajaran-08 referensi derived-en hint
+<ruby>赤<rt>あか</rt></ruby>い,あかい,merah,red (i-adjective),,kata sifat,赤い,Pelajaran 08,warna,150,pelajaran-08 referensi derived-en hint
+,ピンク,merah muda,pink,,kata benda,ピンク,Pelajaran 08,warna,150,pelajaran-08 referensi derived-en hint
+<ruby>青<rt>あお</rt></ruby>,あお,biru,blue (noun),,kata benda,青(あお),Pelajaran 08,warna,151,pelajaran-08 referensi derived-en hint
+<ruby>青<rt>あお</rt></ruby>い,あおい,biru,blue (i-adjective),,kata sifat,青い,Pelajaran 08,warna,151,pelajaran-08 referensi derived-en hint
+,オレンジ,oranye,orange,,kata benda,オレンジ,Pelajaran 08,warna,151,pelajaran-08 referensi derived-en hint
+<ruby>緑<rt>みどり</rt></ruby>,みどり,hijau,green,,kata benda,緑(みどり),Pelajaran 08,warna,152,pelajaran-08 referensi derived-en hint
+,グレー,abu-abu,gray,,kata benda,グレー,Pelajaran 08,warna,152,pelajaran-08 referensi derived-en hint
+<ruby>紫<rt>むらさき</rt></ruby>,むらさき,ungu,purple,,kata benda,紫(むらさき),Pelajaran 08,warna,153,pelajaran-08 referensi derived-en hint
+,ベージュ,krem,beige,,kata benda,ベージュ,Pelajaran 08,warna,153,pelajaran-08 referensi derived-en hint
+<ruby>甘<rt>あま</rt></ruby>い,あまい,manis,sweet,,,,Pelajaran 08,"色・味 — Warna, Rasa",159,pelajaran-08 referensi derived-en
+<ruby>辛<rt>から</rt></ruby>い,からい,pedas,"spicy, hot",,,,Pelajaran 08,"色・味 — Warna, Rasa",160,pelajaran-08 referensi derived-en
+<ruby>苦<rt>にが</rt></ruby>い,にがい,pahit,bitter,,,,Pelajaran 08,"色・味 — Warna, Rasa",161,pelajaran-08 referensi derived-en
+<ruby>塩辛<rt>しおから</rt></ruby>い,しおからい,asin,salty,,,,Pelajaran 08,"色・味 — Warna, Rasa",162,pelajaran-08 referensi derived-en
+<ruby>酸<rt>す</rt></ruby>っぱい,すっぱい,asam,sour,,,,Pelajaran 08,"色・味 — Warna, Rasa",163,pelajaran-08 referensi derived-en
+<ruby>濃<rt>こ</rt></ruby>い,こい,kental,"thick, strong (flavor)",,,,Pelajaran 08,"色・味 — Warna, Rasa",164,pelajaran-08 referensi derived-en
+<ruby>薄<rt>うす</rt></ruby>い,うすい,tawar,"thin, weak (flavor)",,,,Pelajaran 08,"色・味 — Warna, Rasa",165,pelajaran-08 referensi derived-en
+わかります,わかります,mengerti,understand,,,,Pelajaran 09,I-main,11,pelajaran-09 kosakata derived-en
+あります,あります,"ada, mempunyai","exist, have (inanimate)",,,,Pelajaran 09,I-main,12,pelajaran-09 kosakata derived-en
+<ruby>好<rt>す</rt></ruby>き[な],すき[な],"suka, gemar",like,,,好き[な],Pelajaran 09,I-main,13,pelajaran-09 kosakata derived-en
+<ruby>嫌<rt>きら</rt></ruby>い[な],きらい[な],tidak suka,dislike,,,嫌い[な],Pelajaran 09,I-main,14,pelajaran-09 kosakata derived-en
+<ruby>上手<rt>じょうず</rt></ruby>[な],じょうず[な],"pandai, pintar",good at,,,上手[な],Pelajaran 09,I-main,15,pelajaran-09 kosakata derived-en
+<ruby>下手<rt>へた</rt></ruby>[な],へた[な],"tidak pandai, tidak pintar",poor at,,,下手[な],Pelajaran 09,I-main,16,pelajaran-09 kosakata derived-en
+<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>,のみもの,minuman,"drink, beverage",,,飲み物,Pelajaran 09,I-main,17,pelajaran-09 kosakata derived-en
+<ruby>料理<rt>りょうり</rt></ruby>,りょうり,masakan (～を します: memasak),"cooking, cuisine",,,料理,Pelajaran 09,I-main,18,pelajaran-09 kosakata derived-en
+スポーツ,スポーツ,olahraga (～を します: berolahraga),sports,,,,Pelajaran 09,I-main,19,pelajaran-09 kosakata derived-en
+<ruby>野球<rt>やきゅう</rt></ruby>,やきゅう,*baseball* (～を します: bermain *baseball*),baseball,,,野球,Pelajaran 09,I-main,20,pelajaran-09 kosakata derived-en
+ダンス,ダンス,dansa (～を します: berdansa),dance,,,,Pelajaran 09,I-main,21,pelajaran-09 kosakata derived-en
+<ruby>旅行<rt>りょこう</rt></ruby>,りょこう,tamasya (～を します: melakukan perjalanan),"travel, trip",,,旅行,Pelajaran 09,I-main,22,pelajaran-09 kosakata derived-en
+<ruby>音楽<rt>おんがく</rt></ruby>,おんがく,musik,music,,,音楽,Pelajaran 09,I-main,23,pelajaran-09 kosakata derived-en
+<ruby>歌<rt>うた</rt></ruby>,うた,lagu,song,,,歌,Pelajaran 09,I-main,24,pelajaran-09 kosakata derived-en
+クラシック,クラシック,klasik,classical (music),,,,Pelajaran 09,I-main,25,pelajaran-09 kosakata derived-en
+ジャズ,ジャズ,jaz,jazz,,,,Pelajaran 09,I-main,26,pelajaran-09 kosakata derived-en
+コンサート,コンサート,konser,concert,,,,Pelajaran 09,I-main,27,pelajaran-09 kosakata derived-en
+カラオケ,カラオケ,karaoke,karaoke,,,,Pelajaran 09,I-main,28,pelajaran-09 kosakata derived-en
+<ruby>歌舞伎<rt>かぶき</rt></ruby>,かぶき,*Kabuki* (salah satu drama tradisional Jepang),Kabuki (traditional Japanese drama),,,歌舞伎,Pelajaran 09,I-main,29,pelajaran-09 kosakata derived-en
+<ruby>絵<rt>え</rt></ruby>,え,gambar,"picture, drawing",,,絵,Pelajaran 09,I-main,30,pelajaran-09 kosakata derived-en
+<ruby>字<rt>じ</rt></ruby>,じ,huruf,"character, letter",,,字,Pelajaran 09,I-main,31,pelajaran-09 kosakata derived-en
+<ruby>漢字<rt>かんじ</rt></ruby>,かんじ,*Kanji*,kanji,,,漢字,Pelajaran 09,I-main,32,pelajaran-09 kosakata derived-en
+ひらがな,ひらがな,*Hiragana*,hiragana,,,,Pelajaran 09,I-main,33,pelajaran-09 kosakata derived-en
+かたかな,かたかな,*Katakana*,katakana,,,,Pelajaran 09,I-main,34,pelajaran-09 kosakata derived-en
+ローマ<ruby>字<rt>じ</rt></ruby>,ローマじ,huruf latin,roman letters,,,ローマ字,Pelajaran 09,I-main,35,pelajaran-09 kosakata derived-en
+<ruby>細<rt>こま</rt></ruby>かい お<ruby>金<rt>かね</rt></ruby>,こまかい おかね,"uang kecil, receh",small change,,,細かい お金,Pelajaran 09,I-main,36,pelajaran-09 kosakata derived-en
+チケット,チケット,tiket,ticket,,,,Pelajaran 09,I-main,37,pelajaran-09 kosakata derived-en
+<ruby>時間<rt>じかん</rt></ruby>,じかん,"jam, waktu","time, hour",,,時間,Pelajaran 09,I-main,38,pelajaran-09 kosakata derived-en
+<ruby>用事<rt>ようじ</rt></ruby>,ようじ,urusan,"errand, business",,,用事,Pelajaran 09,I-main,39,pelajaran-09 kosakata derived-en
+<ruby>約束<rt>やくそく</rt></ruby>,やくそく,janji (～[を] します: membuat janji),"promise, appointment",,,約束,Pelajaran 09,I-main,40,pelajaran-09 kosakata derived-en
+アルバイト,アルバイト,kerja paruh waktu (～を します: bekerja paruh waktu),part-time job,,,,Pelajaran 09,I-main,41,pelajaran-09 kosakata derived-en
+ご<ruby>主人<rt>しゅじん</rt></ruby>,ごしゅじん,suami (digunakan untuk menyebutkan suami orang lain),(someone else's) husband,,,ご主人,Pelajaran 09,I-main,42,pelajaran-09 kosakata derived-en
+<ruby>夫<rt>おっと</rt></ruby>／<ruby>主人<rt>しゅじん</rt></ruby>,おっと／しゅじん,suami,(my) husband,,,夫／主人,Pelajaran 09,I-main,43,pelajaran-09 kosakata derived-en
+<ruby>奥<rt>おく</rt></ruby>さん,おくさん,istri (digunakan untuk menyebutkan istri orang lain),(someone else's) wife,,,奥さん,Pelajaran 09,I-main,44,pelajaran-09 kosakata derived-en
+<ruby>妻<rt>つま</rt></ruby>／<ruby>家内<rt>かない</rt></ruby>,つま／かない,istri,(my) wife,,,妻／家内,Pelajaran 09,I-main,45,pelajaran-09 kosakata derived-en
+<ruby>子<rt>こ</rt></ruby>ども,こども,anak,child,,,子ども,Pelajaran 09,I-main,46,pelajaran-09 kosakata derived-en
+よく,よく,dengan baik,"well, skilfully",,,,Pelajaran 09,I-main,47,pelajaran-09 kosakata derived-en
+だいたい,だいたい,kira-kira,"mostly, roughly",,,,Pelajaran 09,I-main,48,pelajaran-09 kosakata derived-en
+たくさん,たくさん,banyak,"a lot, many",,,,Pelajaran 09,I-main,49,pelajaran-09 kosakata derived-en
+<ruby>少<rt>すこ</rt></ruby>し,すこし,sedikit,a little,,,少し,Pelajaran 09,I-main,50,pelajaran-09 kosakata derived-en
+<ruby>全然<rt>ぜんぜん</rt></ruby>,ぜんぜん,sama sekali (diikuti kalimat negatif),not at all (with negative),,,全然,Pelajaran 09,I-main,51,pelajaran-09 kosakata derived-en
+<ruby>早<rt>はや</rt></ruby>く、<ruby>速<rt>はや</rt></ruby>く,はやく,dengan cepat,"quickly, early",,,早く、速く,Pelajaran 09,I-main,52,pelajaran-09 kosakata derived-en
+～から,～から,"karena ～, sebab ～",because ~,,,,Pelajaran 09,I-main,53,pelajaran-09 kosakata derived-en
+どうして,どうして,kenapa,why,,,,Pelajaran 09,I-main,54,pelajaran-09 kosakata derived-en
+<ruby>貸<rt>か</rt></ruby>して ください。,かして ください。,Tolong pinjamkan.,Please lend it to me.,,,,Pelajaran 09,練習 C,60,pelajaran-09 ungkapan derived-en
+いいですよ。,いいですよ。,Boleh.,"Sure, that's fine.",,,,Pelajaran 09,練習 C,61,pelajaran-09 ungkapan derived-en
+<ruby>残念<rt>ざんねん</rt></ruby>です[が],ざんねんです[が],sayang sekali,That's too bad (but...),,,,Pelajaran 09,練習 C,62,pelajaran-09 ungkapan derived-en
+ああ,ああ,"ah, oh","ah, oh",,,,Pelajaran 09,会話,68,pelajaran-09 ungkapan derived-en
+いっしょに いかがですか。,いっしょに いかがですか。,Bagaimana kalau bersama-sama?,Would you like to join us?,,,,Pelajaran 09,会話,69,pelajaran-09 ungkapan derived-en
+[～は] ちょっと……。,[～は] ちょっと……。,"Maaf ya, saya tidak bisa [～]. (ungkapan untuk menolak ajakan orang secara tidak langsung )","Hmm, [~] is a bit difficult...",,,,Pelajaran 09,会話,70,pelajaran-09 ungkapan derived-en
+だめですか。,だめですか。,Tidak bisa ya?/Tidak boleh ya?,You can't? / Is it no good?,,,,Pelajaran 09,会話,71,pelajaran-09 ungkapan derived-en
+また <ruby>今度<rt>こんど</rt></ruby> お<ruby>願<rt>ねが</rt></ruby>いします。,また こんど おねがいします。,"Maaf, lain kali saja. (ungkapan untuk menolak ajakan orang secara tidak langsung dengan menjaga perasaan lawan bicara)",Maybe another time.,,,,Pelajaran 09,会話,72,pelajaran-09 ungkapan derived-en
+ポップス,ポップス,pop,pop music,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",129,pelajaran-09 referensi derived-en
+ロック,ロック,*rock*,rock music,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",130,pelajaran-09 referensi derived-en
+ラテン,ラテン,musik Latin,Latin music,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",132,pelajaran-09 referensi derived-en
+クラシック,クラシック,musik klasik,classical music,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",133,pelajaran-09 referensi derived-en
+<ruby>民謡<rt>みんよう</rt></ruby>,みんよう,musik rakyat/nyanyian daerah,folk song,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",134,pelajaran-09 referensi derived-en
+<ruby>演歌<rt>えんか</rt></ruby>,えんか,lagu tradisional Jepang populer,enka (popular Japanese ballad),,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",135,pelajaran-09 referensi derived-en
+ミュージカル,ミュージカル,drama musikal,musical,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",136,pelajaran-09 referensi derived-en
+オペラ,オペラ,opera,opera,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",137,pelajaran-09 referensi derived-en
+SF,SF,film fiksi ilmiah,science fiction film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",143,pelajaran-09 referensi derived-en
+ホラー,ホラー,film horor,horror film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",144,pelajaran-09 referensi derived-en
+アニメ,アニメ,"film kartun, animasi","animation, anime",,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",145,pelajaran-09 referensi derived-en
+ドキュメンタリー,ドキュメンタリー,film dokumentasi,documentary film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",146,pelajaran-09 referensi derived-en
+<ruby>恋愛<rt>れんあい</rt></ruby>,れんあい,film percintaan,romance film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",147,pelajaran-09 referensi derived-en
+ミステリー,ミステリー,film misteri,mystery film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",148,pelajaran-09 referensi derived-en
+<ruby>文芸<rt>ぶんげい</rt></ruby>,ぶんげい,film kesusastraan,literary film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",149,pelajaran-09 referensi derived-en
+<ruby>戦争<rt>せんそう</rt></ruby>,せんそう,film peperangan,war film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",150,pelajaran-09 referensi derived-en
+アクション,アクション,film action,action film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",151,pelajaran-09 referensi derived-en
+<ruby>喜劇<rt>きげき</rt></ruby>,きげき,film komedi,comedy film,,,,Pelajaran 09,"音楽・スポーツ・映画 — Musik, Olahraga, Film",152,pelajaran-09 referensi derived-en
+ソフトボール,ソフトボール,*softball*,softball,,,,Pelajaran 09,スポーツ — Olahraga,158,pelajaran-09 referensi derived-en
+<ruby>野球<rt>やきゅう</rt></ruby>,やきゅう,*baseball*,baseball,,,,Pelajaran 09,スポーツ — Olahraga,158,pelajaran-09 referensi derived-en
+サッカー,サッカー,sepak bola,soccer,,,,Pelajaran 09,スポーツ — Olahraga,159,pelajaran-09 referensi derived-en
+<ruby>卓球<rt>たっきゅう</rt></ruby>／ピンポン,たっきゅう／ピンポン,ping-pong,"table tennis, ping-pong",,,,Pelajaran 09,スポーツ — Olahraga,159,pelajaran-09 referensi derived-en
+ラグビー,ラグビー,*rugby*,rugby,,,,Pelajaran 09,スポーツ — Olahraga,160,pelajaran-09 referensi derived-en
+<ruby>相撲<rt>すもう</rt></ruby>,すもう,*Sumo* (gulat tradisional Jepang),Sumo (traditional Japanese wrestling),,,,Pelajaran 09,スポーツ — Olahraga,160,pelajaran-09 referensi derived-en
+バレーボール,バレーボール,voli,volleyball,,,,Pelajaran 09,スポーツ — Olahraga,161,pelajaran-09 referensi derived-en
+<ruby>柔道<rt>じゅうどう</rt></ruby>,じゅうどう,*Judo* (olahraga tradisional Jepang),Judo (traditional Japanese martial art),,,,Pelajaran 09,スポーツ — Olahraga,161,pelajaran-09 referensi derived-en
+バスケットボール,バスケットボール,basket,basketball,,,,Pelajaran 09,スポーツ — Olahraga,162,pelajaran-09 referensi derived-en
+<ruby>剣道<rt>けんどう</rt></ruby>,けんどう,*Kendo* (olahraga tradisional Jepang),Kendo (traditional Japanese martial art),,,,Pelajaran 09,スポーツ — Olahraga,162,pelajaran-09 referensi derived-en
+テニス,テニス,tenis,tennis,,,,Pelajaran 09,スポーツ — Olahraga,163,pelajaran-09 referensi derived-en
+<ruby>水泳<rt>すいえい</rt></ruby>,すいえい,renang,swimming,,,,Pelajaran 09,スポーツ — Olahraga,163,pelajaran-09 referensi derived-en
+ボウリング,ボウリング,*bowling*,bowling,,,,Pelajaran 09,スポーツ — Olahraga,164,pelajaran-09 referensi derived-en
+スキー,スキー,ski,skiing,,,,Pelajaran 09,スポーツ — Olahraga,165,pelajaran-09 referensi derived-en
+スケート,スケート,*skate*,skating,,,,Pelajaran 09,スポーツ — Olahraga,166,pelajaran-09 referensi derived-en
+あります,あります,ada (digunakan untuk benda mati),"exist, there is (inanimate)",,,,Pelajaran 10,I-main,11,pelajaran-10 kosakata derived-en
+います,います,ada (digunakan untuk makhluk hidup),"exist, there is (living thing)",,,,Pelajaran 10,I-main,12,pelajaran-10 kosakata derived-en
+いろいろ[な],いろいろ[な],berbagai,"various, all kinds of",,,,Pelajaran 10,I-main,13,pelajaran-10 kosakata derived-en
+<ruby>男<rt>おとこ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>,おとこの ひと,orang laki-laki,man,,,男の 人,Pelajaran 10,I-main,14,pelajaran-10 kosakata derived-en
+<ruby>女<rt>おんな</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>,おんなの ひと,orang perempuan,woman,,,女の 人,Pelajaran 10,I-main,15,pelajaran-10 kosakata derived-en
+<ruby>男<rt>おとこ</rt></ruby>の <ruby>子<rt>こ</rt></ruby>,おとこの こ,anak laki-laki,boy,,,男の 子,Pelajaran 10,I-main,16,pelajaran-10 kosakata derived-en
+<ruby>女<rt>おんな</rt></ruby>の <ruby>子<rt>こ</rt></ruby>,おんなの こ,anak perempuan,girl,,,女の 子,Pelajaran 10,I-main,17,pelajaran-10 kosakata derived-en
+<ruby>犬<rt>いぬ</rt></ruby>,いぬ,anjing,dog,,,犬,Pelajaran 10,I-main,18,pelajaran-10 kosakata derived-en
+<ruby>猫<rt>ねこ</rt></ruby>,ねこ,kucing,cat,,,猫,Pelajaran 10,I-main,19,pelajaran-10 kosakata derived-en
+パンダ,パンダ,panda,panda,,,,Pelajaran 10,I-main,20,pelajaran-10 kosakata derived-en
+<ruby>象<rt>ぞう</rt></ruby>,ぞう,gajah,elephant,,,象,Pelajaran 10,I-main,21,pelajaran-10 kosakata derived-en
+<ruby>木<rt>き</rt></ruby>,き,pohon,tree,,,木,Pelajaran 10,I-main,22,pelajaran-10 kosakata derived-en
+<ruby>物<rt>もの</rt></ruby>,もの,barang,"thing, object",,,物,Pelajaran 10,I-main,23,pelajaran-10 kosakata derived-en
+<ruby>電池<rt>でんち</rt></ruby>,でんち,baterai,battery,,,電池,Pelajaran 10,I-main,24,pelajaran-10 kosakata derived-en
+<ruby>箱<rt>はこ</rt></ruby>,はこ,kotak,box,,,箱,Pelajaran 10,I-main,25,pelajaran-10 kosakata derived-en
+スイッチ,スイッチ,"tombol, sakelar",switch,,,,Pelajaran 10,I-main,26,pelajaran-10 kosakata derived-en
+<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>,れいぞうこ,"kulkas, lemari es",refrigerator,,,冷蔵庫,Pelajaran 10,I-main,27,pelajaran-10 kosakata derived-en
+テーブル,テーブル,meja makan,table,,,,Pelajaran 10,I-main,28,pelajaran-10 kosakata derived-en
+ベッド,ベッド,tempat tidur,bed,,,,Pelajaran 10,I-main,29,pelajaran-10 kosakata derived-en
+<ruby>棚<rt>たな</rt></ruby>,たな,lemari,shelf,,,棚,Pelajaran 10,I-main,30,pelajaran-10 kosakata derived-en
+ドア,ドア,pintu,door,,,,Pelajaran 10,I-main,31,pelajaran-10 kosakata derived-en
+<ruby>窓<rt>まど</rt></ruby>,まど,jendela,window,,,窓,Pelajaran 10,I-main,32,pelajaran-10 kosakata derived-en
+ポスト,ポスト,kotak surat,mailbox,,,,Pelajaran 10,I-main,33,pelajaran-10 kosakata derived-en
+ビル,ビル,gedung,building,,,,Pelajaran 10,I-main,34,pelajaran-10 kosakata derived-en
+ATM,ATM,"ATM, Anjungan Tunai Mandiri",ATM,,,,Pelajaran 10,I-main,35,pelajaran-10 kosakata derived-en
+コンビニ,コンビニ,toko 24 jam,convenience store,,,,Pelajaran 10,I-main,36,pelajaran-10 kosakata derived-en
+<ruby>公園<rt>こうえん</rt></ruby>,こうえん,taman,park,,,公園,Pelajaran 10,I-main,37,pelajaran-10 kosakata derived-en
+<ruby>喫茶店<rt>きっさてん</rt></ruby>,きっさてん,*coffee shop*,coffee shop,,,喫茶店,Pelajaran 10,I-main,38,pelajaran-10 kosakata derived-en
+～<ruby>屋<rt>や</rt></ruby>,～や,toko ～,"~ shop, ~-ya",,,～屋,Pelajaran 10,I-main,39,pelajaran-10 kosakata derived-en
+<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>,のりば,tempat naik,"boarding place, platform",,,乗り場,Pelajaran 10,I-main,40,pelajaran-10 kosakata derived-en
+<ruby>県<rt>けん</rt></ruby>,けん,prefektur,prefecture,,,県,Pelajaran 10,I-main,41,pelajaran-10 kosakata derived-en
+<ruby>上<rt>うえ</rt></ruby>,うえ,atas,"on top, above",,,上,Pelajaran 10,I-main,42,pelajaran-10 kosakata derived-en
+<ruby>下<rt>した</rt></ruby>,した,bawah,"under, below",,,下,Pelajaran 10,I-main,43,pelajaran-10 kosakata derived-en
+<ruby>前<rt>まえ</rt></ruby>,まえ,"depan, muka","front, in front",,,前,Pelajaran 10,I-main,44,pelajaran-10 kosakata derived-en
+うしろ,うしろ,belakang,"behind, back",,,,Pelajaran 10,I-main,45,pelajaran-10 kosakata derived-en
+<ruby>右<rt>みぎ</rt></ruby>,みぎ,kanan,right,,,右,Pelajaran 10,I-main,46,pelajaran-10 kosakata derived-en
+<ruby>左<rt>ひだり</rt></ruby>,ひだり,kiri,left,,,左,Pelajaran 10,I-main,47,pelajaran-10 kosakata derived-en
+<ruby>中<rt>なか</rt></ruby>,なか,dalam,"inside, middle",,,中,Pelajaran 10,I-main,48,pelajaran-10 kosakata derived-en
+<ruby>外<rt>そと</rt></ruby>,そと,luar,outside,,,外,Pelajaran 10,I-main,49,pelajaran-10 kosakata derived-en
+<ruby>隣<rt>となり</rt></ruby>,となり,sebelah,"next to, beside",,,隣,Pelajaran 10,I-main,50,pelajaran-10 kosakata derived-en
+<ruby>近<rt>ちか</rt></ruby>く,ちかく,dekat,"near, nearby",,,近く,Pelajaran 10,I-main,51,pelajaran-10 kosakata derived-en
+<ruby>間<rt>あいだ</rt></ruby>,あいだ,antara,between,,,間,Pelajaran 10,I-main,52,pelajaran-10 kosakata derived-en
+～や ～[など],～や ～[など],～ dan ～ [dan lain-lain],~ and ~ (etc.),,,,Pelajaran 10,I-main,53,pelajaran-10 kosakata derived-en
+[どうも] すみません。,[どうも] すみません。,Terima kasih [banyak].,Excuse me / thank you,,,,Pelajaran 10,会話,59,pelajaran-10 ungkapan derived-en
+ナンプラー,ナンプラー,kecap ikan,fish sauce,,,,Pelajaran 10,会話,60,pelajaran-10 ungkapan derived-en
+コーナー,コーナー,tempat/bagian penjualan,"corner, section",,,,Pelajaran 10,会話,61,pelajaran-10 ungkapan derived-en
+いちばん <ruby>下<rt>した</rt></ruby>,いちばん した,paling bawah,"very bottom, lowest",,,,Pelajaran 10,会話,62,pelajaran-10 ungkapan derived-en
+<ruby>東京<rt>とうきょう</rt></ruby>ディズニーランド,とうきょうディズニーランド,Tokyo Disneyland,Tokyo Disneyland,,,,Pelajaran 10,会話,68,pelajaran-10 kosakata derived-en
+アジアストア,アジアストア,pasar swalayan fiksi,fictional supermarket,,,,Pelajaran 10,会話,69,pelajaran-10 kosakata derived-en
+<ruby>玄関<rt>げんかん</rt></ruby>,げんかん,pintu masuk,entrance,,,玄関,Pelajaran 10,ruangan,126,pelajaran-10 referensi derived-en
+トイレ,トイレ,toilet,toilet,,,トイレ,Pelajaran 10,ruangan,127,pelajaran-10 referensi derived-en
+ふろ<ruby>場<rt>ば</rt></ruby>,ふろば,kamar mandi,bathroom (with tub),,,ふろ場,Pelajaran 10,ruangan,128,pelajaran-10 referensi derived-en
+<ruby>洗面所<rt>せんめんじょ</rt></ruby>,せんめんじょ,tempat cuci tangan,washroom,,,洗面所,Pelajaran 10,ruangan,129,pelajaran-10 referensi derived-en
+<ruby>台所<rt>だいどころ</rt></ruby>,だいどころ,dapur,kitchen,,,台所,Pelajaran 10,ruangan,130,pelajaran-10 referensi derived-en
+<ruby>食堂<rt>しょくどう</rt></ruby>,しょくどう,ruang makan,dining room,,,食堂,Pelajaran 10,ruangan,131,pelajaran-10 referensi derived-en
+<ruby>居間<rt>いま</rt></ruby>,いま,ruang tamu,living room,,,居間,Pelajaran 10,ruangan,132,pelajaran-10 referensi derived-en
+<ruby>寝室<rt>しんしつ</rt></ruby>,しんしつ,kamar tidur,bedroom,,,寝室,Pelajaran 10,ruangan,133,pelajaran-10 referensi derived-en
+<ruby>廊下<rt>ろうか</rt></ruby>,ろうか,koridor,"hallway, corridor",,,廊下,Pelajaran 10,ruangan,134,pelajaran-10 referensi derived-en
+ベランダ,ベランダ,teras,"balcony, veranda",,,ベランダ,Pelajaran 10,ruangan,135,pelajaran-10 referensi derived-en
