@@ -93,8 +93,8 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 
 ## Deck placement final (CR-5)
 
-- Setiap `Pelajaran XX` punya 5 subdeck: `Grammar` (Pola), `Kosakata`, `Latihan (Bunpo)` (type-in grammar), `Latihan (Kotoba)` (type-in kosakata), `Simulasi JLPT`. Tidak ada cabang `Latihan` di root.
-- Tags Latihan: `latihan` + `latihan-bunpo` / `latihan-kotoba`. `build.py` membuat 5 subdeck per pelajaran di loop yang sama; `check.py` C7 mencocokkan 61 nama deck (62 baris DB dgn Default) dan C11 mencocokkan deck/tag tiap note Latihan.
+- Setiap `Pelajaran XX` punya 5 subdeck: `Grammar` (Pola), `Kosakata`, `Latihan (Bunpou)` (type-in grammar), `Latihan (Kotoba)` (type-in kosakata), `Simulasi JLPT`. Tidak ada cabang `Latihan` di root.
+- Tags Latihan: `latihan` + `latihan-bunpou` / `latihan-kotoba`. `build.py` membuat 5 subdeck per pelajaran di loop yang sama; `check.py` C7 mencocokkan 61 nama deck (62 baris DB dgn Default) dan C11 mencocokkan deck/tag tiap note Latihan.
 
 ## Furigana click interaction (CR-6)
 
@@ -104,11 +104,11 @@ data/notes.json  (normalized notes: GUID, type, fields, tags, cards)
 
 ## Latihan merge (CR-7)
 
-- `Pelajaran XX::Latihan` sekarang menampung DUA jenis note: `latihan_kosakata` (chip `Latihan Kotoba`, tag `latihan-kotoba`) dan `latihan_grammar` (chip `Latihan Bunpo`, tag `latihan-bunpo`). Subdeck `Latihan (Bunpo)`/`Latihan (Kotoba)` dihapus.
+- `Pelajaran XX::Latihan` sekarang menampung DUA jenis note: `latihan_kosakata` (chip `Latihan Kotoba`, tag `latihan-kotoba`) dan `latihan_grammar` (chip `Latihan Bunpou`, tag `latihan-bunpou`). Subdeck `Latihan (Bunpou)`/`Latihan (Kotoba)` dihapus.
 - Per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck). Total 51 deck (+Default = 52 baris).
-- Filter untuk fokus: cari tag `latihan-bunpo` atau `latihan-kotoba` di Browse → Custom Study / filtered deck.
+- Filter untuk fokus: cari tag `latihan-bunpou` atau `latihan-kotoba` di Browse → Custom Study / filtered deck.
 
 ## Latihan tree (CR-8, final)
 
-- Per pelajaran: `Pelajaran XX::Latihan` (parent, 0 kartu langsung) dengan anak `::Latihan::Bunpo` (latihan_grammar, 61 total) dan `::Latihan::Kotoba` (latihan_kosakata, 746 total). Klik parent = queue campuran kedua anak; klik anak = fokus.
+- Per pelajaran: `Pelajaran XX::Latihan` (parent, 0 kartu langsung) dengan anak `::Latihan::Bunpou` (latihan_grammar, 61 total) dan `::Latihan::Kotoba` (latihan_kosakata, 746 total). Klik parent = queue campuran kedua anak; klik anak = fokus.
 - Deck rows: 1 root + 10 pelajaran + 10×6 = 71 (+ Default = 72 di DB). `check.py` C7 expected list & C11 deck check updated.

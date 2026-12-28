@@ -44,9 +44,9 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tanpa contoh = CR-1 (hanya Pola). `Latihan Kosakata` = 746 dari 757 note dua arah (bacaan kana bersih; 11 dilewati karena kanonik mengandung Latin/angka). `1 arah` = 20 marga + `たまご` + `毎日屋`.
 
 - 2026-12-26 — **CR-6:** furigana default tidak tampil; klik kanji (`<ruby>`) = toggle `.show-rt`. `.mn.furi-hidden` ditambahkan oleh JS di setiap render; tanpa JS furigana tetap tampil. Tidak mengubah jumlah note/kartu.
-- 2026-12-26 — **CR-8:** user memilih kompromi: `Pelajaran XX::Latihan` (parent) → `::Latihan::Bunpo` (61) + `::Latihan::Kotoba` (746). Deck rows 71 (+Default=72); note/kartu tetap.
-- 2026-12-26 — **CR-7:** (digantikan CR-8) klarifikasi user — satu deck `Latihan` per pelajaran menggabungkan Bunpo (61) + Kotoba (746); chip `Latihan Bunpo`/`Latihan Kotoba`; tag `latihan-bunpo`/`latihan-kotoba` tetap. Struktur per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck); 51 deck (+Default=52).
-- 2026-12-26 — **CR-5:** struktur akhir per pelajaran: `Pelajaran XX` → `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`; cabang `Latihan` root dihapus. 61 deck (+Default = 62 baris); note/kartu tetap 1.692/2.449.
+- 2026-12-26 — **CR-8:** user memilih kompromi: `Pelajaran XX::Latihan` (parent) → `::Latihan::Bunpou` (61) + `::Latihan::Kotoba` (746). Deck rows 71 (+Default=72); note/kartu tetap.
+- 2026-12-26 — **CR-7:** (digantikan CR-8) klarifikasi user — satu deck `Latihan` per pelajaran menggabungkan Bunpou (61) + Kotoba (746); chip `Latihan Bunpou`/`Latihan Kotoba`; tag `latihan-bunpou`/`latihan-kotoba` tetap. Struktur per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT (4 subdeck); 51 deck (+Default=52).
+- 2026-12-26 — **CR-5:** struktur akhir per pelajaran: `Pelajaran XX` → `Grammar`, `Kosakata`, `Latihan (Bunpou)`, `Latihan (Kotoba)`, `Simulasi JLPT`; cabang `Latihan` root dihapus. 61 deck (+Default = 62 baris); note/kartu tetap 1.692/2.449.
 
 ## Key decisions
 
@@ -69,7 +69,7 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 - Generated: `data/lessons-XX.json`, `data/notes.json` (1.692 note), `data/manifest.json`, `data/coverage.json`, `export/minna-1-10.apkg`, `export/csv/*.csv` (55 file: kosakata, pola, jlpt, latihan_kosakata, latihan_grammar × all + L01..L10), `checks/latest.json`, `checks/history.log`
 - Scratch (gitignored): `work/`, `.venv/`
 
-- 2026-12-26 — CR-5 rebuild: `build.py` OK (1.692 note / 2.449 kartu); apkg `collection.anki2`: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan (Bunpo) 6, Latihan (Kotoba) 95, Simulasi JLPT 4; deck rows 62. `check.py`: **11/11 PASS**.
+- 2026-12-26 — CR-5 rebuild: `build.py` OK (1.692 note / 2.449 kartu); apkg `collection.anki2`: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan (Bunpou) 6, Latihan (Kotoba) 95, Simulasi JLPT 4; deck rows 62. `check.py`: **11/11 PASS**.
 
 - 2026-12-26 — CR-6 rebuild: `src/build.py` menambahkan `FURIGANA_JS` ke 9 template (5 model, qfmt+afmt); `node --check` 0 error; `check.py` **11/11 PASS** (C7 furi_js=True, css `.furi-hidden`/`.show-rt` ada); 1.692 note / 2.449 kartu tetap.
 
@@ -81,9 +81,9 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 
 - 2026-12-26 — Judul pola `+`: `plus_pattern_md` di `build.py` dipakai di `bracket_title` (Pola qfmt/afmt + Latihan Grammar Meta); contoh L4-3 → `[Kata Benda (waktu)] + に + [Kata Kerja]`; rebuild + check 11/11 PASS.
 
-- 2026-12-26 — CR-7 rebuild: `Pelajaran 01` → Grammar 6, Kosakata 196, Latihan 101 (95 Kotoba + 6 Bunpo), Simulasi JLPT 4; `Pelajaran 07` → Latihan 87; deck rows 52; 1.692 note / 2.449 kartu; `check.py` 11/11 PASS.
+- 2026-12-26 — CR-7 rebuild: `Pelajaran 01` → Grammar 6, Kosakata 196, Latihan 101 (95 Kotoba + 6 Bunpou), Simulasi JLPT 4; `Pelajaran 07` → Latihan 87; deck rows 52; 1.692 note / 2.449 kartu; `check.py` 11/11 PASS.
 
-- 2026-12-26 — CR-8 rebuild: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan::Bunpo 6, Latihan::Kotoba 95, Simulasi JLPT 4; Latihan parent ada tanpa kartu langsung; deck rows 72; `check.py` 11/11 PASS.
+- 2026-12-26 — CR-8 rebuild: Pelajaran 01 → Grammar 6, Kosakata 196, Latihan::Bunpou 6, Latihan::Kotoba 95, Simulasi JLPT 4; Latihan parent ada tanpa kartu langsung; deck rows 72; `check.py` 11/11 PASS.
 
 - 2026-12-26 — Reply lines: `clean_example_line` + `format_dialogue_html` di `build.py`; JLPT q/full jadi `<div class="line">` + `.line.reply`; Latihan/Pola memakai pembersih yang sama; CSS `.line.id` muted, `.line.reply::before` panah; `check.py` regex line disesuaikan; 11/11 PASS.
 
@@ -97,7 +97,7 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 
 - 2026-12-26 — CR-9 variasi JLPT: `content_jlpt_variants.py` (HYOKI 20: 10 Yomi + 10 Hyoki; BUNPOU2 20); field `Variant` ditambah; JLPT 40 → 80 soal (8/pelajaran); `check.py` C6 komposisi varian + C9 pengecualian `.q-target`/Hyoki options; `ruby_keep` menjaga spasi fragmen; rebuild 1.732 note / 2.489 kartu; 11/11 PASS.
 
-- 2026-12-26 — v1.0.1: rename varian JLPT `Isian` → `Bun no Bunpou 1` (build.py fields/tags/manifest, check.py C6, docs); 40 Bun no Bunpou 1 + 10 Yomi + 10 Hyoki + 20 Bunpou 2 ★; rebuild + check 11/11 PASS.
+- 2026-12-26 — v1.0.1: rename varian JLPT `Isian` → `Bun no Bunpou 1` (build.py fields/tags/manifest, check.py C6, docs); 40 Bun no Bunpou 1 + 10 Yomi + 10 Hyoki + 20 Bun no Bunpou 2 ★; rebuild + check 11/11 PASS.
 
 ## Verification log
 

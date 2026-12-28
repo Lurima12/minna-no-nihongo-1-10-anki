@@ -5,7 +5,7 @@ Rilis perbaikan kecil: penamaan varian soal Simulasi JLPT disesuaikan dengan ist
 ## Perubahan
 - Varian soal isian rumpang (partikel/bentuk) yang sebelumnya berlabel **"Isian"** kini bernama **"Bun no Bunpou 1"** (文の文法1) — tampil di chip kartu: `Pelajaran 01 · Simulasi JLPT · Bun no Bunpou 1`.
 - Tag Anki `isian` → `bunpou1`; manifest `jlpt_isian` → `jlpt_bunpou1`.
-- Tidak ada perubahan jumlah atau isi kartu: tetap **1.732 catatan · 2.489 kartu** (80 soal Simulasi JLPT per paket: 40 Bun no Bunpou 1, 10 Yomi, 10 Hyoki, 20 Bunpou 2 ★).
+- Tidak ada perubahan jumlah atau isi kartu: tetap **1.732 catatan · 2.489 kartu** (80 soal Simulasi JLPT per paket: 40 Bun no Bunpou 1, 10 Yomi, 10 Hyoki, 20 Bun no Bunpou 2 ★).
 
 ## Cara memperbarui
 1. Unduh `minna-1-10.apkg` di bawah.

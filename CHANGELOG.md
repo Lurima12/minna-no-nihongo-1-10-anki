@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; code versions use SemVer, content stages use dated labels (UTC+7).
 
+## [1.0.2] - 2026-12-28
+
+### Diubah
+- Penyelarasan istilah di seluruh deck: **Bunpo → Bunpou** (subdeck `Latihan::Bunpou`, chip `Latihan Bunpou`, tag `latihan-bunpou`) dan varian JLPT **Bunpou 2 ★ → Bun no Bunpou 2 ★**. Jumlah dan isi kartu tidak berubah (1.732 catatan · 2.489 kartu).
+
 ## [1.0.1] - 2026-12-26
 
 ### Diubah
@@ -14,10 +19,10 @@ Rilis publik pertama — **Minna no Nihongo I (Pelajaran 1–10) Anki Deck** (1.
 ### Ditambahkan
 - Kosakata Pelajaran 1–10 lengkap (inti, ungkapan, tabel referensi): 779 catatan (757 dua arah + English gloss, 22 satu arah).
 - Grammar (Pola): 66 kartu teori dengan kurung siku peran, tanda `+`, garis pemisah, contoh dialog rapi.
-- Latihan type-in: Bunpo 61 kartu + Kotoba 746 kartu (kolom ketik native `{{type:Typed}}`, keyboard HP didukung).
-- Simulasi JLPT: 80 soal — Bun no Bunpou 1 (40), Yomi (10), Hyoki (10), Bunpou 2 ★ (20, posisi ★ bervariasi).
+- Latihan type-in: Bunpou 61 kartu + Kotoba 746 kartu (kolom ketik native `{{type:Typed}}`, keyboard HP didukung).
+- Simulasi JLPT: 80 soal — Bun no Bunpou 1 (40), Yomi (10), Hyoki (10), Bun no Bunpou 2 ★ (20, posisi ★ bervariasi).
 - Tampilan: centered panel, aksen warna per kategori, mode terang/gelap mengikuti Anki, responsif HP, furigana klik (default tersembunyi).
-- Struktur: `Pelajaran 01–10` → `Grammar`, `Kosakata`, `Latihan::{Bunpo, Kotoba}`, `Simulasi JLPT`.
+- Struktur: `Pelajaran 01–10` → `Grammar`, `Kosakata`, `Latihan::{Bunpou, Kotoba}`, `Simulasi JLPT`.
 - Ekspor CSV (55 file), dokumentasi lengkap, `check.py` 11/11 PASS.
 
 ### Diperbaiki
@@ -40,11 +45,11 @@ _Tidak ada perubahan setelah 1.0.0._
 ### Changed — 2026-12-26
 - Kickoff brief updated: M0 source crosscheck added before deck generation, per user instruction.
 
-### Changed — 2026-12-26 (Bunpou 2 ★ star position)
-- Posisi ★ pada Bunpou 2 tidak lagi selalu di rumpang ke-3: tiap item punya `star` (0–3); sebaran 20 item = 5× posisi 1, 5× posisi 2, 5× posisi 3, 5× posisi 4. Jawaban = fragmen di posisi ★; pembahasan & sorotan `Full` mengikuti posisi ★. `check.py` C6 memverifikasi posisi ★ bervariasi dan jawaban = fragmen tersorot. Rebuild + checks 11/11 PASS.
+### Changed — 2026-12-26 (Bun no Bunpou 2 ★ star position)
+- Posisi ★ pada Bun no Bunpou 2 tidak lagi selalu di rumpang ke-3: tiap item punya `star` (0–3); sebaran 20 item = 5× posisi 1, 5× posisi 2, 5× posisi 3, 5× posisi 4. Jawaban = fragmen di posisi ★; pembahasan & sorotan `Full` mengikuti posisi ★. `check.py` C6 memverifikasi posisi ★ bervariasi dan jawaban = fragmen tersorot. Rebuild + checks 11/11 PASS.
 
-### Added — 2026-12-26 (CR-9: JLPT variations Yomi, Hyoki, Bunpou 2 ★)
-- Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Bun no Bunpou 1 + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
+### Added — 2026-12-26 (CR-9: JLPT variations Yomi, Hyoki, Bun no Bunpou 2 ★)
+- Simulasi JLPT: tiap pelajaran kini 8 soal — 4 Bun no Bunpou 1 + **1 Yomi** (kanji tebal → pilih hiragana) + **1 Hyoki** (hiragana tebal → pilih kanji) + **2 Bun no Bunpou 2 ★** (susun 4 fragmen ke 4 rumpang, slot ke-3 ★). Total 80 soal (40 baru); `src/content_jlpt_variants.py`.
 - Template JLPT: field baru `Variant` (chip `Pelajaran XX · Simulasi JLPT · Varian`), gaya `.q-target` (garis bawah aksen), `.blank.star` (kotak ★), `.line.inst` untuk instruksi Yomi/Hyoki, spasi antar fragmen dipertahankan (`ruby_keep`).
 - `check.py` C6 diperbarui (komposisi varian per pelajaran, 4 blank + ★, q-target) dan C9 pengecualian terbatas untuk Hyoki. Total 1.732 note / 2.489 kartu; checks 11/11 PASS.
 
@@ -73,28 +78,28 @@ _Tidak ada perubahan setelah 1.0.0._
 - Rebuild + checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (Reply lines cleaned)
-- Baris balasan contoh (`……`) tidak lagi tampil mentah: `……` dihapus dari tampilan; baris tanya & balasan dipisah sebagai baris (`.line.reply` diberi panah `→` via CSS, terjemahan Indonesia `.line.id` kecil & muted). Diterapkan di Simulasi JLPT (13 soal dialog), Latihan (Bunpo) depan/belakang, dan contoh di Pola. `source/` tidak diubah. Rebuild + checks 11/11 PASS.
+- Baris balasan contoh (`……`) tidak lagi tampil mentah: `……` dihapus dari tampilan; baris tanya & balasan dipisah sebagai baris (`.line.reply` diberi panah `→` via CSS, terjemahan Indonesia `.line.id` kecil & muted). Diterapkan di Simulasi JLPT (13 soal dialog), Latihan (Bunpou) depan/belakang, dan contoh di Pola. `source/` tidak diubah. Rebuild + checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (Shorter feedback)
 - Teks feedback benar di JLPT & Latihan dipendekkan menjadi `✓ Benar!` (sebelumnya `✓ Benar! Tekan "Tampilkan Jawaban" untuk melihat pembahasan/detail.`). Rebuild + checks 11/11 PASS.
 
-### Changed — 2026-12-26 (CR-8: parent Latihan + subdeck Bunpo/Kotoba)
-- Per pelajaran: `Latihan` menjadi parent tanpa kartu langsung; anaknya `Latihan::Bunpo` (61 type-in grammar) dan `Latihan::Kotoba` (746 type-in kosakata). Klik `Latihan` = campur keduanya; klik anak = fokus.
+### Changed — 2026-12-26 (CR-8: parent Latihan + subdeck Bunpou/Kotoba)
+- Per pelajaran: `Latihan` menjadi parent tanpa kartu langsung; anaknya `Latihan::Bunpou` (61 type-in grammar) dan `Latihan::Kotoba` (746 type-in kosakata). Klik `Latihan` = campur keduanya; klik anak = fokus.
 - Deck rows 52 → 72 (71 + Default). Jumlah tetap 1.692 note / 2.449 kartu / 55 CSV; checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (CR-7: Latihan digabung per pelajaran)
-- Latihan Bunpo + Kotoba digabung menjadi satu subdeck `Pelajaran XX::Latihan`; subdeck `Latihan (Bunpo)` dan `Latihan (Kotoba)` dihapus.
-- Chip membedakan jenis: `Latihan Bunpo` / `Latihan Kotoba`; tag `latihan-bunpo` / `latihan-kotoba` tetap ada untuk filtered deck.
+- Latihan Bunpou + Kotoba digabung menjadi satu subdeck `Pelajaran XX::Latihan`; subdeck `Latihan (Bunpou)` dan `Latihan (Kotoba)` dihapus.
+- Chip membedakan jenis: `Latihan Bunpou` / `Latihan Kotoba`; tag `latihan-bunpou` / `latihan-kotoba` tetap ada untuk filtered deck.
 - Struktur per pelajaran: Grammar, Kosakata, Latihan, Simulasi JLPT. Deck rows 62 → 52 (51 + Default). Jumlah tetap 1.692 note / 2.449 kartu / 55 CSV; checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (Pattern plus signs)
-- Judul pola grammar kini memakai tanda `+` di antara komponen berpola: contoh `[Kata Benda (waktu)] に [Kata Kerja]` → `[Kata Benda (waktu)] + に + [Kata Kerja]`; berlaku di kartu Pola (depan & belakang) dan Meta Latihan (Bunpo). Alternatif `／` dipisah per segmen; teks penjelasan Latin (`dan lain-lain`, `(kalimat tanya)`, `yang berfungsi…`) tidak diberi `+`. Rebuild + checks 11/11 PASS.
+- Judul pola grammar kini memakai tanda `+` di antara komponen berpola: contoh `[Kata Benda (waktu)] に [Kata Kerja]` → `[Kata Benda (waktu)] + に + [Kata Kerja]`; berlaku di kartu Pola (depan & belakang) dan Meta Latihan (Bunpou). Alternatif `／` dipisah per segmen; teks penjelasan Latin (`dan lain-lain`, `(kalimat tanya)`, `yang berfungsi…`) tidak diberi `+`. Rebuild + checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (Grammar separators)
 - Pola rule text: garis pemisah pendek `<hr class="rule-sep">` (38% lebar, warna aksen, centered) ditambahkan antar sub-poin bernomor (`1)`, `2)`, …) — 10 kartu Pola terdampak. Rebuild + checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (Latihan: pure question front)
-- Latihan (Bunpo): judul pola (`Meta`) dihapus dari sisi depan — hanya tampil di belakang; depan kini murni kalimat rumpang.
+- Latihan (Bunpou): judul pola (`Meta`) dihapus dari sisi depan — hanya tampil di belakang; depan kini murni kalimat rumpang.
 - Latihan (Kotoba): bacaan kana yang muncul di catatan arti (mis. `なんさい`, `あの ひと`, `しゃいん`) di-mask jadi `…` pada prompt depan (`mask_answer_text`), sehingga jawaban tidak terlihat; `check.py` C11 memverifikasi 0 kebocoran (whitespace-insensitive) dan C7 memverifikasi `{{Meta}}` tidak ada di qfmt Latihan.
 - Rebuild + checks 11/11 PASS; tetap 1.692 note / 2.449 kartu.
 
@@ -105,8 +110,8 @@ _Tidak ada perubahan setelah 1.0.0._
 - Furigana now hidden by default; clicking any kanji (`<ruby>`) toggles its furigana on/off. Implemented via `FURIGANA_JS` + `.furi-hidden`/`.show-rt` CSS applied to every template (all decks, front & back). Without JS, furigana still show. JS syntax checked with `node --check`; checks 11/11 PASS.
 
 ### Changed — 2026-12-26 (CR-5: Latihan per pelajaran)
-- Deck `Latihan` di root dihapus; tiap `Pelajaran XX` kini berisi: `Grammar`, `Kosakata`, `Latihan (Bunpo)`, `Latihan (Kotoba)`, `Simulasi JLPT`.
-- Note Latihan Kosakata → `Pelajaran XX::Latihan (Kotoba)` (tag `latihan-kotoba`); Latihan Grammar → `Pelajaran XX::Latihan (Bunpo)` (tag `latihan-bunpo`).
+- Deck `Latihan` di root dihapus; tiap `Pelajaran XX` kini berisi: `Grammar`, `Kosakata`, `Latihan (Bunpou)`, `Latihan (Kotoba)`, `Simulasi JLPT`.
+- Note Latihan Kosakata → `Pelajaran XX::Latihan (Kotoba)` (tag `latihan-kotoba`); Latihan Grammar → `Pelajaran XX::Latihan (Bunpou)` (tag `latihan-bunpou`).
 - Tetap 1.692 note / 2.449 kartu / 55 CSV; deck rows 65 → 62 (61 + Default); `check.py` C7/C11 diperbarui; 11/11 PASS.
 
 ### Changed — 2026-12-26 (CR-3/CR-4: deck purposes, theme, type-in)
