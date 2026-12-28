@@ -9,7 +9,7 @@ Rilis pertama deck Anki interaktif untuk **Minna no Nihongo I Pelajaran 1–10**
 - **Kosakata**: 779 catatan — 757 dua arah JP↔ID + English gloss, 22 satu arah (marga Jepang & petunjuk sama).
 - **Grammar (Pola)**: 66 kartu teori tata bahasa; label peran dalam kurung siku (`[Kata Benda₁]`, `[Kata Kerja]`), tanda `+` pada judul pola, garis pemisah antar sub-poin, contoh dialog dengan panah `→`.
 - **Latihan (type-in)**: `Latihan::Bunpou` 61 kartu (isi rumpang) + `Latihan::Kotoba` 746 kartu (arti → kata Jepang). Memakai kolom ketik native Anki (`{{type:Typed}}`) — keyboard HP muncul otomatis; jawaban bisa hiragana/katakana/romaji; tekan **Tampilkan Jawaban** untuk kunci + penjelasan.
-- **Simulasi JLPT**: 80 soal (8/pelajaran) — 4 Bun no Bunpou 1, 1 Yomi (baca kanji), 1 Hyoki (tulis kanji), 2 Bun no Bunpou 2 ★ (susun kalimat; posisi ★ bervariasi). Opsi A–D bisa diklik, pembahasan Indonesia, kanji ber-ruby.
+- **Simulasi JLPT**: 80 soal (8/pelajaran) — 4 Bun no Bunpou 1, 1 Yomi (baca kanji), 1 Hyoki (tulis kanji), 2 Bun no Bunpou 2 (susun kalimat; posisi ？ bervariasi). Opsi A–D bisa diklik, pembahasan Indonesia, kanji ber-ruby.
 - **Tampilan**: panel centered, aksen warna per kategori (Kosakata terakota, Grammar teal, JLPT indigo, Latihan plum), mengikuti tema terang/gelap aplikasi Anki, responsif di HP.
 - **Furigana klik**: tersembunyi secara default; klik kanji untuk menampilkan/menyembunyikan.
 - **Struktur per pelajaran**: `Grammar`, `Kosakata`, `Latihan` (→ `Bunpou`, `Kotoba`), `Simulasi JLPT`.

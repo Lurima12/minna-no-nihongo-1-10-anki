@@ -27,7 +27,7 @@ Deck Anki Minna no Nihongo I Pelajaran 1–10 dengan empat tujuan terpisah: **Ko
 
 ## Coverage per lesson (final, `data/coverage.json`)
 
-| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT (Bun no Bunpou 1/Yomi/Hyoki/★) | Latihan Kosakata | Latihan Grammar | Kartu |
+| Pel. | Vocab | 2 arah | 1 arah | Pola (Grammar) | JLPT (Bun no Bunpou 1/Yomi/Hyoki/？) | Latihan Kosakata | Latihan Grammar | Kartu |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 01 | 98 | 98 | 0 | 6 | 8 | 95 | 6 | 311 |
 | 02 | 66 | 46 | 20 | 8 | 8 | 45 | 7 | 180 |
@@ -97,7 +97,7 @@ Notes: `Latihan Grammar` = 61 bagian IV yang punya contoh bernomor; 5 bagian tan
 
 - 2026-12-26 — CR-9 variasi JLPT: `content_jlpt_variants.py` (HYOKI 20: 10 Yomi + 10 Hyoki; BUNPOU2 20); field `Variant` ditambah; JLPT 40 → 80 soal (8/pelajaran); `check.py` C6 komposisi varian + C9 pengecualian `.q-target`/Hyoki options; `ruby_keep` menjaga spasi fragmen; rebuild 1.732 note / 2.489 kartu; 11/11 PASS.
 
-- 2026-12-26 — v1.0.1: rename varian JLPT `Isian` → `Bun no Bunpou 1` (build.py fields/tags/manifest, check.py C6, docs); 40 Bun no Bunpou 1 + 10 Yomi + 10 Hyoki + 20 Bun no Bunpou 2 ★; rebuild + check 11/11 PASS.
+- 2026-12-26 — v1.0.1: rename varian JLPT `Isian` → `Bun no Bunpou 1` (build.py fields/tags/manifest, check.py C6, docs); 40 Bun no Bunpou 1 + 10 Yomi + 10 Hyoki + 20 Bun no Bunpou 2; rebuild + check 11/11 PASS.
 
 ## Verification log
 
