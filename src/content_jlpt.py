@@ -25,9 +25,9 @@ JLPT = {
       exp="この dipakai langsung di depan kata benda (この 傘 = payung ini); これ berdiri sendiri tanpa kata benda."),
  dict(q="それは 辞書(じしょ)ですか。……いいえ、＿＿。", opts=["そうです", "ちがいます", "そうですか", "いいえです"], ans=1, ref=3,
       exp="Jawaban negatif untuk pertanyaan ya/tidak: いいえ、違(ちが)います ('bukan'). そう dipakai untuk jawaban positif."),
- dict(q="それは ＿＿ ですか。……カメラです。", opts=["何(なん)", "だれ", "どこ", "どれ"], ans=0, ref="kosakata",
-      exp="何 (di sini dibaca なん) = 'apa', menanyakan nama benda."),
- dict(q="ミラーさんは IMC の 社員(しゃいん)ですか。……はい、IMC の ＿＿ です。", opts=["社員(しゃいん)", "の", "ひと", "もの"], ans=0, ref=6,
+ dict(q="それは ＿＿ ですか。……カメラです。", opts=["なん", "だれ", "どこ", "どれ"], ans=0, ref="kosakata",
+      exp="なん = 'apa', menanyakan nama benda (bentuk kana dari 何)."),
+ dict(q="ミラーさんは IMC の 社員(しゃいん)ですか。……はい、IMC の ＿＿ です。", opts=["しゃいん", "の", "ひと", "もの"], ans=0, ref=6,
       exp="の tidak dipakai untuk menggantikan orang, jadi kata bendanya (社員) harus diulang."),
 ],
 3: [

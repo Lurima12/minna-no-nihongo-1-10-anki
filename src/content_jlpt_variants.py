@@ -90,8 +90,8 @@ HYOKI = {
       opts=["れいそうこ", "れえぞうこ", "れいぞうこ", "れいぞうご"], ans=2,
       exp="冷蔵庫 dibaca れいぞうこ (kulkas)."),
  dict(kind="writing", sentence="[[まど]]の 外(そと)に 木(き)が あります。",
-      opts=["棚", "箱", "ドア", "窓"], ans=3,
-      exp="まど ditulis 窓 (jendela). 棚 = たな, 箱 = はこ, ドア = pintu."),
+      opts=["棚", "箱", "机", "窓"], ans=3,
+      exp="まど ditulis 窓 (jendela). 棚 = たな, 箱 = はこ, 机 = つくえ."),
 ],
 }
 

@@ -21,8 +21,8 @@ Deck Anki lengkap untuk belajar **Minna no Nihongo I (Edisi ke-2, terjemahan Ind
 | Kosakata (dua arah JP↔ID) | 757 catatan · 1.514 kartu | Menghafal arti dan mengingat kembali kata Jepang |
 | Kosakata (satu arah JP→ID) | 22 kartu | Marga Jepang & beberapa kata dengan petunjuk arti yang sama |
 | Grammar — Pola | 66 kartu | Ringkasan teori tata bahasa + tabel bentuk + contoh dari buku |
-| Latihan — Bunpou (type-in) | 61 kartu | Mengisi rumpang kalimat contoh buku dengan mengetik |
-| Latihan — Kotoba (type-in) | 746 kartu | Mengetik kata Jepang dari artinya |
+| Latihan — Bunpou (type-in) | 61 kartu | Mengisi rumpang kalimat contoh buku dengan mengetik (romaji jawaban tampil di belakang) |
+| Latihan — Kotoba (type-in) | 746 kartu | Mengetik kata Jepang dari artinya (romaji jawaban tampil di belakang) |
 | Simulasi JLPT | 80 soal | 8 soal/pelajaran: 4 Bun no Bunpou 1, 1 Yomi, 1 Hyoki, 2 Bun no Bunpou 2 |
 | **Total** | **1.732 catatan · 2.489 kartu** | |
 

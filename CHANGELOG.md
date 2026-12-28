@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; code versions use SemVer, content stages use dated labels (UTC+7).
 
+## [1.0.4] - 2026-12-28
+
+### Ditambahkan
+- Baris **Romaji** pada sisi belakang kartu Latihan (Kotoba & Bunpou) sebagai bantuan pengucapan; tanda baca Jepang dinormalisasi ke ASCII.
+
+### Diperbaiki
+- Simulasi JLPT: menghilangkan petunjuk visual jawaban benar — opsi diseragamkan (tidak ada lagi opsi yang "berbeda sendiri", mis. satu-satunya kanji atau tanda baca bocor). Kunci jawaban diseimbangkan A–D: Bun no Bunpou 1 10× tiap huruf (tiap pelajaran A–D masing-masing sekali), Bun no Bunpou 2 5× tiap huruf, Yomi/Hyoki 2–3× tiap huruf.
+- Opsi Hyoki L10 `ドア` diganti `机` agar semua opsi ber-kanji.
+- Format furigana penghitung angka (`4(よっ)つ`) kini dirender sebagai ruby dengan benar (tidak lagi tampil literal).
+- Jumlah tetap **1.732 catatan · 2.489 kartu**; pemeriksaan **11/11 PASS**.
+
 ## [1.0.3] - 2026-12-28
 
 ### Diubah
